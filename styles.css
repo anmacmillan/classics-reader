@@ -28,6 +28,7 @@
   --syntax-pastel-3: rgba(244, 114, 182, 0.20);
   --syntax-pastel-4: rgba(167, 139, 250, 0.20);
   --syntax-pastel-5: rgba(34, 211, 238, 0.20);
+  --scansion-breve: #60a5fa;
 }
 
 :root[data-theme="light"] {
@@ -53,6 +54,7 @@
   --syntax-pastel-3: #fce7f3;
   --syntax-pastel-4: #ede9fe;
   --syntax-pastel-5: #cffafe;
+  --scansion-breve: #3b6ea5;
 }
 
 * {
@@ -132,6 +134,16 @@ body.reader-mode .reader-pane {
   position: static;
 }
 
+.header-scansion {
+  position: static;
+}
+
+.header-scansion[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-glow);
+}
+
 .header-vocabulary {
   position: static;
 }
@@ -150,6 +162,7 @@ body.tablet-touch-reader .app-header {
   padding: 12px 320px 12px 120px;
 }
 
+body.reader-mode #offline-status,
 body.tablet-touch-reader #offline-status {
   display: none;
 }
@@ -914,9 +927,16 @@ body.paged-reader .chapter-intro .translation-credit {
 
   .header-back,
   .header-theme,
-  .header-vocabulary {
-    padding: 6px 9px;
+  .header-vocabulary,
+  .header-try-first,
+  .header-scansion {
+    padding: 6px 8px;
     font-size: 0.72rem;
+  }
+
+  .header-layout-controls {
+    gap: 4px;
+    right: 8px;
   }
 
   .header-theme {
@@ -1399,4 +1419,121 @@ body.try-first .dict-word[data-syntax-role] {
   font-size: 0.74rem;
   font-style: italic;
   color: var(--text-muted);
+}
+
+/* ─── Scansion View (Poetry Meter) ─────────────────────────────────────────── */
+
+body.scansion-mode .original-line {
+  line-height: 2.4;
+  padding-top: 0.45em;
+}
+
+body.scansion-mode .line-number {
+  top: 1.25rem;
+}
+
+.scansion-pattern {
+  margin: -4px 0 8px;
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+body.scansion-mode .syl {
+  position: relative;
+  display: inline;
+}
+
+body.scansion-mode .syl::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+body.scansion-mode .syl-long::before {
+  top: -0.44em;
+  width: 0.44em;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+body.scansion-mode .syl-short::before {
+  top: -0.56em;
+  width: 0.36em;
+  height: 0.20em;
+  border: 1.7px solid var(--scansion-breve);
+  border-top: 0;
+  border-radius: 0 0 0.3em 0.3em;
+}
+
+body.scansion-mode .syl-anceps::before {
+  content: "\00D7";
+  top: -1.12em;
+  width: auto;
+  height: auto;
+  font-family: var(--font-ui);
+  font-size: 0.62em;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--text-muted);
+}
+
+body.scansion-mode .syl-elided {
+  opacity: 0.44;
+}
+
+body.scansion-mode .syl-elided::before {
+  top: auto;
+  bottom: 0.04em;
+  left: calc(100% + 0.14em);
+  width: 0.34em;
+  height: 0.14em;
+  border: 1.5px solid var(--accent);
+  border-top: 0;
+  border-radius: 0 0 0.3em 0.3em;
+}
+
+body.scansion-mode .syl-foot-end::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  top: -0.68em;
+  height: 0.52em;
+  width: 1px;
+  background: var(--text-muted);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+body.scansion-mode .syl-caesura::after {
+  content: "";
+  position: absolute;
+  right: -2px;
+  top: -0.76em;
+  height: 0.64em;
+  width: 3px;
+  background: transparent;
+  opacity: 1;
+  border-left: 1.5px solid var(--accent);
+  border-right: 1.5px solid var(--accent);
+  pointer-events: none;
+}
+
+body.scansion-mode .syl-hiatus:not(.syl-caesura):not(.syl-foot-end)::after {
+  content: "//";
+  position: absolute;
+  right: -0.45em;
+  top: -1.12em;
+  font-family: var(--font-ui);
+  font-size: 0.55em;
+  font-weight: 700;
+  color: var(--accent);
+  pointer-events: none;
 }

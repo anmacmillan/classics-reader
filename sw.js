@@ -1,6 +1,6 @@
-const CACHE = "classics-reader-v55";
+const CACHE = "classics-reader-v56";
 const CORE = [
-  "./", "index.html", "styles.css", "pagination.js", "app.js", "data.js", "dictionary.js",
+  "./", "index.html", "styles.css", "pagination.js", "scansion.js", "app.js", "data.js", "dictionary.js",
   "generated/imported-books.js", "generated/imported-latin-dictionary.js",
   "generated/imported-greek-dictionary.js",
   "generated/imported-old-english-dictionary.js",

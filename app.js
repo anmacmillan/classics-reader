@@ -37,6 +37,7 @@ const state = {
   completed: {},
   ownTextFormOpen: false,
   tryFirst: false,
+  scansion: false,
 };
 
 const GIST_FILE = "slovo_progress.json";
@@ -72,6 +73,7 @@ const STORAGE_KEYS = {
   OWN_TEXTS: "classics_own_texts_v1",
   OWN_LATIN_CACHE: "classics_own_latin_cache_v1",
   TRY_FIRST: "classics_try_first",
+  SCANSION: "classics_scansion",
   SCHOOL_ROUTE: "classics_school_route"
 };
 
@@ -84,6 +86,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   state.books.push(...loadOwnTexts().map(ownTextToBook));
   restoreOwnLatinCache();
   setupTryFirst();
+  setupScansion();
   loadProgressFromStorage();
   loadCompletedFromStorage();
   loadVocabularyFromStorage();
@@ -479,6 +482,7 @@ function showLibrary(groupKey = null) {
   if (splash) splash.removeAttribute("hidden");
   if (workspace) workspace.setAttribute("hidden", "");
   document.body.classList.remove("reader-mode");
+  updateScansionControl(null);
   showFocusHeader(false);
 
   // Save progress before returning to library
@@ -1099,7 +1103,9 @@ function selectBook(idx, chapterIndex, lineIndex = 0, { syncAfterPlacement = tru
 
   renderChapter({ syncAfterPlacement });
   updateHeaderContext();
+  updateScansionControl(book);
   showFocusHeader();
+  const scansionEnabled = Boolean(state.scansion && typeof LatinScansion !== "undefined" && LatinScansion.bookMeter(book));
   if (isOwnBook(book)) {
     setOwnTextStatus(book, "");
     completeOwnLatinText(idx);
@@ -1140,7 +1146,9 @@ function renderChapter({ syncAfterPlacement = false } = {}) {
     });
   }
   updateHeaderContext();
+  updateScansionControl(book);
   showFocusHeader();
+  const scansionEnabled = Boolean(state.scansion && typeof LatinScansion !== "undefined" && LatinScansion.bookMeter(book));
   const startLine = Number.isInteger(ch.startLine) ? ch.startLine : 1;
   const translationTracks = [
     { language: "EN", lines: ch.translationEn },
@@ -1245,10 +1253,19 @@ function renderChapter({ syncAfterPlacement = false } = {}) {
     row.appendChild(lineNumber);
 
     // Original line with interactive word wrapping
+    const lineMeter = scansionEnabled ? LatinScansion.lineMeter(book, ch, lineIdx) : null;
+    const scansion = lineMeter ? LatinScansion.scanLine(line, lineMeter) : null;
     const origEl = document.createElement("div");
     origEl.className = "original-line";
-    origEl.innerHTML = renderInteractiveLine(line, book.lang, ch.syntax?.[lineIdx]);
+    origEl.innerHTML = renderInteractiveLine(line, book.lang, ch.syntax?.[lineIdx], scansion);
     row.appendChild(origEl);
+
+    if (scansion?.patternLabel) {
+      const patternEl = document.createElement("div");
+      patternEl.className = "scansion-pattern";
+      patternEl.textContent = scansion.patternLabel;
+      row.appendChild(patternEl);
+    }
 
     // Translation lines
     usableTranslationTracks.forEach((track) => {
@@ -2042,15 +2059,49 @@ function takeSyntaxToken(syntaxTokens, cursor, word) {
   return null;
 }
 
-function renderInteractiveLine(line, lang, syntaxTokens = null) {
+function takeScanWord(scanWords, cursor, word) {
+  if (!scanWords || !word) return null;
+  const cleaned = word.replace(/[\[\]]/g, "");
+  const limit = Math.min(scanWords.length, cursor.index + 3);
+  for (let i = cursor.index; i < limit; i++) {
+    if (scanWords[i].word === cleaned || scanWords[i].word.toLowerCase() === cleaned.toLowerCase()) {
+      cursor.index = i + 1;
+      return scanWords[i];
+    }
+  }
+  return null;
+}
+
+function renderSyllablesHtml(scanWord) {
+  return scanWord.syllables.map((syl) => {
+    const classes = ["syl"];
+    if (syl.elided) classes.push("syl-elided");
+    else if (syl.weight === "L") classes.push("syl-long");
+    else if (syl.weight === "S") classes.push("syl-short");
+    else classes.push("syl-anceps");
+    if (syl.footEnd) classes.push("syl-foot-end");
+    if (syl.caesura) classes.push("syl-caesura");
+    if (syl.hiatus) classes.push("syl-hiatus");
+    return `<span class="${classes.join(" ")}">${htmlEscape(syl.text)}</span>`;
+  }).join("");
+}
+
+function renderInteractiveLine(line, lang, syntaxTokens = null, scansion = null) {
   const syntaxCursor = { index: 0 };
-  return String(line).split(/(\s+)/).map((part) => {
-    if (/^\s+$/.test(part)) return part;
+  const scanCursor = { index: 0 };
+  const splitter = scansion ? /(\s+|&#\d+;|&mdash;|&ndash;|—|–)/ : /(\s+)/;
+  return String(line).split(splitter).map((part) => {
+    if (!part || /^\s+$/.test(part)) return part;
+    if (scansion && /^(?:&#\d+;|&mdash;|&ndash;|—|–)$/.test(part)) {
+      return /^&#150;|&ndash;|–$/.test(part) ? "–" : "—";
+    }
     const { before, word, after } = splitIntoWordAndPunctuation(part);
     const entry = getDictionaryEntry(word, lang);
     const syntax = takeSyntaxToken(syntaxTokens, syntaxCursor, word);
+    const scanWord = scansion ? takeScanWord(scansion.words, scanCursor, word) : null;
+    const innerHtml = scanWord ? renderSyllablesHtml(scanWord) : htmlEscape(word);
     const safeWord = htmlEscape(word);
-    if (!entry) return `${before}${safeWord}${after}`;
+    if (!entry) return `${htmlEscape(before)}${innerHtml}${htmlEscape(after)}`;
     const safeLemma = htmlEscape(entry.lemma || entry.def);
     const safeEn = htmlEscape(entry.en || entry.def);
     const coreRank = coreRankFor(word, lang);
@@ -2059,7 +2110,7 @@ function renderInteractiveLine(line, lang, syntaxTokens = null) {
     const safeGrammar = htmlEscape(dutchGrammar(entry.grammar, lang));
     const grammarCodeAttr = entry.grammar && dutchGrammar(entry.grammar, lang) !== entry.grammar ? ` data-grammar-code="${htmlEscape(entry.grammar)}"` : "";
     const syntaxAttrs = syntax ? ` data-syntax-role="${htmlEscape(syntax.role)}" data-syntax-head="${htmlEscape(syntax.head)}" data-syntax-morph="${htmlEscape(syntax.morph)}"${syntax.agreement ? ` data-syntax-agreement="${htmlEscape(syntax.agreement)}" style="--syntax-pastel:${syntaxPastel(syntax.agreement)}"` : ""}` : "";
-    return `${before}<span class="dict-word" data-word="${safeWord}" data-lang="${lang}" data-lemma="${safeLemma}" data-en="${safeEn}" data-nl="${safeNl}" data-grammar="${safeGrammar}"${grammarCodeAttr}${coreAttr}${syntaxAttrs}>${safeWord}</span>${after}`;
+    return `${before}<span class="dict-word" data-word="${safeWord}" data-lang="${lang}" data-lemma="${safeLemma}" data-en="${safeEn}" data-nl="${safeNl}" data-grammar="${safeGrammar}"${grammarCodeAttr}${coreAttr}${syntaxAttrs}>${innerHtml}</span>${after}`;
   }).join("");
 }
 
@@ -2297,6 +2348,53 @@ function setupTryFirst() {
     applyTryFirst(!state.tryFirst);
     try {
       localStorage.setItem(STORAGE_KEYS.TRY_FIRST, state.tryFirst ? "1" : "0");
+    } catch {
+      // Not remembered, still applied.
+    }
+  });
+}
+
+function updateScansionControl(book) {
+  const button = document.getElementById("scansion-btn");
+  const supported = Boolean(
+    isReaderOpen() &&
+    book &&
+    typeof LatinScansion !== "undefined" &&
+    LatinScansion.bookMeter(book)
+  );
+  if (button) {
+    button.hidden = !supported;
+    button.setAttribute("aria-pressed", String(Boolean(state.scansion && supported)));
+    button.textContent = state.scansion ? "Scansion: on" : "Scansion";
+  }
+  if (state.scansion && supported) document.body.classList.add("scansion-mode");
+  else document.body.classList.remove("scansion-mode");
+}
+
+function applyScansion(on) {
+  state.scansion = Boolean(on);
+  const book = isReaderOpen() ? state.books[state.currentBookIndex] : null;
+  updateScansionControl(book);
+  if (isReaderOpen()) {
+    const anchor = captureReadingAnchor();
+    if (Number.isInteger(anchor) && anchor >= 0) state.currentLineIndex = anchor;
+    renderChapter();
+  }
+}
+
+function setupScansion() {
+  let saved = false;
+  try {
+    saved = localStorage.getItem(STORAGE_KEYS.SCANSION) === "1";
+  } catch {
+    // Private browsing: the mode simply starts off.
+  }
+  state.scansion = saved;
+  updateScansionControl(null);
+  document.getElementById("scansion-btn")?.addEventListener("click", () => {
+    applyScansion(!state.scansion);
+    try {
+      localStorage.setItem(STORAGE_KEYS.SCANSION, state.scansion ? "1" : "0");
     } catch {
       // Not remembered, still applied.
     }

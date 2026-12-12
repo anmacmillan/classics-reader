@@ -38,3 +38,4 @@ check:
 	node --check generated/core-vocabulary.js
 	node --check generated/examples/manifest.js
 	node --check own-text-latin.js
+	node --check scansion.js
