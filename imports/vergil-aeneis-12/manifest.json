@@ -1,0 +1,49 @@
+{
+  "id": "vergil-aeneis-12",
+  "title": "Vergilius — Aeneis XII",
+  "shortTitle": "Het tweegevecht: Aeneas en Turnus",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Turnus kiest het tweegevecht en het verdrag (XII.1–215)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "Juturna breekt het bestand en Aeneas raakt gewond (XII.216–382)",
+      "startLine": 216,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "Venus geneest Aeneas — de strijd ontbrandt (XII.383–499)",
+      "startLine": 383,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "De aanval op Laurentum en Amata's dood (XII.500–613)",
+      "startLine": 500,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Turnus keert terug voor het beslissende duel (XII.614–790)",
+      "startLine": 614,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "Jupiter en Juno sluiten vrede — Turnus' dood (XII.791–952)",
+      "startLine": 791,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    }
+  ]
+}

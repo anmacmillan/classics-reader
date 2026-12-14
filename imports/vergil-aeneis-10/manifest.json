@@ -1,0 +1,55 @@
+{
+  "id": "vergil-aeneis-10",
+  "title": "Vergilius — Aeneis X",
+  "shortTitle": "De raad der goden en de dood van Pallas",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Raad op de Olympus en beleg van het kamp (X.1–162)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "De Etruskische vloot en Aeneas' terugkeer (X.163–307)",
+      "startLine": 163,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "De landing en Pallas' heldendaden (X.308–425)",
+      "startLine": 308,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "Turnus doodt Pallas (X.426–509)",
+      "startLine": 426,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Aeneas' woede en Juno's schijnbeeld van Aeneas (X.510–688)",
+      "startLine": 510,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "Mezentius en de dood van Lausus (X.689–832)",
+      "startLine": 689,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    },
+    {
+      "title": "De dood van Mezentius (X.833–908)",
+      "startLine": 833,
+      "original": "latin-07.txt",
+      "english": "english-07.txt"
+    }
+  ]
+}

@@ -1,0 +1,3957 @@
+{
+  "abarimque": {
+    "lemma": "Abaris, Abaris",
+    "en": "(and) Abaris (a Rutulian warrior)",
+    "grammar": "N ACC S M + TACKON (proper name)"
+  },
+  "abiisse": {
+    "lemma": "abeo, abire, abii, abitus",
+    "en": "to have departed, gone away",
+    "grammar": "V PERF ACTIVE INF"
+  },
+  "acamasque": {
+    "lemma": "Acamas, Acamantis",
+    "en": "(and) Acamas (Greek warrior, son of Theseus)",
+    "grammar": "N NOM S M + TACKON (proper name)"
+  },
+  "acca": {
+    "lemma": "Acca, Accae",
+    "en": "Acca (companion of Camilla)",
+    "grammar": "N VOC S F (proper name)"
+  },
+  "accam": {
+    "lemma": "Acca, Accae",
+    "en": "Acca (companion of Camilla)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "acestae": {
+    "lemma": "Acestes, Acestae",
+    "en": "Acestes (Trojan king in Sicily)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "achaïca": {
+    "lemma": "Achaicus, Achaica, Achaicum",
+    "en": "Achaean, Greek",
+    "grammar": "ADJ NOM S F"
+  },
+  "achilleae": {
+    "lemma": "Achilleus, Achillea, Achilleum",
+    "en": "of Achilles, Achillean",
+    "grammar": "ADJ GEN S F"
+  },
+  "achivi": {
+    "lemma": "Achivi, Achivorum",
+    "en": "the Greeks, Achaeans",
+    "grammar": "N NOM P M (proper name)"
+  },
+  "achivom": {
+    "lemma": "Achivi, Achivorum",
+    "en": "the Greeks, Achaeans",
+    "grammar": "N GEN P M (archaic -om, proper name)"
+  },
+  "acmon": {
+    "lemma": "Acmon, Acmonis",
+    "en": "Acmon (Trojan warrior from Lyrnesus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "aconteus": {
+    "lemma": "Aconteus, Acontei",
+    "en": "Aconteus (a Latin warrior)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "acragas": {
+    "lemma": "Acragas, Acragantis",
+    "en": "Acragas (Agrigentum, a city in Sicily)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "acrisioneis": {
+    "lemma": "Acrisioneus, Acrisionea, Acrisioneum",
+    "en": "of Acrisius, Argive (descended from Acrisius)",
+    "grammar": "ADJ ABL P M"
+  },
+  "acrisiusque": {
+    "lemma": "Acrisius, Acrisii",
+    "en": "(and) Acrisius (legendary king of Argos)",
+    "grammar": "N NOM S M + TACKON (proper name)"
+  },
+  "actiaque": {
+    "lemma": "Actius, Actia, Actium",
+    "en": "(and) of Actium, Actian",
+    "grammar": "ADJ ACC P N + TACKON"
+  },
+  "adamasto": {
+    "lemma": "Adamastus, Adamasti",
+    "en": "Adamastus (father of Achaemenides)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "adcendere": {
+    "lemma": "accendo, accendere, accendi, accensus",
+    "en": "to kindle, inflame, stir up",
+    "grammar": "V PRES ACTIVE INF (unassimilated adc-)"
+  },
+  "adcendit": {
+    "lemma": "accendo, accendere, accendi, accensus",
+    "en": "kindles, inflames, fires up",
+    "grammar": "V PRES ACTIVE IND 3 S (unassimilated adc-)"
+  },
+  "adcipio": {
+    "lemma": "accipio, accipere, accepi, acceptus",
+    "en": "I accept, welcome, receive",
+    "grammar": "V PRES ACTIVE IND 1 S (unassimilated adc-)"
+  },
+  "ademptast": {
+    "lemma": "adimo, adimere, ademi, ademptus",
+    "en": "has been taken away (adempta est)",
+    "grammar": "V PERF PASSIVE IND 3 S F (prodelided adempta est)"
+  },
+  "adrasti": {
+    "lemma": "Adrastus, Adrasti",
+    "en": "Adrastus (king of Argos, leader of the Seven against Thebes)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "aeaeaeque": {
+    "lemma": "Aeaeus, Aeaea, Aeaeum",
+    "en": "(and) Aeaean (of Aeaea, home of Circe)",
+    "grammar": "ADJ GEN S F + TACKON"
+  },
+  "aegaeo": {
+    "lemma": "Aegaeus, Aegaea, Aegaeum",
+    "en": "Aegean (of the Aegean Sea)",
+    "grammar": "ADJ DAT S M"
+  },
+  "aegaeon": {
+    "lemma": "Aegaeon, Aegaeonis",
+    "en": "Aegaeon (Briareus, hundred-handed giant)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "aeneadas": {
+    "lemma": "Aeneadae, Aeneadarum",
+    "en": "followers of Aeneas, Trojans",
+    "grammar": "N ACC P M (proper name)"
+  },
+  "aeneadasque": {
+    "lemma": "Aeneadae, Aeneadarum",
+    "en": "(and) the Aeneadae (Trojans / city named after Aeneas)",
+    "grammar": "N ACC P M + TACKON (proper name)"
+  },
+  "aeneadis": {
+    "lemma": "Aeneadae, Aeneadarum",
+    "en": "followers of Aeneas, Trojans",
+    "grammar": "N DAT P M (proper name)"
+  },
+  "aenide": {
+    "lemma": "Aenides, Aenidae",
+    "en": "son of Aeneas (Ascanius / Iulus)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "aeolia": {
+    "lemma": "Aeolia, Aeoliae",
+    "en": "Aeolia (island realm of Aeolus, god of the winds)",
+    "grammar": "N ABL S F (proper name)"
+  },
+  "aeoliamque": {
+    "lemma": "Aeolius, Aeolia, Aeolium",
+    "en": "(and) Aeolian (of Aeolus / the Aeolian islands)",
+    "grammar": "ADJ ACC S F + TACKON"
+  },
+  "aeoliden": {
+    "lemma": "Aeolides, Aeolidae",
+    "en": "son of Aeolus (Misenus, Trojan trumpeter)",
+    "grammar": "N ACC S M (Greek acc., proper name)"
+  },
+  "aeolides": {
+    "lemma": "Aeolides, Aeolidae",
+    "en": "descendant of Aeolus (Ulysses / Odysseus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "aeoliis": {
+    "lemma": "Aeolius, Aeolia, Aeolium",
+    "en": "of Aeolus, Aeolian",
+    "grammar": "ADJ ABL P F"
+  },
+  "aetna": {
+    "lemma": "Aetna, Aetnae",
+    "en": "Mount Etna (volcano in Sicily)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "aetnaea": {
+    "lemma": "Aetnaeus, Aetnaea, Aetnaeum",
+    "en": "of Etna, Etnaean",
+    "grammar": "ADJ NOM P N"
+  },
+  "aetnaei": {
+    "lemma": "Aetnaeus, Aetnaea, Aetnaeum",
+    "en": "of Etna, Etnaean",
+    "grammar": "ADJ VOC P M"
+  },
+  "aetnaeos": {
+    "lemma": "Aetnaeus, Aetnaea, Aetnaeum",
+    "en": "of Etna, Etnaean",
+    "grammar": "ADJ ACC P M"
+  },
+  "aetnam": {
+    "lemma": "Aetna, Aetnae",
+    "en": "Mount Etna (volcano in Sicily)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "aetola": {
+    "lemma": "Aetolus, Aetola, Aetolum",
+    "en": "Aetolian (of Diomedes' city Arpi)",
+    "grammar": "ADJ ABL S F"
+  },
+  "aetolis": {
+    "lemma": "Aetolus, Aetola, Aetolum",
+    "en": "Aetolian (founded by Diomedes)",
+    "grammar": "ADJ ABL P M"
+  },
+  "aetolum": {
+    "lemma": "Aetoli, Aetolorum",
+    "en": "the Aetolians (Diomedes' followers at Arpi)",
+    "grammar": "N GEN P M (archaic -um, proper name)"
+  },
+  "aetolus": {
+    "lemma": "Aetolus, Aetola, Aetolum",
+    "en": "the Aetolian (Diomedes)",
+    "grammar": "ADJ NOM S M (substantive, proper name)"
+  },
+  "agyllina": {
+    "lemma": "Agyllinus, Agyllina, Agyllinum",
+    "en": "of Agylla (Caere, an Etruscan city)",
+    "grammar": "ADJ ABL S F"
+  },
+  "agyllinae": {
+    "lemma": "Agyllinus, Agyllina, Agyllinum",
+    "en": "of Agylla (Caere, an Etruscan city)",
+    "grammar": "ADJ GEN S F"
+  },
+  "agyllinique": {
+    "lemma": "Agyllinus, Agyllina, Agyllinum",
+    "en": "(and) men of Agylla (Caere, Etruscan allies)",
+    "grammar": "ADJ NOM P M + TACKON (substantive)"
+  },
+  "albunea": {
+    "lemma": "Albunea, Albuneae",
+    "en": "Albunea (sacred grove and sulphurous spring near Tibur)",
+    "grammar": "N ABL S F (proper name)"
+  },
+  "alcandrumque": {
+    "lemma": "Alcander, Alcandri",
+    "en": "(and) Alcander (a Trojan warrior)",
+    "grammar": "N ACC S M + TACKON (proper name)"
+  },
+  "alcathoum": {
+    "lemma": "Alcathous, Alcathoi",
+    "en": "Alcathous (a Trojan warrior)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "almonem": {
+    "lemma": "Almo, Almonis",
+    "en": "Almo (eldest son of Tyrrhus, first slain in Latium)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "aloidas": {
+    "lemma": "Aloidae, Aloidarum",
+    "en": "the Aloidae (twin giants Otus and Ephialtes)",
+    "grammar": "N ACC P M (proper name)"
+  },
+  "amasene": {
+    "lemma": "Amasenus, Amaseni",
+    "en": "Amasenus (river and river-god in Latium)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "amasenus": {
+    "lemma": "Amasenus, Amaseni",
+    "en": "Amasenus (river in Latium)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "amiterna": {
+    "lemma": "Amiternus, Amiterna, Amiternum",
+    "en": "of Amiternum (a Sabine town)",
+    "grammar": "ADJ NOM S F"
+  },
+  "amphitryoniadae": {
+    "lemma": "Amphitryoniades, Amphitryoniadae",
+    "en": "son of Amphitryon (Hercules)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "amphrysia": {
+    "lemma": "Amphrysius, Amphrysia, Amphrysium",
+    "en": "Amphrysian (of Apollo; epithet of the Sibyl)",
+    "grammar": "ADJ NOM S F"
+  },
+  "amphytrioniades": {
+    "lemma": "Amphitryoniades, Amphitryoniadae",
+    "en": "son of Amphitryon (Hercules)",
+    "grammar": "N NOM S M (variant of Amphitryoniades, proper name)"
+  },
+  "amyclis": {
+    "lemma": "Amyclae, Amyclarum",
+    "en": "Amyclae (coastal town in Latium)",
+    "grammar": "N ABL P F (proper name)"
+  },
+  "anagnia": {
+    "lemma": "Anagnia, Anagniae",
+    "en": "Anagnia (chief town of the Hernici in Latium)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "anchemolum": {
+    "lemma": "Anchemolus, Anchemoli",
+    "en": "Anchemolus (Italian warrior, son of Rhoetus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "anchisiade": {
+    "lemma": "Anchisiades, Anchisiadae",
+    "en": "son of Anchises (Aeneas)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "anchisiades": {
+    "lemma": "Anchisiades, Anchisiadae",
+    "en": "son of Anchises (Aeneas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "anienem": {
+    "lemma": "Anio, Anienis",
+    "en": "the Anio (river in Latium, tributary of the Tiber)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "anius": {
+    "lemma": "Anius, Anii",
+    "en": "Anius (king of Delos and priest of Apollo)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "antaeum": {
+    "lemma": "Antaeus, Antaei",
+    "en": "Antaeus (a Latin warrior in Turnus's vanguard)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "antandro": {
+    "lemma": "Antandros, Antandri",
+    "en": "Antandros (coastal town in Mysia near Mount Ida)",
+    "grammar": "N ABL S F (proper name)"
+  },
+  "antenoridas": {
+    "lemma": "Antenoridae, Antenoridarum",
+    "en": "the sons of Antenor (Trojan warriors)",
+    "grammar": "N ACC P M (proper name)"
+  },
+  "antiphaten": {
+    "lemma": "Antiphates, Antiphatae",
+    "en": "Antiphates (Trojan warrior, son of Sarpedon)",
+    "grammar": "N ACC S M (Greek acc., proper name)"
+  },
+  "antoren": {
+    "lemma": "Antores, Antoris",
+    "en": "Antores (Argive comrade of Hercules and Evander)",
+    "grammar": "N ACC S M (Greek acc., proper name)"
+  },
+  "anxuris": {
+    "lemma": "Anxur, Anxuris",
+    "en": "Anxur (a Latin warrior)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "anxurus": {
+    "lemma": "Anxurus, Anxura, Anxurum",
+    "en": "of Anxur (epithet of Jupiter at Tarracina)",
+    "grammar": "ADJ NOM S M (proper epithet)"
+  },
+  "aornon": {
+    "lemma": "Aornos, Aorni",
+    "en": "Aornos ('birdless', Greek name of Lake Avernus)",
+    "grammar": "N ACC S M (Greek acc., proper name)"
+  },
+  "aphidnum": {
+    "lemma": "Aphidnus, Aphidni",
+    "en": "Aphidnus (a Trojan warrior)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "appenninicolae": {
+    "lemma": "Appenninicola, Appenninicolae",
+    "en": "dweller in the Apennines",
+    "grammar": "N GEN S M"
+  },
+  "appenninus": {
+    "lemma": "Appenninus, Appennini",
+    "en": "the Apennines (mountain range of Italy)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "aptarat": {
+    "lemma": "apto, aptare, aptavi, aptatus",
+    "en": "had fitted, adapted",
+    "grammar": "V PLUP ACTIVE IND 3 S (syncopated)"
+  },
+  "arcada": {
+    "lemma": "Arcas, Arcadis",
+    "en": "an Arcadian (of Arcadia in Greece)",
+    "grammar": "N ACC S M (Greek acc., proper name)"
+  },
+  "arcadas": {
+    "lemma": "Arcas, Arcadis",
+    "en": "Arcadians, Arcadian",
+    "grammar": "N ACC P M (Greek acc., proper name)"
+  },
+  "arcades": {
+    "lemma": "Arcas, Arcadis",
+    "en": "the Arcadians (followers of Evander)",
+    "grammar": "N NOM P M (proper name)"
+  },
+  "arcadibus": {
+    "lemma": "Arcas, Arcadis",
+    "en": "the Arcadians (followers of Evander)",
+    "grammar": "N DAT P M (proper name)"
+  },
+  "archetium": {
+    "lemma": "Archetius, Archetii",
+    "en": "Archetius (a Latin warrior)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "archippi": {
+    "lemma": "Archippus, Archippi",
+    "en": "Archippus (king of the Marsi)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "argileti": {
+    "lemma": "Argiletum, Argileti",
+    "en": "Argiletum (a quarter of Rome, linked to Argus's death)",
+    "grammar": "N GEN S N (proper name)"
+  },
+  "argiva": {
+    "lemma": "Argivus, Argiva, Argivum",
+    "en": "Argive, Greek",
+    "grammar": "ADJ NOM S F"
+  },
+  "argivaque": {
+    "lemma": "Argivus, Argiva, Argivum",
+    "en": "(and) Argive (of Argos, Greek)",
+    "grammar": "ADJ NOM S F + TACKON"
+  },
+  "argivum": {
+    "lemma": "Argivus, Argiva, Argivum",
+    "en": "Argive, Greek",
+    "grammar": "ADJ ACC S M"
+  },
+  "argolica": {
+    "lemma": "Argolicus, Argolica, Argolicum",
+    "en": "Argive, Greek",
+    "grammar": "ADJ ABL S F"
+  },
+  "argolicas": {
+    "lemma": "Argolicus, Argolica, Argolicum",
+    "en": "Argive, Greek",
+    "grammar": "ADJ ACC P F"
+  },
+  "argolici": {
+    "lemma": "Argolicus, Argolica, Argolicum",
+    "en": "Argive, Greek",
+    "grammar": "ADJ GEN S M"
+  },
+  "argolicis": {
+    "lemma": "Argolicus, Argolica, Argolicum",
+    "en": "Argive, Greek",
+    "grammar": "ADJ ABL P N"
+  },
+  "argolicos": {
+    "lemma": "Argolicus, Argolica, Argolicum",
+    "en": "Argive, Greek",
+    "grammar": "ADJ ACC P M"
+  },
+  "argolicove": {
+    "lemma": "Argolicus, Argolica, Argolicum",
+    "en": "(or) Argive, Greek",
+    "grammar": "ADJ ABL S N + TACKON"
+  },
+  "argolicum": {
+    "lemma": "Argolicus, Argolica, Argolicum",
+    "en": "Argive, Greek",
+    "grammar": "ADJ ACC S M"
+  },
+  "argus": {
+    "lemma": "Argus, Argi",
+    "en": "Argus (hundred-eyed guardian of Io)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "argyripam": {
+    "lemma": "Argyripa, Argyripae",
+    "en": "Argyripa (Arpi, city in Apulia founded by Diomedes)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "arisba": {
+    "lemma": "Arisba, Arisbae",
+    "en": "Arisba (town in the Troad)",
+    "grammar": "N ABL S F (proper name)"
+  },
+  "arpi": {
+    "lemma": "Arpi, Arporum",
+    "en": "Arpi (city in Apulia founded by Diomedes)",
+    "grammar": "N NOM P M (proper name)"
+  },
+  "arpis": {
+    "lemma": "Arpi, Arporum",
+    "en": "Arpi (city in Apulia founded by Diomedes)",
+    "grammar": "N ABL P M (proper name)"
+  },
+  "arpos": {
+    "lemma": "Arpi, Arporum",
+    "en": "Arpi (city in Apulia founded by Diomedes)",
+    "grammar": "N ACC P M (proper name)"
+  },
+  "arruns": {
+    "lemma": "Arruns, Arruntis",
+    "en": "Arruns (Etruscan warrior who kills Camilla)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "arruntem": {
+    "lemma": "Arruns, Arruntis",
+    "en": "Arruns (Etruscan warrior who killed Camilla)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "asbyten": {
+    "lemma": "Asbytes, Asbytae",
+    "en": "Asbytes (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name, Greek decl.)"
+  },
+  "assaracique": {
+    "lemma": "Assaracus, Assaraci",
+    "en": "and of Assaracus (Trojan ancestor, grandfather of Anchises)",
+    "grammar": "N GEN S M (proper name) + TACKON"
+  },
+  "assaracusque": {
+    "lemma": "Assaracus, Assaraci",
+    "en": "and Assaracus (Trojan ancestor, son of Tros)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "astyanacta": {
+    "lemma": "Astyanax, Astyanactis",
+    "en": "Astyanax (young son of Hector and Andromache)",
+    "grammar": "N ACC S M (proper name, Greek decl.)"
+  },
+  "astyanactis": {
+    "lemma": "Astyanax, Astyanactis",
+    "en": "of Astyanax (slain son of Hector and Andromache)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "atavisque": {
+    "lemma": "atavus, atavi",
+    "en": "and in ancestors, forefathers",
+    "grammar": "N ABL P M + TACKON"
+  },
+  "athos": {
+    "lemma": "Athos, Atho",
+    "en": "Mount Athos (lofty mountain in northern Greece)",
+    "grammar": "N NOM S M (proper name, Greek decl.)"
+  },
+  "atlantide": {
+    "lemma": "Atlantis, Atlantidis",
+    "en": "daughter of Atlas (Electra, mother of Dardanus)",
+    "grammar": "N ABL S F (patronymic)"
+  },
+  "atridae": {
+    "lemma": "Atrides, Atridae",
+    "en": "the sons of Atreus (Agamemnon and Menelaus)",
+    "grammar": "N NOM P M (patronymic)"
+  },
+  "atrides": {
+    "lemma": "Atrides, Atridae",
+    "en": "son of Atreus (here Menelaus)",
+    "grammar": "N NOM S M (patronymic)"
+  },
+  "atridis": {
+    "lemma": "Atrides, Atridae",
+    "en": "to the sons of Atreus (Agamemnon and Menelaus)",
+    "grammar": "N DAT P M (patronymic)"
+  },
+  "aulesten": {
+    "lemma": "Aulestes, Aulestae",
+    "en": "Aulestes (Etruscan king and ally of Aeneas)",
+    "grammar": "N ACC S M (proper name, Greek decl.)"
+  },
+  "aulestes": {
+    "lemma": "Aulestes, Aulestae",
+    "en": "Aulestes (Etruscan chief and ally of Aeneas)",
+    "grammar": "N NOM S M (proper name, Greek decl.)"
+  },
+  "auruncaeque": {
+    "lemma": "Auruncus, Aurunca, Auruncum",
+    "en": "and Auruncan (of an ancient Campanian people)",
+    "grammar": "ADJ NOM P F + TACKON"
+  },
+  "aurunci": {
+    "lemma": "Auruncus, Aurunca, Auruncum",
+    "en": "Auruncan (of an ancient Italic people of Campania)",
+    "grammar": "ADJ NOM P M"
+  },
+  "auruncos": {
+    "lemma": "Auruncus, Aurunca, Auruncum",
+    "en": "Auruncan (of an ancient Italic people of Campania)",
+    "grammar": "ADJ ACC P M"
+  },
+  "ausonidum": {
+    "lemma": "Ausonidae, Ausonidarum",
+    "en": "of the Ausonians (Italians)",
+    "grammar": "N GEN P M (poetic gen. pl.)"
+  },
+  "ausonio": {
+    "lemma": "Ausonius, Ausonia, Ausonium",
+    "en": "Ausonian, Italian",
+    "grammar": "ADJ ABL S M"
+  },
+  "auspicibus": {
+    "lemma": "auspex, auspicis",
+    "en": "as patrons, protectors, favouring guides",
+    "grammar": "N DAT P C"
+  },
+  "automedon": {
+    "lemma": "Automedon, Automedontis",
+    "en": "Automedon (Achilles' charioteer, Pyrrhus's armour-bearer)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "aventinus": {
+    "lemma": "Aventinus, Aventini",
+    "en": "Aventinus (Italian warrior, son of Hercules)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "bactra": {
+    "lemma": "Bactra, Bactrorum",
+    "en": "Bactra (capital of Bactria, in Central Asia)",
+    "grammar": "N ACC P N (proper name)"
+  },
+  "barcaei": {
+    "lemma": "Barcaei, Barcaeorum",
+    "en": "the Barcaeans (Libyan people of Barce)",
+    "grammar": "N NOM P M (proper name)"
+  },
+  "batulumque": {
+    "lemma": "Batulum, Batuli",
+    "en": "and Batulum (ancient town in Campania)",
+    "grammar": "N ACC S N (proper name) + TACKON"
+  },
+  "bellona": {
+    "lemma": "Bellona, Bellonae",
+    "en": "Bellona (Roman goddess of war)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "benaco": {
+    "lemma": "Benacus, Benaci",
+    "en": "Lake Benacus (Lake Garda, father of the Mincius)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "beroen": {
+    "lemma": "Beroe, Beroes",
+    "en": "Beroë (aged Trojan wife of Doryclus, impersonated by Iris)",
+    "grammar": "N ACC S F (proper name, Greek decl.)"
+  },
+  "beroë": {
+    "lemma": "Beroe, Beroes",
+    "en": "Beroë (aged Trojan wife of Doryclus)",
+    "grammar": "N NOM S F (proper name, Greek decl.)"
+  },
+  "briareus": {
+    "lemma": "Briareus, Briarei",
+    "en": "Briareus (hundred-handed giant in the Underworld)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "caerete": {
+    "lemma": "Caeres, Caeretis",
+    "en": "Caeretan, of Caere (ancient Etruscan city)",
+    "grammar": "ADJ ABL S F"
+  },
+  "caeritis": {
+    "lemma": "Caere, Caeritis",
+    "en": "of Caere (ancient Etruscan city)",
+    "grammar": "N GEN S N (proper name)"
+  },
+  "caieta": {
+    "lemma": "Caieta, Caietae",
+    "en": "Caieta (Aeneas's nurse, buried at the port named for her)",
+    "grammar": "N VOC S F (proper name)"
+  },
+  "caietae": {
+    "lemma": "Caieta, Caietae",
+    "en": "of Caieta (port in Latium named after Aeneas's nurse)",
+    "grammar": "N GEN S F (proper name)"
+  },
+  "calliope": {
+    "lemma": "Calliope, Calliopes",
+    "en": "Calliope (Muse of epic poetry)",
+    "grammar": "N VOC S F (proper name, Greek decl.)"
+  },
+  "calybe": {
+    "lemma": "Calybe, Calybes",
+    "en": "Calybe (aged priestess of Juno, impersonated by Allecto)",
+    "grammar": "N NOM S F (proper name, Greek decl.)"
+  },
+  "calydona": {
+    "lemma": "Calydon, Calydonis",
+    "en": "Calydon (city in Aetolia punished by Diana)",
+    "grammar": "N ACC S F (proper name, Greek decl.)"
+  },
+  "caphareus": {
+    "lemma": "Caphareus, Capharei",
+    "en": "Caphareus (rocky Euboean headland that wrecked the Greeks)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "carmentalem": {
+    "lemma": "Carmentalis, Carmentale",
+    "en": "Carmental (of Carmentis, prophetic mother of Evander)",
+    "grammar": "ADJ ACC S F"
+  },
+  "casmillae": {
+    "lemma": "Casmilla, Casmillae",
+    "en": "of Casmilla (mother of the warrior-maiden Camilla)",
+    "grammar": "N GEN S F (proper name)"
+  },
+  "casperiamque": {
+    "lemma": "Casperia, Casperiae",
+    "en": "and Casperia (Sabine town in central Italy)",
+    "grammar": "N ACC S F (proper name) + TACKON"
+  },
+  "caulonisque": {
+    "lemma": "Caulon, Caulonis",
+    "en": "and of Caulon (coastal town in Bruttium, southern Italy)",
+    "grammar": "N GEN S M (proper name) + TACKON"
+  },
+  "cecropidae": {
+    "lemma": "Cecropidae, Cecropidarum",
+    "en": "the Cecropidae, Athenians (descendants of King Cecrops)",
+    "grammar": "N NOM P M (patronymic)"
+  },
+  "celaeno": {
+    "lemma": "Celaeno, Celaenus",
+    "en": "Celaeno (chief of the Harpies on the Strophades)",
+    "grammar": "N NOM S F (proper name, Greek decl.)"
+  },
+  "celarat": {
+    "lemma": "celo, celare, celavi, celatus",
+    "en": "had hidden, concealed",
+    "grammar": "V PLUP ACTIVE IND 3 S (syncopated)"
+  },
+  "celemnae": {
+    "lemma": "Celemna, Celemnae",
+    "en": "of Celemna (ancient town in Campania)",
+    "grammar": "N GEN S F (proper name)"
+  },
+  "certast": {
+    "lemma": "certus, certa, certum",
+    "en": "is fixed, is resolved (prodelided certa est)",
+    "grammar": "ADJ NOM S F + V PRES ACTIVE IND 3 S (prodelision)"
+  },
+  "cethegum": {
+    "lemma": "Cethegus, Cethegi",
+    "en": "Cethegus (Italian warrior slain by Aeneas)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "chaoniamque": {
+    "lemma": "Chaonia, Chaoniae",
+    "en": "and Chaonia (region of Epirus ruled by Helenus)",
+    "grammar": "N ACC S F (proper name) + TACKON"
+  },
+  "chaonio": {
+    "lemma": "Chaonius, Chaonia, Chaonium",
+    "en": "Chaonian (of Chaonia in Epirus)",
+    "grammar": "ADJ DAT S M"
+  },
+  "chaonios": {
+    "lemma": "Chaonius, Chaonia, Chaonium",
+    "en": "Chaonian (of Chaonia in Epirus)",
+    "grammar": "ADJ ACC P M"
+  },
+  "chimaera": {
+    "lemma": "Chimaera, Chimaerae",
+    "en": "the Chimaera (fire-breathing monster in the Underworld)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "chimaeram": {
+    "lemma": "Chimaera, Chimaerae",
+    "en": "the Chimaera (huge Trojan ship captained by Gyas)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "chloreaque": {
+    "lemma": "Chloreus, Chlorei",
+    "en": "and Chloreus (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name, Greek decl.) + TACKON"
+  },
+  "clitio": {
+    "lemma": "Clitius, Clitii",
+    "en": "Clitius (father of the Trojan warrior Eunaeus)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "cloanthus": {
+    "lemma": "Cloanthus, Cloanthi",
+    "en": "Cloanthus (Trojan captain of the ship Scylla)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "cloelia": {
+    "lemma": "Cloelia, Cloeliae",
+    "en": "Cloelia (Roman hostage who swam the Tiber to escape)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "clonus": {
+    "lemma": "Clonus, Cloni",
+    "en": "Clonus (craftsman who engraved Pallas's sword-belt)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "clytio": {
+    "lemma": "Clytius, Clytii",
+    "en": "than Clytius (Trojan father of Acmon and Menestheus)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "clytium": {
+    "lemma": "Clytius, Clytii",
+    "en": "Clytius (Trojan, son of Aeolus, slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "cocytique": {
+    "lemma": "Cocytus, Cocyti",
+    "en": "and of Cocytus (Underworld river of lamentation)",
+    "grammar": "N GEN S M (proper name) + TACKON"
+  },
+  "cocytusque": {
+    "lemma": "Cocytus, Cocyti",
+    "en": "and Cocytus (Underworld river of lamentation)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "coiisse": {
+    "lemma": "coeo, coire, coii, coitus",
+    "en": "to have met, clashed together",
+    "grammar": "V PERF ACTIVE INF"
+  },
+  "comitumque": {
+    "lemma": "comes, comitis",
+    "en": "and of companions, attendants",
+    "grammar": "N GEN P F + TACKON"
+  },
+  "complerant": {
+    "lemma": "compleo, complere, complevi, completus",
+    "en": "they had filled, crowded",
+    "grammar": "V PLUP ACTIVE IND 3 P (syncopated)"
+  },
+  "coroebus": {
+    "lemma": "Coroebus, Coroebi",
+    "en": "Coroebus (young Trojan ally, suitor of Cassandra)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "corybantiaque": {
+    "lemma": "Corybantius, Corybantia, Corybantium",
+    "en": "and Corybantian (of the priests of Cybele)",
+    "grammar": "ADJ NOM P N + TACKON"
+  },
+  "corynaeum": {
+    "lemma": "Corynaeus, Corynaei",
+    "en": "Corynaeus (Trojan warrior slain by Asilas)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "corynaeus": {
+    "lemma": "Corynaeus, Corynaei",
+    "en": "Corynaeus (Trojan comrade who led Misenus's funeral rites)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "cosas": {
+    "lemma": "Cosae, Cosarum",
+    "en": "Cosa (coastal town in Etruria)",
+    "grammar": "N ACC P F (proper name)"
+  },
+  "crearat": {
+    "lemma": "creo, creare, creavi, creatus",
+    "en": "had borne, brought forth",
+    "grammar": "V PLUP ACTIVE IND 3 S (syncopated)"
+  },
+  "cresia": {
+    "lemma": "Cresius, Cresia, Cresium",
+    "en": "Cretan (of Crete)",
+    "grammar": "ADJ ACC P N"
+  },
+  "cretaea": {
+    "lemma": "Cretaeus, Cretaea, Cretaeum",
+    "en": "Cretan (of Crete)",
+    "grammar": "ADJ ABL S F"
+  },
+  "cretaeis": {
+    "lemma": "Cretaeus, Cretaea, Cretaeum",
+    "en": "Cretan (of Crete)",
+    "grammar": "ADJ ABL P F"
+  },
+  "cretheu": {
+    "lemma": "Cretheus, Crethei",
+    "en": "Cretheus (Greek ally of Aeneas slain by Turnus)",
+    "grammar": "N VOC S M (proper name, Greek decl.)"
+  },
+  "croniumque": {
+    "lemma": "Cronius, Cronii",
+    "en": "and Cronius (Trojan warrior slain by Messapus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "crustumerique": {
+    "lemma": "Crustumeri, Crustumerorum",
+    "en": "and Crustumeri (ancient Sabine-Latin town)",
+    "grammar": "N NOM P M (proper name) + TACKON"
+  },
+  "cumaea": {
+    "lemma": "Cumaeus, Cumaea, Cumaeum",
+    "en": "Cumaean (of Cumae in Campania)",
+    "grammar": "ADJ NOM S F"
+  },
+  "cumaeam": {
+    "lemma": "Cumaeus, Cumaea, Cumaeum",
+    "en": "Cumaean (of Cumae in Campania)",
+    "grammar": "ADJ ACC S F"
+  },
+  "cupavo": {
+    "lemma": "Cupavo, Cupavonis",
+    "en": "Cupavo (Ligurian ally of Aeneas, son of Cycnus)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "cupencum": {
+    "lemma": "Cupencus, Cupenci",
+    "en": "Cupencus (Italian warrior-priest slain by Aeneas)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "curetum": {
+    "lemma": "Curetes, Curetum",
+    "en": "of the Curetes (ancient Cretan people and priests of Jove)",
+    "grammar": "N GEN P M (proper name)"
+  },
+  "custodibus": {
+    "lemma": "custos, custodis",
+    "en": "guards, watchmen",
+    "grammar": "N ABL P M"
+  },
+  "cybebe": {
+    "lemma": "Cybebe, Cybebes",
+    "en": "Cybebe, Cybele (Phrygian Great Mother goddess)",
+    "grammar": "N NOM S F (proper name, Greek decl.)"
+  },
+  "cybeli": {
+    "lemma": "Cybelus, Cybeli",
+    "en": "of Mount Cybelus (Phrygian mountain sacred to Cybele)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "cybelo": {
+    "lemma": "Cybelus, Cybeli",
+    "en": "to Mount Cybelus (sacred to Phrygian Cybele)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "cymodocea": {
+    "lemma": "Cymodocea, Cymodoceae",
+    "en": "Cymodocea (sea-nymph, formerly one of Aeneas's ships)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "cymodoceque": {
+    "lemma": "Cymodoce, Cymodoces",
+    "en": "and Cymodoce (a Nereid, sea-nymph in Neptune's train)",
+    "grammar": "N NOM S F (proper name, Greek decl.) + TACKON"
+  },
+  "dahae": {
+    "lemma": "Dahae, Daharum",
+    "en": "the Dahae (fierce Scythian tribe east of the Caspian)",
+    "grammar": "N NOM P M (proper name)"
+  },
+  "danae": {
+    "lemma": "Danae, Danaes",
+    "en": "Danaë (daughter of Acrisius, mythic founder of Ardea)",
+    "grammar": "N NOM S F (proper name, Greek decl.)"
+  },
+  "danai": {
+    "lemma": "Danai, Danaorum",
+    "en": "the Greeks (Danaans)",
+    "grammar": "N NOM P M (proper name)"
+  },
+  "danaique": {
+    "lemma": "Danai, Danaorum",
+    "en": "and the Greeks (Danaans)",
+    "grammar": "N NOM P M (proper name) + TACKON"
+  },
+  "danais": {
+    "lemma": "Danai, Danaorum",
+    "en": "with the Greeks (Danaans)",
+    "grammar": "N DAT P M (proper name)"
+  },
+  "danaos": {
+    "lemma": "Danai, Danaorum",
+    "en": "the Greeks (Danaans)",
+    "grammar": "N ACC P M (proper name)"
+  },
+  "danaosque": {
+    "lemma": "Danai, Danaorum",
+    "en": "and the Greeks (Danaans)",
+    "grammar": "N ACC P M (proper name) + TACKON"
+  },
+  "danaumque": {
+    "lemma": "Danai, Danaorum",
+    "en": "and of the Greeks (Danaans)",
+    "grammar": "N GEN P M (poetic gen. pl.) + TACKON"
+  },
+  "dardana": {
+    "lemma": "Dardanus, Dardana, Dardanum",
+    "en": "Dardanian, Trojan",
+    "grammar": "ADJ ACC P N"
+  },
+  "dardanides": {
+    "lemma": "Dardanides, Dardanidae",
+    "en": "descendant of Dardanus (i.e. Aeneas)",
+    "grammar": "N NOM S M (patronymic)"
+  },
+  "dardanidis": {
+    "lemma": "Dardanides, Dardanidae",
+    "en": "to the Trojans (descendants of Dardanus)",
+    "grammar": "N DAT P M (patronymic)"
+  },
+  "dareta": {
+    "lemma": "Dares, Daretis",
+    "en": "Dares (Trojan boxer defeated by Entellus)",
+    "grammar": "N ACC S M (proper name, Greek decl.)"
+  },
+  "daretaque": {
+    "lemma": "Dares, Daretis",
+    "en": "and Dares (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "dauni": {
+    "lemma": "Daunus, Dauni",
+    "en": "of Daunus (father of Turnus, legendary Apulian king)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "daunia": {
+    "lemma": "Daunius, Daunia, Daunium",
+    "en": "Daunian, Rutulian (of King Daunus)",
+    "grammar": "ADJ NOM S F (proper adjective)"
+  },
+  "daunius": {
+    "lemma": "Daunius, Daunia, Daunium",
+    "en": "Daunian, of Daunus (here Turnus, son of Daunus)",
+    "grammar": "ADJ NOM S M (proper adjective)"
+  },
+  "dauno": {
+    "lemma": "Daunus, Dauni",
+    "en": "for Daunus (father of Turnus)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "deiphobus": {
+    "lemma": "Deiphobus, Deiphobi",
+    "en": "Deiphobus (son of Priam, slain and mutilated at Troy)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "demodocumque": {
+    "lemma": "Demodocus, Demodoci",
+    "en": "and Demodocus (Trojan ally slain by Halaesus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "demoleo": {
+    "lemma": "Demoleos, Demolei",
+    "en": "from Demoleos (Greek warrior slain by Aeneas at Troy)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "demoleos": {
+    "lemma": "Demoleos, Demolei",
+    "en": "Demoleos (Greek warrior slain by Aeneas at Troy)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "demophoonta": {
+    "lemma": "Demophoon, Demophoontis",
+    "en": "Demophoon (Trojan warrior slain by Camilla)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "deorumque": {
+    "lemma": "deus, dei",
+    "en": "and of the gods",
+    "grammar": "N GEN P M + TACKON"
+  },
+  "dercenni": {
+    "lemma": "Dercennus, Dercenni",
+    "en": "of Dercennus (ancient king of the Laurentians)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "dictaea": {
+    "lemma": "Dictaeus, Dictaea, Dictaeum",
+    "en": "Dictaean, Cretan (of Mount Dicte in Crete)",
+    "grammar": "ADJ ACC P N (proper adjective)"
+  },
+  "dictaeos": {
+    "lemma": "Dictaeus, Dictaea, Dictaeum",
+    "en": "Dictaean, Cretan (of Mount Dicte in Crete)",
+    "grammar": "ADJ ACC P M (proper adjective)"
+  },
+  "didymaonis": {
+    "lemma": "Didymaon, Didymaonis",
+    "en": "of Didymaon (famed craftsman who made Nisus's shield)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "dindyma": {
+    "lemma": "Dindyma, Dindymorum",
+    "en": "Mount Dindyma (Phrygian peak sacred to Cybele)",
+    "grammar": "N NOM/ACC P N (proper name; mountain)"
+  },
+  "dionaeae": {
+    "lemma": "Dionaeus, Dionaea, Dionaeum",
+    "en": "Dionaean, daughter of Dione (epithet of Venus)",
+    "grammar": "ADJ DAT S F (proper adjective)"
+  },
+  "dioren": {
+    "lemma": "Diores, Dioris",
+    "en": "Diores (Trojan prince, son of Priam, slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "dioxippum": {
+    "lemma": "Dioxippus, Dioxippi",
+    "en": "Dioxippus (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "dodonaeosque": {
+    "lemma": "Dodonaeus, Dodonaea, Dodonaeum",
+    "en": "and Dodonaean, of Dodona (famed Epirus oracle)",
+    "grammar": "ADJ ACC P M (proper adjective) + TACKON"
+  },
+  "dolichaonis": {
+    "lemma": "Dolichaon, Dolichaonis",
+    "en": "of Dolichaon (father of the Trojan warrior Hebrus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "dolones": {
+    "lemma": "dolo, dolonis",
+    "en": "pikes, iron-tipped staves, concealed blades",
+    "grammar": "N ACC P M"
+  },
+  "dolonis": {
+    "lemma": "Dolon, Dolonis",
+    "en": "of Dolon (Trojan spy of the Iliad, father of Eumedes)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "dolopum": {
+    "lemma": "Dolopes, Dolopum",
+    "en": "of the Dolopes (Thessalian Greek warriors at Troy)",
+    "grammar": "N GEN P M (proper name; people)"
+  },
+  "dolopumque": {
+    "lemma": "Dolopes, Dolopum",
+    "en": "and of the Dolopes (Thessalian Greek warriors)",
+    "grammar": "N GEN P M (proper name; people) + TACKON"
+  },
+  "dolopumve": {
+    "lemma": "Dolopes, Dolopum",
+    "en": "or of the Dolopes (Thessalian Greek warriors)",
+    "grammar": "N GEN P M (proper name; people) + TACKON"
+  },
+  "dorica": {
+    "lemma": "Doricus, Dorica, Doricum",
+    "en": "Doric, Greek",
+    "grammar": "ADJ NOM/ACC P N (proper adjective)"
+  },
+  "dorycli": {
+    "lemma": "Doryclus, Dorycli",
+    "en": "of Doryclus (husband of the Trojan woman Beroe)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "drepani": {
+    "lemma": "Drepanum, Drepani",
+    "en": "of Drepanum (port in western Sicily where Anchises died)",
+    "grammar": "N GEN S N (proper name; city)"
+  },
+  "ducibusque": {
+    "lemma": "dux, ducis",
+    "en": "and to the leaders, and to the commanders",
+    "grammar": "N DAT/ABL P M + TACKON"
+  },
+  "dulichiumque": {
+    "lemma": "Dulichium, Dulichii",
+    "en": "and Dulichium (Ionian island in Ulysses' kingdom)",
+    "grammar": "N NOM S N (proper name; island) + TACKON"
+  },
+  "dymasque": {
+    "lemma": "Dymas, Dymantis",
+    "en": "and Dymas (Trojan warrior killed in Troy's fall)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "ebuso": {
+    "lemma": "Ebusus, Ebusi",
+    "en": "to Ebusus (Latin warrior burned by Corynaeus)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "echionium": {
+    "lemma": "Echionius, Echionia, Echionium",
+    "en": "Echionian, Theban (descended from Echion of Thebes)",
+    "grammar": "ADJ ACC S N (proper adjective)"
+  },
+  "electram": {
+    "lemma": "Electra, Electrae",
+    "en": "Electra (daughter of Atlas, mother of Dardanus)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "emathiona": {
+    "lemma": "Emathion, Emathionis",
+    "en": "Emathion (Trojan warrior slain by Liger)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "emuniit": {
+    "lemma": "emunio, emunire, emunivi, emunitus",
+    "en": "fortified, barricaded, secured",
+    "grammar": "V PERF ACTIVE IND 3 S"
+  },
+  "epeos": {
+    "lemma": "Epeos, Epei",
+    "en": "Epeos (Greek craftsman who built the Trojan Horse)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "epulonem": {
+    "lemma": "Epulo, Epulonis",
+    "en": "Epulo (Latin warrior slain by Achates)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "epytiden": {
+    "lemma": "Epytides, Epytidae",
+    "en": "Epytides (son of Epytus, guardian of young Ascanius)",
+    "grammar": "N ACC S M (proper name; patronymic)"
+  },
+  "epytides": {
+    "lemma": "Epytides, Epytidae",
+    "en": "Epytides (son of Epytus, guardian of young Ascanius)",
+    "grammar": "N NOM S M (proper name; patronymic)"
+  },
+  "epytus": {
+    "lemma": "Epytus, Epyti",
+    "en": "Epytus (Trojan warrior at the fall of Troy)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "equitumque": {
+    "lemma": "eques, equitis",
+    "en": "and of horsemen, and of cavalry",
+    "grammar": "N GEN P M + TACKON"
+  },
+  "erichaeten": {
+    "lemma": "Erichaetes, Erichaetae",
+    "en": "Erichaetes (son of Lycaon, Trojan ally slain by Messapus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "eridani": {
+    "lemma": "Eridanus, Eridani",
+    "en": "of the Eridanus (mythic river, identified with the Po)",
+    "grammar": "N GEN S M (proper name; river)"
+  },
+  "eriphylen": {
+    "lemma": "Eriphyle, Eriphyles",
+    "en": "Eriphyle (wife who betrayed Amphiaraus, slain by her son)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "erudiit": {
+    "lemma": "erudio, erudire, erudivi, eruditus",
+    "en": "trained, instructed, educated",
+    "grammar": "V PERF ACTIVE IND 3 S"
+  },
+  "erymanta": {
+    "lemma": "Erymas, Erymantis",
+    "en": "Erymas (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "erymantho": {
+    "lemma": "Erymanthus, Erymanthi",
+    "en": "on Mount Erymanthus (mountain in Arcadia)",
+    "grammar": "N ABL S M (proper name; mountain)"
+  },
+  "eryx": {
+    "lemma": "Eryx, Erycis",
+    "en": "Eryx (Sicilian boxer, Venus's son; also Mt Eryx)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "etruria": {
+    "lemma": "Etruria, Etruriae",
+    "en": "Etruria (region of central Italy north of the Tiber)",
+    "grammar": "N NOM S F (proper name; region)"
+  },
+  "etrusca": {
+    "lemma": "Etruscus, Etrusca, Etruscum",
+    "en": "Etruscan, of Etruria",
+    "grammar": "ADJ NOM S F (proper adjective)"
+  },
+  "etruscam": {
+    "lemma": "Etruscus, Etrusca, Etruscum",
+    "en": "Etruscan, of Etruria",
+    "grammar": "ADJ ACC S F (proper adjective)"
+  },
+  "etrusci": {
+    "lemma": "Etruscus, Etrusca, Etruscum",
+    "en": "the Etruscans; Etruscan",
+    "grammar": "ADJ NOM P M (proper adjective; substantive)"
+  },
+  "etruscique": {
+    "lemma": "Etruscus, Etrusca, Etruscum",
+    "en": "and Etruscan, and of Etruria",
+    "grammar": "ADJ NOM P M (proper adjective) + TACKON"
+  },
+  "etruscis": {
+    "lemma": "Etruscus, Etrusca, Etruscum",
+    "en": "Etruscan, of Etruria",
+    "grammar": "ADJ DAT/ABL P N (proper adjective)"
+  },
+  "etrusco": {
+    "lemma": "Etruscus, Etrusca, Etruscum",
+    "en": "Etruscan (collective singular: the Etruscans)",
+    "grammar": "ADJ DAT/ABL S M (proper adjective; substantive)"
+  },
+  "euandrus": {
+    "lemma": "Euandrus, Euandri",
+    "en": "Evander (Arcadian king at Pallanteum, father of Pallas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "euanthen": {
+    "lemma": "Euanthes, Euanthae",
+    "en": "Evanthes (Phrygian Trojan ally slain by Mezentius)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "euboicae": {
+    "lemma": "Euboicus, Euboica, Euboicum",
+    "en": "Euboean (of Cumae, founded from Euboea)",
+    "grammar": "ADJ GEN S F (proper adjective)"
+  },
+  "euboico": {
+    "lemma": "Euboicus, Euboica, Euboicum",
+    "en": "Euboean (of the coast near Cumae and Baiae)",
+    "grammar": "ADJ ABL S N (proper adjective)"
+  },
+  "euboïcis": {
+    "lemma": "Euboicus, Euboica, Euboicum",
+    "en": "Euboean (of Cumae, founded from Euboea)",
+    "grammar": "ADJ DAT P F (proper adjective)"
+  },
+  "eumedes": {
+    "lemma": "Eumedes, Eumedis",
+    "en": "Eumedes (son of Dolon, Trojan warrior slain by Turnus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "eumelus": {
+    "lemma": "Eumelus, Eumeli",
+    "en": "Eumelus (Trojan who reports the burning of the ships)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "eunaeum": {
+    "lemma": "Eunaeus, Eunaei",
+    "en": "Eunaeus (son of Clitius, Trojan slain by Camilla)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "eurystheo": {
+    "lemma": "Eurystheus, Eurysthei",
+    "en": "Eurystheus (king who imposed the Labours on Hercules)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "eurytides": {
+    "lemma": "Eurytides, Eurytidae",
+    "en": "son of Eurytus (patronymic of the artisan Clonus)",
+    "grammar": "N NOM S M (proper name; patronymic)"
+  },
+  "eurytion": {
+    "lemma": "Eurytion, Eurytionis",
+    "en": "Eurytion (brother of Pandarus, archer in Book 5 games)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "evadnenque": {
+    "lemma": "Evadne, Evadnes",
+    "en": "and Evadne (wife of Capaneus, leapt onto his pyre)",
+    "grammar": "N ACC S F (proper name) + TACKON"
+  },
+  "evandrus": {
+    "lemma": "Evandrus, Evandri",
+    "en": "Evander (Arcadian king at Pallanteum, father of Pallas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "excierat": {
+    "lemma": "excieo, exciere, excivi, excitus",
+    "en": "had roused, had called forth, had drawn out",
+    "grammar": "V PLUP ACTIVE IND 3 S"
+  },
+  "exierat": {
+    "lemma": "exeo, exire, exii, exitus",
+    "en": "had gone out, had marched forth",
+    "grammar": "V PLUP ACTIVE IND 3 S"
+  },
+  "explerit": {
+    "lemma": "expleo, explere, explevi, expletus",
+    "en": "had paid in full, had fulfilled (a penalty)",
+    "grammar": "V PERF ACTIVE SUB 3 S (syncopated expleverit)"
+  },
+  "explesse": {
+    "lemma": "expleo, explere, explevi, expletus",
+    "en": "to have sated, to have filled full",
+    "grammar": "V PERF ACTIVE INF (syncopated explevisse)"
+  },
+  "expostaque": {
+    "lemma": "expono, exponere, exposui, expositus",
+    "en": "and exposed (syncopated for exposita)",
+    "grammar": "VPAR PERF PASSIVE NOM S F (syncopated) + TACKON"
+  },
+  "exsulibusne": {
+    "lemma": "exsul, exsulis",
+    "en": "to exiles? (question with -ne)",
+    "grammar": "N DAT P C + TACKON (question)"
+  },
+  "extinxem": {
+    "lemma": "extinguo, extinguere, extinxi, extinctus",
+    "en": "I would have wiped out, extinguished",
+    "grammar": "V PLUP ACTIVE SUB 1 S (syncopated extinxissem)"
+  },
+  "fabarimque": {
+    "lemma": "Fabaris, Fabaris",
+    "en": "and the Fabaris (Sabine river, tributary of the Tiber)",
+    "grammar": "N ACC S M (proper name; river) + TACKON"
+  },
+  "fadumque": {
+    "lemma": "Fadus, Fadi",
+    "en": "and Fadus (Rutulian warrior slain in sleep by Euryalus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "feronia": {
+    "lemma": "Feronia, Feroniae",
+    "en": "Feronia (Italian goddess of groves and springs)",
+    "grammar": "N NOM S F (proper name; goddess)"
+  },
+  "fescenninas": {
+    "lemma": "Fescenninus, Fescennina, Fescenninum",
+    "en": "Fescennine (of Fescennium, town in southern Etruria)",
+    "grammar": "ADJ ACC P F (proper adjective)"
+  },
+  "flaviniaque": {
+    "lemma": "Flavinius, Flavinia, Flavinium",
+    "en": "and Flavinian (of Flavinium, town near Mt Soracte)",
+    "grammar": "ADJ ACC P N (proper adjective) + TACKON"
+  },
+  "foedasti": {
+    "lemma": "foedo, foedare, foedavi, foedatus",
+    "en": "you have defiled, polluted, disfigured",
+    "grammar": "V PERF ACTIVE IND 2 S (syncopated foedavisti)"
+  },
+  "forulosque": {
+    "lemma": "Foruli, Forulorum",
+    "en": "and Foruli (Sabine village in central Italy)",
+    "grammar": "N ACC P M (proper name; town) + TACKON"
+  },
+  "fuat": {
+    "lemma": "sum, esse, fui, futurus",
+    "en": "may be, be (archaic pres. subj. for sit)",
+    "grammar": "V PRES ACTIVE SUB 3 S (archaic)"
+  },
+  "fugarat": {
+    "lemma": "fugo, fugare, fugavi, fugatus",
+    "en": "had put to flight, had chased away",
+    "grammar": "V PLUP ACTIVE IND 3 S (syncopated fugaverat)"
+  },
+  "gabinae": {
+    "lemma": "Gabinus, Gabina, Gabinum",
+    "en": "Gabine, of Gabii (ancient Latin town east of Rome)",
+    "grammar": "ADJ GEN S F (proper adjective)"
+  },
+  "gabino": {
+    "lemma": "Gabinus, Gabina, Gabinum",
+    "en": "Gabine (ceremonial style of girding the toga)",
+    "grammar": "ADJ ABL S M (proper adjective)"
+  },
+  "galaesi": {
+    "lemma": "Galaesus, Galaesi",
+    "en": "of Galaesus (just Latin elder slain trying to make peace)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "galaesus": {
+    "lemma": "Galaesus, Galaesi",
+    "en": "Galaesus (just Latin elder slain trying to make peace)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "ganges": {
+    "lemma": "Ganges, Gangis",
+    "en": "the Ganges (great river of India)",
+    "grammar": "N NOM S M (proper name; river)"
+  },
+  "garamantide": {
+    "lemma": "Garamantis, Garamantidis",
+    "en": "Garamantian (of the Garamantes, Libyan people)",
+    "grammar": "ADJ ABL S F (proper adjective)"
+  },
+  "gargani": {
+    "lemma": "Garganus, Gargani",
+    "en": "of Mount Garganus (Apulian mountain promontory)",
+    "grammar": "N GEN S M (proper name; mountain)"
+  },
+  "geloi": {
+    "lemma": "Gelous, Geloa, Geloum",
+    "en": "Geloan, of Gela (city on Sicily's southern coast)",
+    "grammar": "ADJ NOM P M (proper adjective)"
+  },
+  "gelonos": {
+    "lemma": "Geloni, Gelonorum",
+    "en": "the Geloni (arrow-bearing Scythian steppe people)",
+    "grammar": "N ACC P M (proper name; people)"
+  },
+  "geticis": {
+    "lemma": "Geticus, Getica, Geticum",
+    "en": "Getic, Thracian (of the Getae, a Thracian tribe)",
+    "grammar": "ADJ DAT P N (proper adjective)"
+  },
+  "getis": {
+    "lemma": "Getae, Getarum",
+    "en": "against the Getae (Thracian people on the Danube)",
+    "grammar": "N DAT P M (proper name; people)"
+  },
+  "gnosius": {
+    "lemma": "Gnosius, Gnosia, Gnosium",
+    "en": "Cnossian, Cretan (of Cnossus in Crete)",
+    "grammar": "ADJ NOM S M (proper adjective)"
+  },
+  "gorgona": {
+    "lemma": "Gorgo, Gorgonis",
+    "en": "the Gorgon (Medusa's head on Minerva's aegis)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "gorgone": {
+    "lemma": "Gorgo, Gorgonis",
+    "en": "the Gorgon (Medusa's head on Minerva's aegis)",
+    "grammar": "N ABL S F (proper name)"
+  },
+  "gorgoneis": {
+    "lemma": "Gorgoneus, Gorgonea, Gorgoneum",
+    "en": "Gorgonian, of the Gorgons (serpent-haired monsters)",
+    "grammar": "ADJ ABL P N (proper adjective)"
+  },
+  "gorgones": {
+    "lemma": "Gorgo, Gorgonis",
+    "en": "the Gorgons (serpent-haired monsters at Hades' gate)",
+    "grammar": "N NOM P F (proper name)"
+  },
+  "gradivumque": {
+    "lemma": "Gradivus, Gradivi",
+    "en": "and Gradivus (cult title of Mars, god of war)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "grais": {
+    "lemma": "Grai, Graiorum",
+    "en": "to, by, or for the Greeks",
+    "grammar": "N DAT/ABL P M (proper name)"
+  },
+  "graiugenum": {
+    "lemma": "Graiugena, Graiugenae",
+    "en": "of the Greeks, of Greek-born men",
+    "grammar": "N GEN P M (poetic gen. pl.)"
+  },
+  "graiugenumque": {
+    "lemma": "Graiugena, Graiugenae",
+    "en": "and of the Greeks, and of Greek-born men",
+    "grammar": "N GEN P M (poetic gen. pl.) + TACKON"
+  },
+  "graviscae": {
+    "lemma": "Graviscae, Graviscarum",
+    "en": "Graviscae (unhealthy coastal Etruscan town)",
+    "grammar": "N NOM P F (proper name; town)"
+  },
+  "gubernaclo": {
+    "lemma": "gubernaculum, gubernaculi",
+    "en": "to or with the helm, rudder",
+    "grammar": "N DAT/ABL S N (syncopated)"
+  },
+  "gubernaclum": {
+    "lemma": "gubernaculum, gubernaculi",
+    "en": "helm, rudder, steering-oar",
+    "grammar": "N ACC S N (syncopated)"
+  },
+  "gyaroque": {
+    "lemma": "Gyaros, Gyari",
+    "en": "and from Gyaros (small Cycladic island anchoring Delos)",
+    "grammar": "N ABL S F (proper name; island) + TACKON"
+  },
+  "gyas": {
+    "lemma": "Gyas, Gyae",
+    "en": "Gyas (Trojan warrior, captain of the ship Chimaera)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "gygen": {
+    "lemma": "Gyges, Gygae",
+    "en": "Gyges (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "gylippo": {
+    "lemma": "Gylippus, Gylippi",
+    "en": "for Gylippus (Arcadian father of nine sons aiding Aeneas)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "hadriacas": {
+    "lemma": "Hadriacus, Hadriaca, Hadriacum",
+    "en": "Adriatic, of the Adriatic Sea",
+    "grammar": "ADJ ACC P F (proper adjective)"
+  },
+  "haemon": {
+    "lemma": "Haemon, Haemonis",
+    "en": "Haemon (Rutulian warrior attacking the Trojan camp)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "haemonides": {
+    "lemma": "Haemonides, Haemonidae",
+    "en": "Haemonides (Italian priest of Apollo slain by Aeneas)",
+    "grammar": "N NOM S M (proper name; patronymic)"
+  },
+  "halaesi": {
+    "lemma": "Halaesus, Halaesi",
+    "en": "of Halaesus (Campanian/Auruncan ally of Turnus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "halaesum": {
+    "lemma": "Halaesus, Halaesi",
+    "en": "Halaesus (Campanian/Auruncan ally of Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "halaesus": {
+    "lemma": "Halaesus, Halaesi",
+    "en": "Halaesus (Campanian/Auruncan ally of Turnus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "haliumque": {
+    "lemma": "Halius, Halii",
+    "en": "and Halius (Trojan defender slain by Turnus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "halym": {
+    "lemma": "Halys, Halyos",
+    "en": "Halys (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "hammone": {
+    "lemma": "Hammon, Hammonis",
+    "en": "from Hammon (Libyan Jupiter, father of King Iarbas)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "harpalycumque": {
+    "lemma": "Harpalycus, Harpalyci",
+    "en": "and Harpalycus (Trojan warrior slain by Camilla)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "harpyiae": {
+    "lemma": "Harpyia, Harpyiae",
+    "en": "the Harpies (winged bird-monsters of the Strophades)",
+    "grammar": "N NOM P F (proper name)"
+  },
+  "harpyiaeque": {
+    "lemma": "Harpyia, Harpyiae",
+    "en": "and the Harpies (winged bird-monsters)",
+    "grammar": "N NOM P F (proper name) + TACKON"
+  },
+  "harpyias": {
+    "lemma": "Harpyia, Harpyiae",
+    "en": "the Harpies (winged bird-monsters of the Strophades)",
+    "grammar": "N ACC P F (proper name)"
+  },
+  "hebri": {
+    "lemma": "Hebrus, Hebri",
+    "en": "of the Hebrus (chief river of Thrace, haunt of Mars)",
+    "grammar": "N GEN S M (proper name; river)"
+  },
+  "helenor": {
+    "lemma": "Helenor, Helenoris",
+    "en": "Helenor (young Trojan warrior, son of a Maeonian king)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "helenus": {
+    "lemma": "Helenus, Heleni",
+    "en": "Helenus (prophetic son of Priam, king in Epirus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "helicona": {
+    "lemma": "Helicon, Heliconis",
+    "en": "Mount Helicon (Boeotian mountain sacred to the Muses)",
+    "grammar": "N ACC S M (proper name; mountain)"
+  },
+  "helori": {
+    "lemma": "Helorus, Helori",
+    "en": "of the Helorus (river in south-eastern Sicily)",
+    "grammar": "N GEN S M (proper name; river)"
+  },
+  "helymus": {
+    "lemma": "Helymus, Helymi",
+    "en": "Helymus (Sicilian youth, runner in Anchises' games)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "herbesumque": {
+    "lemma": "Herbesus, Herbesi",
+    "en": "and Herbesus (Rutulian warrior slain by Euryalus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "herculeoque": {
+    "lemma": "Herculeus, Herculea, Herculeum",
+    "en": "and Herculean, and of Hercules (lion-skin cloak)",
+    "grammar": "ADJ ABL S M (proper adjective) + TACKON"
+  },
+  "hermionen": {
+    "lemma": "Hermione, Hermiones",
+    "en": "Hermione (daughter of Menelaus and Helen)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "hernica": {
+    "lemma": "Hernicus, Hernica, Hernicum",
+    "en": "Hernican, of the Hernici (hill people of Latium)",
+    "grammar": "ADJ ACC P N (proper adjective)"
+  },
+  "hesperidum": {
+    "lemma": "Hesperides, Hesperidum; Hesperis, Hesperidis",
+    "en": "of the Hesperides (western nymphs); western, Italian (waters)",
+    "grammar": "N GEN P F (proper name); ADJ GEN P F"
+  },
+  "hiberas": {
+    "lemma": "Hiberus, Hibera, Hiberum",
+    "en": "Iberian, Spanish (Geryon's cattle)",
+    "grammar": "ADJ ACC P F (proper adjective)"
+  },
+  "hibero": {
+    "lemma": "Hiberus, Hibera, Hiberum",
+    "en": "Iberian, western (sea where the sun sets)",
+    "grammar": "ADJ ABL S M (proper adjective)"
+  },
+  "hicetaoniusque": {
+    "lemma": "Hicetaonius, Hicetaonia, Hicetaonium",
+    "en": "and son of Hicetaon (epithet of Trojan Thymoetes)",
+    "grammar": "ADJ NOM S M (patronymic) + TACKON"
+  },
+  "himellae": {
+    "lemma": "Himella, Himellae",
+    "en": "of the Himella (Sabine river feeding the Tiber)",
+    "grammar": "N GEN S M (proper name; river)"
+  },
+  "hippocoöntis": {
+    "lemma": "Hippocoon, Hippocoontis",
+    "en": "of Hippocoön (son of Hyrtacus, archer in Anchises' games)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "hippotaden": {
+    "lemma": "Hippotades, Hippotadae",
+    "en": "son of Hippotas (Amastrus, Trojan slain by Camilla)",
+    "grammar": "N ACC S M (proper name; patronymic)"
+  },
+  "hisbo": {
+    "lemma": "Hisbo, Hisbonis",
+    "en": "Hisbo (Rutulian warrior slain by Pallas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "hominesque": {
+    "lemma": "homo, hominis",
+    "en": "and human beings, and mortals",
+    "grammar": "N NOM P M + TACKON"
+  },
+  "homolen": {
+    "lemma": "Homole, Homoles",
+    "en": "Mount Homole (Thessalian mountain, haunt of Centaurs)",
+    "grammar": "N ACC S F (proper name; mountain)"
+  },
+  "horrificant": {
+    "lemma": "horrifico, horrificare, horrificavi, horrificatus",
+    "en": "they terrify, they fill with dread",
+    "grammar": "V PRES ACTIVE IND 3 P"
+  },
+  "hydaspen": {
+    "lemma": "Hydaspes, Hydaspis",
+    "en": "Hydaspes (Trojan warrior slain by Sacrator)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "hylaeumque": {
+    "lemma": "Hylaeus, Hylaei",
+    "en": "and Hylaeus (Centaur slain by Hercules)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "hyllo": {
+    "lemma": "Hyllus, Hylli",
+    "en": "Hyllus (Trojan warrior slain by Turnus)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "hypanisque": {
+    "lemma": "Hypanis, Hypanis",
+    "en": "and Hypanis (Trojan warrior who falls on Troy's last night)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "hyrtacidae": {
+    "lemma": "Hyrtacides, Hyrtacidae",
+    "en": "of the son of Hyrtacus (Hippocoön, Trojan archer)",
+    "grammar": "N GEN S M (proper name; patronymic)"
+  },
+  "hyrtacides": {
+    "lemma": "Hyrtacides, Hyrtacidae",
+    "en": "son of Hyrtacus (Nisus, Trojan friend of Euryalus)",
+    "grammar": "N NOM S M (proper name; patronymic)"
+  },
+  "iaera": {
+    "lemma": "Iaera, Iaerae",
+    "en": "Iaera (woodland nymph, mother of Pandarus and Bitias)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "iapyge": {
+    "lemma": "Iapyx, Iapygis",
+    "en": "by the Iapyx (northwest wind); Apulian, Iapygian (horse)",
+    "grammar": "N ABL S M (proper name; wind); ADJ ABL S M"
+  },
+  "iapygis": {
+    "lemma": "Iapyx, Iapygis",
+    "en": "Iapygian, Apulian (of Mount Garganus in Apulia)",
+    "grammar": "ADJ GEN S M (proper adjective)"
+  },
+  "iapyx": {
+    "lemma": "Iapyx, Iapygis",
+    "en": "Iapyx (Trojan healer, beloved of Apollo, who tends Aeneas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "iaside": {
+    "lemma": "Iasides, Iasidae",
+    "en": "son of Iasius (Aeneas' helmsman Palinurus)",
+    "grammar": "N VOC S M (proper name; patronymic)"
+  },
+  "iasides": {
+    "lemma": "Iasides, Iasidae",
+    "en": "son of Iasius (patronymic of the Trojan healer Iapyx)",
+    "grammar": "N NOM S M (proper name; patronymic)"
+  },
+  "iasiusque": {
+    "lemma": "Iasius, Iasii",
+    "en": "and Iasius (brother of Dardanus, Trojan ancestor from Italy)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "idaea": {
+    "lemma": "Idaeus, Idaea, Idaeum",
+    "en": "Idaean, of Mount Ida (near Troy; epithet of Cybele)",
+    "grammar": "ADJ NOM/ABL/VOC S F (proper adjective)"
+  },
+  "idaeae": {
+    "lemma": "Idaeus, Idaea, Idaeum",
+    "en": "Idaean, of Mount Ida (of Cybele; or Idaean pines)",
+    "grammar": "ADJ GEN S / NOM P F (proper adjective)"
+  },
+  "idaeas": {
+    "lemma": "Idaeus, Idaea, Idaeum",
+    "en": "Idaean, of Mount Ida (Phrygian/Trojan cities)",
+    "grammar": "ADJ ACC P F (proper adjective)"
+  },
+  "idaeique": {
+    "lemma": "Idaeus, Idaea, Idaeum",
+    "en": "and Idaean, and of Mount Ida (Cybele's attendants)",
+    "grammar": "ADJ NOM P M (proper adjective) + TACKON"
+  },
+  "idaeo": {
+    "lemma": "Idaeus, Idaea, Idaeum",
+    "en": "Idaean, of Mount Ida (Trojan Alcanor)",
+    "grammar": "ADJ ABL S M (proper adjective)"
+  },
+  "idaeos": {
+    "lemma": "Idaeus, Idaea, Idaeum",
+    "en": "Idaean, of Mount Ida (the Trojan plains)",
+    "grammar": "ADJ ACC P M (proper adjective)"
+  },
+  "idaeumque": {
+    "lemma": "Idaeus, Idaea, Idaeum; Idaeus, Idaei",
+    "en": "and Idaean (of Mt Ida); and Idaeus (Priam's charioteer)",
+    "grammar": "ADJ NOM S N / ACC S M + TACKON; N ACC S M (proper name) + TACKON"
+  },
+  "idaeus": {
+    "lemma": "Idaeus, Idaea, Idaeum; Idaeus, Idaei",
+    "en": "Idaean (of Mt Ida in Crete); Idaeus (a Trojan warrior)",
+    "grammar": "ADJ NOM S M (proper adjective); N NOM S M (proper name)"
+  },
+  "idaliaeque": {
+    "lemma": "Idalius, Idalia, Idalium",
+    "en": "and Idalian, and of Idalium (Venus' sacred site in Cyprus)",
+    "grammar": "ADJ NOM P F (proper adjective) + TACKON"
+  },
+  "idaliumque": {
+    "lemma": "Idalium, Idalii",
+    "en": "and Idalium (Cypriot mountain town sacred to Venus)",
+    "grammar": "N NOM S N (proper name; town) + TACKON"
+  },
+  "idmon": {
+    "lemma": "Idmon, Idmonis",
+    "en": "Idmon (Rutulian herald sent by Turnus to Aeneas)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "idomenea": {
+    "lemma": "Idomeneus, Idomenei",
+    "en": "Idomeneus (exiled Cretan king who settled in southern Italy)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "idomenei": {
+    "lemma": "Idomeneus, Idomenei",
+    "en": "of Idomeneus (Cretan king exiled after the Trojan War)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "idomeneus": {
+    "lemma": "Idomeneus, Idomenei",
+    "en": "Idomeneus (exiled Cretan king settled in Calabria)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "iliadum": {
+    "lemma": "Ilias, Iliadis",
+    "en": "of the Trojan women",
+    "grammar": "N GEN P F (proper name)"
+  },
+  "iliadumque": {
+    "lemma": "Ilias, Iliadis",
+    "en": "and of the Trojan women",
+    "grammar": "N GEN P F (proper name) + TACKON"
+  },
+  "ilusque": {
+    "lemma": "Ilus, Ili",
+    "en": "and Ilus (Trojan ancestor, eponymous founder of Ilium)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "ilva": {
+    "lemma": "Ilva, Ilvae",
+    "en": "Ilva (Elba, iron-rich island aiding Aeneas)",
+    "grammar": "N NOM S F (proper name; island)"
+  },
+  "imaona": {
+    "lemma": "Imaon, Imaonis",
+    "en": "Imaon (Italian ally of Turnus shielded by Halaesus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "imbrasidas": {
+    "lemma": "Imbrasides, Imbrasidae",
+    "en": "sons of Imbrasus (Glaucus and Lades, Lycian allies of Aeneas)",
+    "grammar": "N ACC P M (proper name; patronymic)"
+  },
+  "imbrasides": {
+    "lemma": "Imbrasides, Imbrasidae",
+    "en": "son of Imbrasus (Asius, Lycian defender of the Trojan camp)",
+    "grammar": "N NOM S M (proper name; patronymic)"
+  },
+  "imbrasus": {
+    "lemma": "Imbrasus, Imbrasi",
+    "en": "Imbrasus (Lycian father of Glaucus, Lades, and Asius)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "immugiit": {
+    "lemma": "immugio, immugire, immugii",
+    "en": "bellowed within, roared deeply",
+    "grammar": "V PERF ACTIVE IND 3 S"
+  },
+  "implessemque": {
+    "lemma": "impleo, implere, implevi, impletus",
+    "en": "and I would have filled",
+    "grammar": "V PLUP ACTIVE SUB 1 S (syncopated implevissem) + TACKON"
+  },
+  "inluvies": {
+    "lemma": "illuvies, illuviei",
+    "en": "filth, grime, squalor",
+    "grammar": "N NOM S F (unassimilated)"
+  },
+  "inousque": {
+    "lemma": "Inous, Inoa, Inoum",
+    "en": "and son of Ino (epithet of the sea-god Palaemon)",
+    "grammar": "ADJ NOM S M (proper adjective) + TACKON"
+  },
+  "inritata": {
+    "lemma": "irrito, irritare, irritavi, irritatus",
+    "en": "provoked, angered, incensed",
+    "grammar": "VPAR PERF PASSIVE NOM S F (unassimilated)"
+  },
+  "inritatque": {
+    "lemma": "irrito, irritare, irritavi, irritatus",
+    "en": "and provokes, and taunts",
+    "grammar": "V PRES ACTIVE IND 3 S (unassimilated) + TACKON"
+  },
+  "insignibat": {
+    "lemma": "insignio, insignire, insignivi, insignitus",
+    "en": "adorned, emblazoned, marked",
+    "grammar": "V IMPF ACTIVE IND 3 S (poetic form)"
+  },
+  "iollan": {
+    "lemma": "Iollas, Iollae",
+    "en": "Iollas (Trojan warrior struck down by Catillus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "ionioque": {
+    "lemma": "Ionius, Ionia, Ionium",
+    "en": "and Ionian (the sea between Greece and southern Italy)",
+    "grammar": "ADJ ABL S N (proper adjective) + TACKON"
+  },
+  "iphitus": {
+    "lemma": "Iphitus, Iphiti",
+    "en": "Iphitus (aged Trojan warrior fighting beside Aeneas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "ismara": {
+    "lemma": "Ismara, Ismarorum",
+    "en": "Ismara (Thracian mountain town, homeland of Trojan allies)",
+    "grammar": "N NOM P N (proper name; town)"
+  },
+  "italides": {
+    "lemma": "Italis, Italidis",
+    "en": "Italian women (Camilla's warrior-maidens)",
+    "grammar": "N NOM P F (proper name)"
+  },
+  "ixiona": {
+    "lemma": "Ixion, Ixionis",
+    "en": "Ixion (Lapith king punished in Tartarus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "lacaenae": {
+    "lemma": "Lacaena, Lacaenae",
+    "en": "of the Spartan woman (Helen of Troy)",
+    "grammar": "N/ADJ GEN S F (proper name)"
+  },
+  "lacedaemona": {
+    "lemma": "Lacedaemon, Lacedaemonis",
+    "en": "Lacedaemon, Sparta (Greek city from which Paris took Helen)",
+    "grammar": "N ACC S F (proper name; city)"
+  },
+  "lacedaemoniosque": {
+    "lemma": "Lacedaemonius, Lacedaemonia, Lacedaemonium",
+    "en": "and Spartan, and Lacedaemonian (marriage to Hermione)",
+    "grammar": "ADJ ACC P M (proper adjective) + TACKON"
+  },
+  "lacrumantumque": {
+    "lemma": "lacrimo, lacrimare, lacrimavi, lacrimatus",
+    "en": "and of weeping, and of tearful",
+    "grammar": "VPAR PRES ACTIVE GEN P C (poetic -um; archaic lacrum-) + TACKON"
+  },
+  "lacuaria": {
+    "lemma": "lacuar, lacuaris",
+    "en": "coffered ceiling; panelled ceiling",
+    "grammar": "N ACC P N"
+  },
+  "laden": {
+    "lemma": "Lades, Ladae",
+    "en": "Lades (Lycian son of Imbrasus, Trojan ally slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "ladona": {
+    "lemma": "Ladon, Ladonis",
+    "en": "Ladon (Arcadian warrior on Pallas's side, slain by Halaesus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "laertia": {
+    "lemma": "Laertius, Laertia, Laertium",
+    "en": "of Laertes, Laertian (father of Ulysses)",
+    "grammar": "ADJ ACC P N (proper adjective)"
+  },
+  "lagus": {
+    "lemma": "Lagus, Lagi",
+    "en": "Lagus (Latin warrior, first slain by Pallas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "lamyrumque": {
+    "lemma": "Lamyrus, Lamyri",
+    "en": "and Lamyrus (Rutulian slain by Nisus in the night raid)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "laomedontiadae": {
+    "lemma": "Laomedontiades, Laomedontiadae",
+    "en": "sons of Laomedon (Trojans, mocked for Laomedon's perjury)",
+    "grammar": "N VOC P M (proper name)"
+  },
+  "laomedontiaden": {
+    "lemma": "Laomedontiades, Laomedontiadae",
+    "en": "son of Laomedon (Priam, king of Troy)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "larinaque": {
+    "lemma": "Larina, Larinae",
+    "en": "and Larina (Italian warrior maiden attending Camilla)",
+    "grammar": "N NOM S F (proper name) + TACKON"
+  },
+  "larisaeus": {
+    "lemma": "Larisaeus, Larisaea, Larisaeum",
+    "en": "of Larissa, Thessalian (epithet of Achilles)",
+    "grammar": "ADJ NOM S M (proper adjective)"
+  },
+  "latagum": {
+    "lemma": "Latagus, Latagi",
+    "en": "Latagus (Trojan-side warrior slain by Mezentius with a boulder)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "latonaeque": {
+    "lemma": "Latona, Latonae",
+    "en": "and of Latona (mother of Apollo and Diana)",
+    "grammar": "N GEN S F (proper name) + TACKON"
+  },
+  "laurente": {
+    "lemma": "Laurens, Laurentis",
+    "en": "Laurentine, of Laurentum (King Latinus's city in Latium)",
+    "grammar": "ADJ ABL S F/N"
+  },
+  "laurentem": {
+    "lemma": "Laurens, Laurentis",
+    "en": "Laurentine, of Laurentum (in Latium)",
+    "grammar": "ADJ ACC S M"
+  },
+  "laurentes": {
+    "lemma": "Laurens, Laurentis",
+    "en": "Laurentine; the Laurentines (people of Laurentum)",
+    "grammar": "ADJ NOM/VOC P M/F"
+  },
+  "laurenti": {
+    "lemma": "Laurens, Laurentis",
+    "en": "Laurentine, of Laurentum (in Latium)",
+    "grammar": "ADJ DAT/ABL S"
+  },
+  "laurentibus": {
+    "lemma": "Laurens, Laurentis",
+    "en": "Laurentine; to/for the Laurentines (people of Laurentum)",
+    "grammar": "ADJ DAT/ABL P"
+  },
+  "laurentis": {
+    "lemma": "Laurens, Laurentis",
+    "en": "of Laurentum, Laurentine; the Laurentines (acc. pl.)",
+    "grammar": "ADJ GEN S; ACC P M"
+  },
+  "laurentisne": {
+    "lemma": "Laurens, Laurentis",
+    "en": "Laurentine? (of Laurentum; -ne marks a question)",
+    "grammar": "ADJ ACC P M + TACKON (question)"
+  },
+  "laurentum": {
+    "lemma": "Laurens, Laurentis",
+    "en": "of the Laurentines (people of Laurentum)",
+    "grammar": "ADJ GEN P M (substantive)"
+  },
+  "laurentumque": {
+    "lemma": "Laurens, Laurentis",
+    "en": "and of the Laurentines (people of Laurentum)",
+    "grammar": "ADJ GEN P M (substantive) + TACKON"
+  },
+  "ledaeam": {
+    "lemma": "Ledaeus, Ledaea, Ledaeum",
+    "en": "of Leda, Leda's descendant (epithet of Hermione)",
+    "grammar": "ADJ ACC S F (proper adjective)"
+  },
+  "ledaeamque": {
+    "lemma": "Ledaeus, Ledaea, Ledaeum",
+    "en": "and of Leda, Leda's daughter (epithet of Helen)",
+    "grammar": "ADJ ACC S F (proper adjective) + TACKON"
+  },
+  "lelegas": {
+    "lemma": "Leleges, Lelegum",
+    "en": "the Leleges (ancient Asia Minor people on Aeneas's shield)",
+    "grammar": "N ACC P M (proper name; people)"
+  },
+  "lenaeum": {
+    "lemma": "Lenaeus, Lenaea, Lenaeum",
+    "en": "of Bacchus, Bacchic (wine-offering; epithet of Bacchus)",
+    "grammar": "ADJ ACC S M (proper adjective)"
+  },
+  "lernae": {
+    "lemma": "Lerna, Lernae",
+    "en": "of Lerna (marsh in Argolis, haunt of the Hydra)",
+    "grammar": "N GEN S F (proper name; place)"
+  },
+  "lernaeus": {
+    "lemma": "Lernaeus, Lernaea, Lernaeum",
+    "en": "Lernaean, of Lerna (epithet of the Hydra)",
+    "grammar": "ADJ NOM S M (proper adjective)"
+  },
+  "leucaspim": {
+    "lemma": "Leucaspis, Leucaspis",
+    "en": "Leucaspis (Trojan drowned in the storm, met in Hades)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "leucatae": {
+    "lemma": "Leucates, Leucatae",
+    "en": "of Leucates (headland of Leucas near Actium, with Apollo's temple)",
+    "grammar": "N GEN S M (proper name; promontory)"
+  },
+  "leucaten": {
+    "lemma": "Leucates, Leucatae",
+    "en": "Leucates (headland near Actium on Aeneas's shield)",
+    "grammar": "N ACC S M (proper name; promontory)"
+  },
+  "libystidis": {
+    "lemma": "Libystis, Libystidis",
+    "en": "Libyan, African (fem. adj., of a she-bear)",
+    "grammar": "ADJ GEN S F (proper adjective)"
+  },
+  "lichan": {
+    "lemma": "Lichas, Lichae",
+    "en": "Lichas (Latin warrior sacred to Apollo, slain by Aeneas)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "licymnia": {
+    "lemma": "Licymnia, Licymniae",
+    "en": "Licymnia (slave woman, mother of the Trojan fighter Helenor)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "ligus": {
+    "lemma": "Ligus, Liguris",
+    "en": "Ligurian (son of Aunus, tricked and slain by Camilla)",
+    "grammar": "N VOC S M (proper name; people)"
+  },
+  "lilybeia": {
+    "lemma": "Lilybeius, Lilybeia, Lilybeium",
+    "en": "of Lilybaeum (western headland of Sicily)",
+    "grammar": "ADJ ACC P N (proper adjective)"
+  },
+  "lirim": {
+    "lemma": "Liris, Liris",
+    "en": "Liris (Etruscan/Trojan-side warrior slain by Camilla)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "locri": {
+    "lemma": "Locri, Locrorum",
+    "en": "the Locrians (Greek settlers of southern Italy)",
+    "grammar": "N NOM P M (proper name; people)"
+  },
+  "locros": {
+    "lemma": "Locri, Locrorum",
+    "en": "the Locrians (Greek followers of Ajax, driven to Libya)",
+    "grammar": "N ACC P M (proper name; people)"
+  },
+  "lucage": {
+    "lemma": "Lucagus, Lucagi",
+    "en": "Lucagus (Latin chariot-fighter, brother of Liger, slain by Aeneas)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "lucagus": {
+    "lemma": "Lucagus, Lucagi",
+    "en": "Lucagus (Latin chariot-fighter, brother of Liger, slain by Aeneas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "lucetium": {
+    "lemma": "Lucetius, Lucetii",
+    "en": "Lucetius (Rutulian attacking the Trojan gate, slain by Ilioneus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "lycaei": {
+    "lemma": "Lycaeus, Lycaea, Lycaeum",
+    "en": "Lycaean, of Mount Lycaeus (Arcadian epithet of Pan)",
+    "grammar": "ADJ GEN S M (proper adjective)"
+  },
+  "lycurgo": {
+    "lemma": "Lycurgus, Lycurgi",
+    "en": "by Lycurgus (fierce ancient king of Thrace)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "lycus": {
+    "lemma": "Lycus, Lyci",
+    "en": "Lycus (fleet-footed Trojan warrior slain by Turnus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "lydia": {
+    "lemma": "Lydius, Lydia, Lydium",
+    "en": "Lydian, Etruscan (from the Etruscans' legendary Lydian origin)",
+    "grammar": "ADJ NOM S F (proper adjective)"
+  },
+  "lydius": {
+    "lemma": "Lydius, Lydia, Lydium",
+    "en": "Lydian, Etruscan (epithet of the river Tiber)",
+    "grammar": "ADJ NOM S M (proper adjective)"
+  },
+  "lydorumque": {
+    "lemma": "Lydi, Lydorum",
+    "en": "and of the Lydians (i.e. the Etruscans)",
+    "grammar": "N GEN P M (proper name; people) + TACKON"
+  },
+  "lyrnesi": {
+    "lemma": "Lyrnesus, Lyrnesi",
+    "en": "at Lyrnesus (city in the Troad near Mount Ida)",
+    "grammar": "N LOC S F (proper name; city)"
+  },
+  "lyrnesius": {
+    "lemma": "Lyrnesius, Lyrnesia, Lyrnesium",
+    "en": "of Lyrnesus (in the Troad; epithet of Acmon)",
+    "grammar": "ADJ NOM S M (proper adjective)"
+  },
+  "machaon": {
+    "lemma": "Machaon, Machaonis",
+    "en": "Machaon (Greek physician-hero inside the Trojan Horse)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "maeonidae": {
+    "lemma": "Maeonidae, Maeonidarum",
+    "en": "the Maeonians, Etruscans (allies of Aeneas)",
+    "grammar": "N NOM P M (proper name; people)"
+  },
+  "maeonio": {
+    "lemma": "Maeonius, Maeonia, Maeonium",
+    "en": "Maeonian, Lydian",
+    "grammar": "ADJ DAT S M (proper adjective)"
+  },
+  "maeonis": {
+    "lemma": "Maeon, Maeonis",
+    "en": "of Maeon (Latin warrior, brother of Alcanor, slain by Aeneas)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "mandarat": {
+    "lemma": "mando, mandare, mandavi, mandatus",
+    "en": "had entrusted; had committed",
+    "grammar": "V PLUP ACTIVE IND 3 S (syncopated mandaverat)"
+  },
+  "mantua": {
+    "lemma": "Mantua, Mantuae",
+    "en": "Mantua (Virgil's native city in northern Italy)",
+    "grammar": "N VOC S F (proper name; city)"
+  },
+  "marpesia": {
+    "lemma": "Marpesius, Marpesia, Marpesium",
+    "en": "Marpesian, Parian (of Mt Marpesus on Paros, famed for marble)",
+    "grammar": "ADJ NOM S F (proper adjective)"
+  },
+  "marruvia": {
+    "lemma": "Marruvius, Marruvia, Marruvium",
+    "en": "Marruvian, of Marruvium (chief city of the Marsi)",
+    "grammar": "ADJ ABL S F (proper adjective)"
+  },
+  "marsis": {
+    "lemma": "Marsus, Marsa, Marsum",
+    "en": "Marsian (of the Marsi, central Italian mountain people)",
+    "grammar": "ADJ ABL P M (proper adjective)"
+  },
+  "marsorum": {
+    "lemma": "Marsi, Marsorum",
+    "en": "of the Marsi (central Italian mountain people, Turnus's allies)",
+    "grammar": "N GEN P M (proper name; people)"
+  },
+  "medontaque": {
+    "lemma": "Medon, Medontis",
+    "en": "and Medon (Trojan ally slain at Troy, met in Hades)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "megaeram": {
+    "lemma": "Megaera, Megaerae",
+    "en": "Megaera (one of the three Furies, daughter of Night)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "megarosque": {
+    "lemma": "Megarus, Megara, Megarum",
+    "en": "and Megarian (of Megara Hyblaea in eastern Sicily)",
+    "grammar": "ADJ ACC P M (proper adjective) + TACKON"
+  },
+  "melampus": {
+    "lemma": "Melampus, Melampodis",
+    "en": "Melampus (companion of Hercules, father of Cisseus and Gyas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "meliboea": {
+    "lemma": "Meliboeus, Meliboea, Meliboeum",
+    "en": "Meliboean (of Meliboea in Thessaly, famed for purple dye)",
+    "grammar": "ADJ NOM S F (proper adjective)"
+  },
+  "meliboei": {
+    "lemma": "Meliboeus, Meliboea, Meliboeum",
+    "en": "Meliboean, of Meliboea (epithet of Philoctetes)",
+    "grammar": "ADJ GEN S M (proper adjective)"
+  },
+  "menelaum": {
+    "lemma": "Menelaus, Menelai",
+    "en": "Menelaus (king of Sparta, husband of Helen)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "menelaus": {
+    "lemma": "Menelaus, Menelai",
+    "en": "Menelaus (king of Sparta, husband of Helen, son of Atreus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "menestheo": {
+    "lemma": "Menestheus, Menesthei",
+    "en": "than Menestheus (Trojan warrior, brother of Acmon)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "menoete": {
+    "lemma": "Menoetes, Menoetae",
+    "en": "Menoetes (elderly helmsman of Gyas's ship Chimaera)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "menoeten": {
+    "lemma": "Menoetes, Menoetae",
+    "en": "Menoetes (Gyas's helmsman in Bk 5; Arcadian slain by Turnus in Bk 12)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "menoetes": {
+    "lemma": "Menoetes, Menoetae",
+    "en": "Menoetes (elderly helmsman of Gyas's ship Chimaera)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "messapi": {
+    "lemma": "Messapus, Messapi",
+    "en": "of Messapus (son of Neptune, Italian ally of Turnus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "messapo": {
+    "lemma": "Messapus, Messapi",
+    "en": "to Messapus (son of Neptune, Italian ally of Turnus)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "messapum": {
+    "lemma": "Messapus, Messapi",
+    "en": "Messapus (son of Neptune, Italian ally of Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "messapus": {
+    "lemma": "Messapus, Messapi",
+    "en": "Messapus (son of Neptune, horse-tamer and ally of Turnus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "metisci": {
+    "lemma": "Metiscus, Metisci",
+    "en": "of Metiscus (Turnus's charioteer, impersonated by Juturna)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "metiscum": {
+    "lemma": "Metiscus, Metisci",
+    "en": "Metiscus (Turnus's charioteer, thrown from the car by Juturna)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "mezenti": {
+    "lemma": "Mezentius, Mezentii",
+    "en": "of Mezentius (exiled Etruscan king, slain by Aeneas)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "mimanta": {
+    "lemma": "Mimas, Mimantis",
+    "en": "Mimas (Trojan born the same night as Paris, slain by Mezentius)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "minotaurus": {
+    "lemma": "Minotaurus, Minotauri",
+    "en": "the Minotaur (half-bull monster of the Cretan Labyrinth)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "minoïa": {
+    "lemma": "Minoius, Minoia, Minoium",
+    "en": "of Minos, Cretan (realm of King Minos of Crete)",
+    "grammar": "ADJ ACC P N (proper adjective)"
+  },
+  "mortalin": {
+    "lemma": "mortalis, mortale",
+    "en": "by a mortal? (mortali + -ne marking a question)",
+    "grammar": "ADJ ABL S N + TACKON (question)"
+  },
+  "mugiit": {
+    "lemma": "mugio, mugire, mugivi, mugitus",
+    "en": "bellowed; mooed; lowed",
+    "grammar": "V PERF ACTIVE IND 3 S"
+  },
+  "mutuscae": {
+    "lemma": "Mutusca, Mutuscae",
+    "en": "of Mutusca (olive-growing Sabine town in Turnus's army)",
+    "grammar": "N GEN S F (proper name; town)"
+  },
+  "mycenaeus": {
+    "lemma": "Mycenaeus, Mycenaea, Mycenaeum",
+    "en": "Mycenaean, of Mycenae (epithet of Agamemnon)",
+    "grammar": "ADJ NOM S M (proper adjective)"
+  },
+  "mycono": {
+    "lemma": "Myconos, Myconi",
+    "en": "Myconos (Cycladic island to which Apollo moored Delos)",
+    "grammar": "N ABL S F (proper name; island)"
+  },
+  "mygdonides": {
+    "lemma": "Mygdonides, Mygdonidae",
+    "en": "son of Mygdon (Coroebus, Phrygian suitor of Cassandra)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "myrmidonum": {
+    "lemma": "Myrmidones, Myrmidonum",
+    "en": "of the Myrmidons (Achilles's Thessalian warriors)",
+    "grammar": "N GEN P M (proper name; people)"
+  },
+  "myrmidonumque": {
+    "lemma": "Myrmidones, Myrmidonum",
+    "en": "and of the Myrmidons (Achilles's Thessalian warriors)",
+    "grammar": "N GEN P M (proper name; people) + TACKON"
+  },
+  "narycii": {
+    "lemma": "Narycius, Narycia, Narycium",
+    "en": "Narycian, of Naryx (Locrian city, homeland of Ajax's people)",
+    "grammar": "ADJ NOM P M (proper adjective)"
+  },
+  "negarat": {
+    "lemma": "nego, negare, negavi, negatus",
+    "en": "had denied; had refused",
+    "grammar": "V PLUP ACTIVE IND 3 S (syncopated negaverat)"
+  },
+  "neoptolemi": {
+    "lemma": "Neoptolemus, Neoptolemi",
+    "en": "of Neoptolemus (Pyrrhus, son of Achilles, slayer of Priam)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "neoptolemum": {
+    "lemma": "Neoptolemus, Neoptolemi",
+    "en": "Neoptolemus (Pyrrhus, son of Achilles, slayer of Priam)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "nepotesque": {
+    "lemma": "nepos, nepotis",
+    "en": "and descendants; and grandchildren",
+    "grammar": "N NOM P M + TACKON"
+  },
+  "nereia": {
+    "lemma": "Nereius, Nereia, Nereium",
+    "en": "of Nereus, Nereus's daughter (sea-nymph)",
+    "grammar": "ADJ NOM S F (proper adjective)"
+  },
+  "nereidum": {
+    "lemma": "Nereis, Nereidis",
+    "en": "of the Nereids (sea-nymphs, daughters of Nereus)",
+    "grammar": "N GEN P F (proper name)"
+  },
+  "nersae": {
+    "lemma": "Nersae, Nersarum",
+    "en": "Nersae (mountainous Aequian town, home of Ufens)",
+    "grammar": "N NOM P F (proper name; town)"
+  },
+  "niphaei": {
+    "lemma": "Niphaeus, Niphaei",
+    "en": "of Niphaeus (Latin warrior whose startled horses throw him)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "nisaee": {
+    "lemma": "Nisaee, Nisaees",
+    "en": "Nisaee (sea-nymph, Nereid in Neptune's train)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "noemonaque": {
+    "lemma": "Noemon, Noemonis",
+    "en": "and Noemon (Trojan defender on the walls, slain by Turnus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "nomadum": {
+    "lemma": "Nomas, Nomadis",
+    "en": "of the Nomads (Numidians, North African people)",
+    "grammar": "N GEN P M (proper name)"
+  },
+  "numam": {
+    "lemma": "Numa, Numae",
+    "en": "Numa (Rutulian warrior pursued by Aeneas)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "numanum": {
+    "lemma": "Numanus, Numani",
+    "en": "Numanus (Rutulian warrior Remulus, slain by Ascanius)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "numaque": {
+    "lemma": "Numa, Numae",
+    "en": "and Numa (Rutulian warrior slain by Nisus)",
+    "grammar": "N ABL S M (proper name) + TACKON"
+  },
+  "numici": {
+    "lemma": "Numicus, Numici",
+    "en": "of the Numicus (sacred river in Latium)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "nursia": {
+    "lemma": "Nursia, Nursiae",
+    "en": "Nursia (Sabine town in central Italy)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "nutribant": {
+    "lemma": "nutrio, nutrire, nutrivi, nutritus",
+    "en": "were rearing, nourishing (archaic imperfect)",
+    "grammar": "V IMPF ACTIVE IND 3 P (archaic)"
+  },
+  "nutribat": {
+    "lemma": "nutrio, nutrire, nutrivi, nutritus",
+    "en": "was nourishing, feeding (archaic imperfect)",
+    "grammar": "V IMPF ACTIVE IND 3 S (archaic)"
+  },
+  "nutrierat": {
+    "lemma": "nutrio, nutrire, nutrivi, nutritus",
+    "en": "had reared, had nourished",
+    "grammar": "V PLUP ACTIVE IND 3 S"
+  },
+  "nymphasque": {
+    "lemma": "nympha, nymphae",
+    "en": "and the nymphs (nature goddesses)",
+    "grammar": "N ACC P F + TACKON"
+  },
+  "obliquatque": {
+    "lemma": "obliquo, obliquare, obliquavi, obliquatus",
+    "en": "and turns obliquely, trims (sails)",
+    "grammar": "V PRES ACTIVE IND 3 S + TACKON"
+  },
+  "ocnus": {
+    "lemma": "Ocnus, Ocni",
+    "en": "Ocnus (Etruscan ally of Aeneas, founder of Mantua)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "oebale": {
+    "lemma": "Oebalus, Oebali",
+    "en": "O Oebalus (Campanian ally of Turnus, son of Telon)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "oechaliamque": {
+    "lemma": "Oechalia, Oechaliae",
+    "en": "and Oechalia (Greek city sacked by Hercules)",
+    "grammar": "N ACC S F (proper name) + TACKON"
+  },
+  "oenotria": {
+    "lemma": "Oenotrius, Oenotria, Oenotrium",
+    "en": "Oenotrian, Italian (poetic name for Italy)",
+    "grammar": "ADJ NOM S F"
+  },
+  "oniten": {
+    "lemma": "Onites, Onitae",
+    "en": "Onites (Trojan ally of Theban descent slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "opheltes": {
+    "lemma": "Opheltes, Opheltae",
+    "en": "Opheltes (Trojan warrior, father of Euryalus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "opim": {
+    "lemma": "Opis, Opis",
+    "en": "Opis (nymph of Diana sent to avenge Camilla)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "oppetiisse": {
+    "lemma": "oppeto, oppetere, oppetivi, oppetitus",
+    "en": "to have perished, met death",
+    "grammar": "V PERF ACTIVE INF"
+  },
+  "oppetiit": {
+    "lemma": "oppeto, oppetere, oppetivi, oppetitus",
+    "en": "perished, met his death",
+    "grammar": "V PERF ACTIVE IND 3 S"
+  },
+  "optastis": {
+    "lemma": "opto, optare, optavi, optatus",
+    "en": "you (pl.) have wished for, prayed for",
+    "grammar": "V PERF ACTIVE IND 2 P"
+  },
+  "oroden": {
+    "lemma": "Orodes, Orodis",
+    "en": "Orodes (Trojan warrior slain by Mezentius)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "orodes": {
+    "lemma": "Orodes, Orodis",
+    "en": "Orodes (Trojan warrior slain by Mezentius)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "orsilochum": {
+    "lemma": "Orsilochus, Orsilochi",
+    "en": "Orsilochus (Trojan warrior slain by Camilla)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "orsilochus": {
+    "lemma": "Orsilochus, Orsilochi",
+    "en": "Orsilochus (Trojan warrior who strikes Remulus' horse)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "osinius": {
+    "lemma": "Osinius, Osinii",
+    "en": "Osinius (Etruscan king of Clusium, ally of Aeneas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "osirim": {
+    "lemma": "Osiris, Osiridis",
+    "en": "Osiris (Rutulian warrior slain by Thymbraeus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "othryadae": {
+    "lemma": "Othryades, Othryadae",
+    "en": "of the son of Othrys (Panthus, priest of Apollo)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "othryades": {
+    "lemma": "Othryades, Othryadae",
+    "en": "son of Othrys (patronymic of Panthus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "othrymque": {
+    "lemma": "Othrys, Othryos",
+    "en": "and Mount Othrys (snowy mountain in Thessaly)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "pactolusque": {
+    "lemma": "Pactolus, Pactoli",
+    "en": "and the Pactolus (gold-bearing river in Lydia)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "padusae": {
+    "lemma": "Padusa, Padusae",
+    "en": "of the Padusa (fish-rich channel of the Po)",
+    "grammar": "N GEN S F (proper name)"
+  },
+  "pagasumque": {
+    "lemma": "Pagasus, Pagasi",
+    "en": "and Pagasus (Trojan ally slain by Camilla)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "palaemon": {
+    "lemma": "Palaemon, Palaemonis",
+    "en": "Palaemon (sea-god, son of Ino, in Neptune's train)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "palamedis": {
+    "lemma": "Palamedes, Palamedis",
+    "en": "of Palamedes (Greek hero framed by Ulysses)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "panopeaque": {
+    "lemma": "Panopea, Panopeae",
+    "en": "and Panopea (a Nereid, sea-nymph)",
+    "grammar": "N NOM S F (proper name) + TACKON"
+  },
+  "panopesque": {
+    "lemma": "Panopes, Panopis",
+    "en": "and Panopes (young Sicilian runner in Book 5)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "pantagiae": {
+    "lemma": "Pantagias, Pantagiae",
+    "en": "of the Pantagias (river in eastern Sicily)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "panthu": {
+    "lemma": "Panthus, Panthi",
+    "en": "O Panthus (Trojan priest of Apollo)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "paphus": {
+    "lemma": "Paphus, Paphi",
+    "en": "Paphus (Cypriot city sacred to Venus)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "paron": {
+    "lemma": "Paros, Pari",
+    "en": "Paros (Cycladic island famous for white marble)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "parrhasio": {
+    "lemma": "Parrhasius, Parrhasia, Parrhasium",
+    "en": "Parrhasian, Arcadian (of Arcadia)",
+    "grammar": "ADJ ABL S M"
+  },
+  "parthenopaeus": {
+    "lemma": "Parthenopaeus, Parthenopaei",
+    "en": "Parthenopaeus (one of the Seven against Thebes)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "pasiphaë": {
+    "lemma": "Pasiphae, Pasiphaes",
+    "en": "Pasiphaë (queen of Crete, mother of the Minotaur)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "pasiphaën": {
+    "lemma": "Pasiphae, Pasiphaes",
+    "en": "Pasiphaë (queen of Crete, seen in the Underworld)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "patron": {
+    "lemma": "Patron, Patronis",
+    "en": "Patron (Acarnanian runner in the funeral games)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "pelasga": {
+    "lemma": "Pelasgus, Pelasga, Pelasgum",
+    "en": "Pelasgian, Greek",
+    "grammar": "ADJ ABL S F"
+  },
+  "pelasgae": {
+    "lemma": "Pelasgus, Pelasga, Pelasgum",
+    "en": "Pelasgian, Greek",
+    "grammar": "ADJ GEN S F"
+  },
+  "pelias": {
+    "lemma": "Pelias, Peliae",
+    "en": "Pelias (Trojan warrior fighting with Aeneas at Troy)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "pelidae": {
+    "lemma": "Pelides, Pelidae",
+    "en": "to the son of Peleus (Achilles)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "pelidesque": {
+    "lemma": "Pelides, Pelidae",
+    "en": "and the descendant of Peleus (Neoptolemus)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "pelopea": {
+    "lemma": "Pelopeus, Pelopea, Pelopeum",
+    "en": "of Pelops, Peloponnesian, Greek",
+    "grammar": "ADJ ACC P N"
+  },
+  "pelori": {
+    "lemma": "Pelorus, Pelori",
+    "en": "of Pelorus (northeast cape of Sicily, on the Strait)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "penelei": {
+    "lemma": "Peneleus, Penelei",
+    "en": "of Peneleus (Greek warrior who slays Coroebus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "pergameamque": {
+    "lemma": "Pergamea, Pergameae",
+    "en": "and Pergamea (city founded by Aeneas in Crete)",
+    "grammar": "N ACC S F (proper name) + TACKON"
+  },
+  "pergameumque": {
+    "lemma": "Pergameus, Pergamea, Pergameum",
+    "en": "and Trojan, of Pergamum",
+    "grammar": "ADJ ACC S M + TACKON"
+  },
+  "peridiae": {
+    "lemma": "Peridia, Peridiae",
+    "en": "of Peridia (mother of the Trojan ally Onites)",
+    "grammar": "N GEN S F (proper name)"
+  },
+  "periisse": {
+    "lemma": "pereo, perire, perii, peritus",
+    "en": "to have perished, died",
+    "grammar": "V PERF ACTIVE INF"
+  },
+  "periphas": {
+    "lemma": "Periphas, Periphantis",
+    "en": "Periphas (Greek warrior storming Priam's palace)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "petelia": {
+    "lemma": "Petelia, Peteliae",
+    "en": "Petelia (town in Bruttium founded by Philoctetes)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "petiere": {
+    "lemma": "peto, petere, petivi, petitus",
+    "en": "they sought, made for, headed to",
+    "grammar": "V PERF ACTIVE IND 3 P"
+  },
+  "petiisse": {
+    "lemma": "peto, petere, petivi, petitus",
+    "en": "to have sought, made for, sailed to",
+    "grammar": "V PERF ACTIVE INF"
+  },
+  "phaeacum": {
+    "lemma": "Phaeax, Phaeacis",
+    "en": "of the Phaeacians (inhabitants of Corcyra/Scheria)",
+    "grammar": "N GEN P M (proper name)"
+  },
+  "phaedram": {
+    "lemma": "Phaedra, Phaedrae",
+    "en": "Phaedra (wife of Theseus, seen in the Underworld)",
+    "grammar": "N ACC S F (proper name)"
+  },
+  "phalerim": {
+    "lemma": "Phaleris, Phaleris",
+    "en": "Phaleris (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "pharo": {
+    "lemma": "Pharus, Phari",
+    "en": "for/to Pharus (Rutulian warrior slain by Aeneas)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "phegea": {
+    "lemma": "Phegeus, Phegei",
+    "en": "Phegeus (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "phegeus": {
+    "lemma": "Phegeus, Phegei",
+    "en": "Phegeus (Trojan servant in Book 5)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "phenei": {
+    "lemma": "Pheneus, Phenei",
+    "en": "of Pheneus (ancient city in Arcadia)",
+    "grammar": "N GEN S F (proper name)"
+  },
+  "pheretaque": {
+    "lemma": "Pheres, Pheretis",
+    "en": "and Pheres (Arcadian warrior slain by Halaesus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "philoctetae": {
+    "lemma": "Philoctetes, Philoctetae",
+    "en": "of Philoctetes (Greek hero, founder of Petelia)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "phineia": {
+    "lemma": "Phineius, Phineia, Phineium",
+    "en": "of Phineus (Thracian king plagued by Harpies)",
+    "grammar": "ADJ NOM S F"
+  },
+  "phlegyasque": {
+    "lemma": "Phlegyas, Phlegyae",
+    "en": "and Phlegyas (king punished in Tartarus)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "phoebigenam": {
+    "lemma": "Phoebigena, Phoebigenae",
+    "en": "son of Phoebus (Aesculapius, god of medicine)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "pholoë": {
+    "lemma": "Pholoe, Pholoes",
+    "en": "Pholoë (Cretan slave woman awarded to Sergestus)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "pholumque": {
+    "lemma": "Pholus, Pholi",
+    "en": "and Pholus (Centaur slain by Hercules)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "phorbanti": {
+    "lemma": "Phorbas, Phorbantis",
+    "en": "to Phorbas (Trojan whose shape Sleep assumes)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "phorci": {
+    "lemma": "Phorcus, Phorci",
+    "en": "of Phorcus (Latin father of seven warrior sons)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "phorcique": {
+    "lemma": "Phorcus, Phorci",
+    "en": "and of Phorcus (a sea-god, son of Pontus)",
+    "grammar": "N GEN S M (proper name) + TACKON"
+  },
+  "phrygibusque": {
+    "lemma": "Phryx, Phrygis",
+    "en": "and for the Phrygians (Trojans)",
+    "grammar": "N DAT P M (proper name) + TACKON"
+  },
+  "phrygis": {
+    "lemma": "Phryx, Phrygis",
+    "en": "of a Phrygian (Trojan, i.e. Aeneas)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "phrygum": {
+    "lemma": "Phryx, Phrygis",
+    "en": "of the Phrygians (Trojans)",
+    "grammar": "N GEN P M (proper name)"
+  },
+  "pictaï": {
+    "lemma": "pingo, pingere, pinxi, pictus",
+    "en": "of embroidered, painted (archaic gen. for pictae)",
+    "grammar": "V PERF PASSIVE PPL GEN S F (archaic)"
+  },
+  "pilumni": {
+    "lemma": "Pilumnus, Pilumni",
+    "en": "of Pilumnus (Italian god, ancestor of Turnus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "pilumno": {
+    "lemma": "Pilumnus, Pilumni",
+    "en": "to Pilumnus (Italian god, ancestor of Turnus)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "pilumnus": {
+    "lemma": "Pilumnus, Pilumni",
+    "en": "Pilumnus (Italian deity, ancestor of Turnus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "pilumnusque": {
+    "lemma": "Pilumnus, Pilumni",
+    "en": "and Pilumnus (Italian god, Turnus's ancestor)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "pirithoumque": {
+    "lemma": "Pirithous, Pirithoi",
+    "en": "and Pirithous (friend of Theseus who entered Hades)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "pisae": {
+    "lemma": "Pisae, Pisarum",
+    "en": "Pisae (Etruscan city founded from Greek Pisa)",
+    "grammar": "N NOM P F (proper name)"
+  },
+  "placastis": {
+    "lemma": "placo, placare, placavi, placatus",
+    "en": "you (pl.) appeased, calmed",
+    "grammar": "V PERF ACTIVE IND 2 P"
+  },
+  "plemyrium": {
+    "lemma": "Plemyrium, Plemyrii",
+    "en": "Plemyrium (wave-washed cape near Syracuse, Sicily)",
+    "grammar": "N ACC S N (proper name)"
+  },
+  "pluton": {
+    "lemma": "Pluto, Plutonis",
+    "en": "Pluto (king of the Underworld, father of Allecto)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "podalirius": {
+    "lemma": "Podalirius, Podalirii",
+    "en": "Podalirius (Trojan warrior who slays Alsus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "polibant": {
+    "lemma": "polio, polire, polivi, politus",
+    "en": "were polishing, finishing (archaic imperfect)",
+    "grammar": "V IMPF ACTIVE IND 3 P (archaic)"
+  },
+  "polydoro": {
+    "lemma": "Polydorus, Polydori",
+    "en": "for Polydorus (murdered son of Priam in Thrace)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "polydorus": {
+    "lemma": "Polydorus, Polydori",
+    "en": "Polydorus (Trojan prince murdered in Thrace)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "polyphemus": {
+    "lemma": "Polyphemus, Polyphemi",
+    "en": "Polyphemus (one-eyed Cyclops blinded by Ulysses)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "polyphoeten": {
+    "lemma": "Polyphoetes, Polyphoetae",
+    "en": "Polyphoetes (Trojan priest of Ceres in Hades)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "populonia": {
+    "lemma": "Populonia, Populoniae",
+    "en": "Populonia (Etruscan coastal city aiding Aeneas)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "porgite": {
+    "lemma": "porrigo, porrigere, porrexi, porrectus",
+    "en": "hold out, extend (syncopated porrigite)",
+    "grammar": "V PRES ACTIVE IMP 2 P (syncopated)"
+  },
+  "porsenna": {
+    "lemma": "Porsenna, Porsennae",
+    "en": "Porsenna (Etruscan king of Clusium who besieged Rome)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "portunus": {
+    "lemma": "Portunus, Portuni",
+    "en": "Portunus (Roman sea-god of harbours)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "priamiden": {
+    "lemma": "Priamides, Priamidae",
+    "en": "son of Priam (Helenus or Deiphobus)",
+    "grammar": "N ACC S M (proper name, Greek accusative)"
+  },
+  "priamides": {
+    "lemma": "Priamides, Priamidae",
+    "en": "son of Priam (Helenus or Deiphobus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "priverno": {
+    "lemma": "Privernum, Priverni",
+    "en": "from Privernum (Volscian city ruled by Metabus)",
+    "grammar": "N ABL S N (proper name; city)"
+  },
+  "privernum": {
+    "lemma": "Privernus, Priverni",
+    "en": "Privernus (Italian warrior slain by the Trojan Capys)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "procrimque": {
+    "lemma": "Procris, Procridis",
+    "en": "and Procris (wife of Cephalus, seen in the Underworld)",
+    "grammar": "N ACC S F (proper name) + TACKON"
+  },
+  "promolumque": {
+    "lemma": "Promolus, Promoli",
+    "en": "and Promolus (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "propiora": {
+    "lemma": "propior, propius",
+    "en": "nearer parts; the inside course (in the boat race)",
+    "grammar": "ADJ ACC P N COMP (substantive)"
+  },
+  "propioribus": {
+    "lemma": "propior, propius",
+    "en": "at nearer intervals; closer (in age)",
+    "grammar": "ADJ ABL P N COMP"
+  },
+  "prytanimque": {
+    "lemma": "Prytanis, Prytanis",
+    "en": "and Prytanis (Trojan defender slain by Turnus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "pyragmon": {
+    "lemma": "Pyragmon, Pyragmonis",
+    "en": "Pyragmon (Cyclops forging arms in Vulcan's cavern)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "pyrgi": {
+    "lemma": "Pyrgi, Pyrgorum",
+    "en": "Pyrgi (ancient coastal Etruscan town, Caere's port)",
+    "grammar": "N NOM P M (proper name; city)"
+  },
+  "pyrgo": {
+    "lemma": "Pyrgo, Pyrgus",
+    "en": "Pyrgo (royal Trojan nurse of Priam's sons)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "pyrrhus": {
+    "lemma": "Pyrrhus, Pyrrhi",
+    "en": "Pyrrhus (Neoptolemus, son of Achilles, killer of Priam)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "quierant": {
+    "lemma": "quiesco, quiescere, quievi, quietus",
+    "en": "had grown still, had rested (syncopated quieverant)",
+    "grammar": "V PLUP ACTIVE IND 3 P (syncopated)"
+  },
+  "quierunt": {
+    "lemma": "quiesco, quiescere, quievi, quietus",
+    "en": "grew quiet, came to rest (syncopated quieverunt)",
+    "grammar": "V PERF ACTIVE IND 3 P (syncopated)"
+  },
+  "quietest": {
+    "lemma": "quies, quietis; sum, esse, fui, futurus",
+    "en": "with rest ... is (prodelided quiete est)",
+    "grammar": "N ABL S F + V PRES ACTIVE IND 3 S (prodelision)"
+  },
+  "rediisse": {
+    "lemma": "redeo, redire, redii, reditus",
+    "en": "to have returned, to have come back",
+    "grammar": "V PERF ACTIVE INF"
+  },
+  "redimibat": {
+    "lemma": "redimio, redimire, redimii, redimitus",
+    "en": "was encircling, wreathed (poetic for redimiebat)",
+    "grammar": "V IMPF ACTIVE IND 3 S (poetic form)"
+  },
+  "remeassem": {
+    "lemma": "remeo, remeare, remeavi, remeatus",
+    "en": "I had returned (syncopated remeavissem)",
+    "grammar": "V PLUP ACTIVE SUB 1 S (syncopated)"
+  },
+  "rhadamanthus": {
+    "lemma": "Rhadamanthus, Rhadamanthi",
+    "en": "Rhadamanthus (Cretan judge of the dead in Tartarus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "rhaebe": {
+    "lemma": "Rhaebus, Rhaebi",
+    "en": "Rhaebus (Mezentius' loyal warhorse)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "rhamnete": {
+    "lemma": "Rhamnes, Rhamnetis",
+    "en": "Rhamnes (Rutulian prince and augur slain by Nisus)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "rhamnetem": {
+    "lemma": "Rhamnes, Rhamnetis",
+    "en": "Rhamnes (Rutulian prince and augur slain by Nisus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "rhamnetis": {
+    "lemma": "Rhamnes, Rhamnetis",
+    "en": "of Rhamnes (Rutulian prince and augur slain by Nisus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "rhea": {
+    "lemma": "Rhea, Rheae",
+    "en": "Rhea (priestess, mother of Aventinus by Hercules)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "rhipeus": {
+    "lemma": "Rhipeus, Rhipei",
+    "en": "Rhipeus (most just of the Trojans, fell at Troy)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "rhoetea": {
+    "lemma": "Rhoeteus, Rhoetei",
+    "en": "Rhoeteus (Rutulian charioteer slain by Pallas)",
+    "grammar": "N ACC S M (proper name, Greek accusative)"
+  },
+  "rhoeteas": {
+    "lemma": "Rhoeteus, Rhoetea, Rhoeteum",
+    "en": "Rhoetean, Trojan (of Cape Rhoeteum in the Troad)",
+    "grammar": "ADJ ACC P F (proper name)"
+  },
+  "rhoeteius": {
+    "lemma": "Rhoeteius, Rhoeteia, Rhoeteium",
+    "en": "Rhoetean, Trojan (epithet of Aeneas)",
+    "grammar": "ADJ NOM S M (proper name)"
+  },
+  "rhoeteus": {
+    "lemma": "Rhoeteus, Rhoetei",
+    "en": "Rhoeteus (Rutulian charioteer slain by Pallas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "rhoeteïa": {
+    "lemma": "Rhoeteius, Rhoeteia, Rhoeteium",
+    "en": "Rhoetean, Trojan (of Cape Rhoeteum in the Troad)",
+    "grammar": "ADJ NOM S F (proper name)"
+  },
+  "rhoeti": {
+    "lemma": "Rhoetus, Rhoeti",
+    "en": "of Rhoetus (ancient Marrubian king, Anchemolus' father)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "rhoetum": {
+    "lemma": "Rhoetus, Rhoeti",
+    "en": "Rhoetus (Rutulian warrior slain awake by Euryalus)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "rhoetumque": {
+    "lemma": "Rhoetus, Rhoeti",
+    "en": "and Rhoetus (Rutulian warrior slain by Euryalus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "romuleoque": {
+    "lemma": "Romuleus, Romulea, Romuleum",
+    "en": "and of Romulus, and Romulean (his thatched hut)",
+    "grammar": "ADJ ABL S M (proper name) + TACKON"
+  },
+  "romulidis": {
+    "lemma": "Romulidae, Romulidarum",
+    "en": "for/between the Romulidae (sons of Romulus, Romans)",
+    "grammar": "N DAT P M (proper name)"
+  },
+  "rufras": {
+    "lemma": "Rufrae, Rufrarum",
+    "en": "Rufrae (Campanian town in Oebalus' contingent)",
+    "grammar": "N ACC P F (proper name; city)"
+  },
+  "sabaei": {
+    "lemma": "Sabaei, Sabaeorum",
+    "en": "the Sabaeans (Arabian people fighting at Actium)",
+    "grammar": "N NOM P M (proper name)"
+  },
+  "sabella": {
+    "lemma": "Sabellus, Sabella, Sabellum",
+    "en": "Sabellian, Sabine (of Pallas' Italian mother)",
+    "grammar": "ADJ ABL S F (proper name)"
+  },
+  "sabello": {
+    "lemma": "Sabellus, Sabella, Sabellum",
+    "en": "Sabellian, Samnite (central Italian)",
+    "grammar": "ADJ ABL S N (proper name)"
+  },
+  "saces": {
+    "lemma": "Saces, Sacis",
+    "en": "Saces (wounded Latin rider who summons Turnus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "sagarisque": {
+    "lemma": "Sagaris, Sagaris",
+    "en": "and Sagaris (Trojan servant at the funeral games)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "salamina": {
+    "lemma": "Salamis, Salaminis",
+    "en": "Salamis (Greek island ruled by Telamon and Hesione)",
+    "grammar": "N ACC S F (proper name; island, Greek acc.)"
+  },
+  "sallentinos": {
+    "lemma": "Sallentinus, Sallentina, Sallentinum",
+    "en": "Sallentine (of the heel of SE Italy, Calabria)",
+    "grammar": "ADJ ACC P M (proper name)"
+  },
+  "sameque": {
+    "lemma": "Same, Sames",
+    "en": "and Same (Ionian island near Ithaca, Cephallenia)",
+    "grammar": "N NOM S F (proper name; island) + TACKON"
+  },
+  "samothracia": {
+    "lemma": "Samothracia, Samothraciae",
+    "en": "Samothrace (N. Aegean island settled by Dardanus)",
+    "grammar": "N NOM S F (proper name; island)"
+  },
+  "samum": {
+    "lemma": "Samos, Sami",
+    "en": "Samos (Thracian Samos, older name of Samothrace)",
+    "grammar": "N ACC S F (proper name; island)"
+  },
+  "sarnus": {
+    "lemma": "Sarnus, Sarni",
+    "en": "the Sarnus (Campanian river flowing past Pompeii)",
+    "grammar": "N NOM S M (proper name; river)"
+  },
+  "sarpedonis": {
+    "lemma": "Sarpedon, Sarpedonis",
+    "en": "of Sarpedon (Lycian king, son of Zeus, Trojan ally)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "sarrastis": {
+    "lemma": "Sarrastes, Sarrastium",
+    "en": "Sarrastian (Campanian people of the Sarnus valley)",
+    "grammar": "ADJ ACC P M (proper name, -is = -es)"
+  },
+  "scaeaeque": {
+    "lemma": "Scaeus, Scaea, Scaeum",
+    "en": "and Scaean (Trojan western gate copied at Buthrotum)",
+    "grammar": "ADJ GEN S F (proper name) + TACKON"
+  },
+  "scaeas": {
+    "lemma": "Scaeus, Scaea, Scaeum",
+    "en": "Scaean (the famous western gates of Troy)",
+    "grammar": "ADJ ACC P F (proper name)"
+  },
+  "sebethide": {
+    "lemma": "Sebethis, Sebethidis",
+    "en": "of the river Sebethus (Campanian river-nymph)",
+    "grammar": "ADJ ABL S F (proper name)"
+  },
+  "selinus": {
+    "lemma": "Selinus, Selinuntis",
+    "en": "Selinus (palm-fringed Greek city on SW Sicily)",
+    "grammar": "N VOC S F (proper name; city)"
+  },
+  "septuma": {
+    "lemma": "septimus, septima, septimum",
+    "en": "seventh (archaic spelling of septima)",
+    "grammar": "ADJ NOM S F (archaic spelling)"
+  },
+  "serestus": {
+    "lemma": "Serestus, Seresti",
+    "en": "Serestus (Trojan captain, deputy left by Aeneas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "sergia": {
+    "lemma": "Sergius, Sergia, Sergium",
+    "en": "Sergian (Roman gens Sergia, sprung from Sergestus)",
+    "grammar": "ADJ NOM S F (proper name)"
+  },
+  "serranoque": {
+    "lemma": "Serranus, Serrani",
+    "en": "and Serranus (young Rutulian slain by Nisus)",
+    "grammar": "N ABL S M (proper name) + TACKON"
+  },
+  "sicanae": {
+    "lemma": "Sicanus, Sicana, Sicanum",
+    "en": "Sicanian (ancient Italian and Sicilian people)",
+    "grammar": "ADJ NOM P F (proper name)"
+  },
+  "sidicinaque": {
+    "lemma": "Sidicinus, Sidicina, Sidicinum",
+    "en": "and Sidicine (of the Sidicini in northern Campania)",
+    "grammar": "ADJ ACC P N (proper name) + TACKON"
+  },
+  "simoenta": {
+    "lemma": "Simois, Simoentis",
+    "en": "the Simois (river of the Trojan plain)",
+    "grammar": "N ACC S M (proper name; river, Greek acc.)"
+  },
+  "simoënta": {
+    "lemma": "Simois, Simoentis",
+    "en": "the Simois (river of the Trojan plain)",
+    "grammar": "N ACC S M (proper name; river, Greek acc.)"
+  },
+  "simoëntaque": {
+    "lemma": "Simois, Simoentis",
+    "en": "and the Simois (river of the Trojan plain)",
+    "grammar": "N ACC S M (proper name; river, Greek acc.) + TACKON"
+  },
+  "socerisque": {
+    "lemma": "socer, soceri",
+    "en": "and to fathers-in-law, and to prospective kin",
+    "grammar": "N DAT P M + TACKON"
+  },
+  "soractis": {
+    "lemma": "Soracte, Soractis",
+    "en": "of Mount Soracte (Etrurian peak sacred to Apollo)",
+    "grammar": "N GEN S N (proper name; mountain)"
+  },
+  "spioque": {
+    "lemma": "Spio, Spius",
+    "en": "and Spio (a Nereid in Neptune's sea-train)",
+    "grammar": "N NOM S F (proper name) + TACKON"
+  },
+  "steropesque": {
+    "lemma": "Steropes, Steropis",
+    "en": "and Steropes (Cyclops in Vulcan's forge)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "sthenelumque": {
+    "lemma": "Sthenelus, Stheneli",
+    "en": "and Sthenelus (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "sthenelusque": {
+    "lemma": "Sthenelus, Stheneli",
+    "en": "and Sthenelus (Greek hero inside the Wooden Horse)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "sthenium": {
+    "lemma": "Sthenius, Sthenii",
+    "en": "Sthenius (Rutulian warrior attacked by Pallas)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "strophades": {
+    "lemma": "Strophades, Strophadum",
+    "en": "the Strophades (Ionian islands of the Harpies)",
+    "grammar": "N NOM P F (proper name; islands)"
+  },
+  "strophadum": {
+    "lemma": "Strophades, Strophadum",
+    "en": "of the Strophades (Ionian islands of the Harpies)",
+    "grammar": "N GEN P F (proper name; islands)"
+  },
+  "strymoniamque": {
+    "lemma": "Strymonius, Strymonia, Strymonium",
+    "en": "and Strymonian (of the Thracian river Strymon)",
+    "grammar": "ADJ ACC S F (proper name) + TACKON"
+  },
+  "subisset": {
+    "lemma": "subeo, subire, subii, subitus",
+    "en": "had occurred to, had come into mind (syncopated)",
+    "grammar": "V PLUP ACTIVE SUB 3 S (syncopated)"
+  },
+  "sucronem": {
+    "lemma": "Sucro, Sucronis",
+    "en": "Sucro (Rutulian warrior killed by Aeneas)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "sulfurea": {
+    "lemma": "sulfureus, sulfurea, sulfureum",
+    "en": "sulphurous, white with sulphur",
+    "grammar": "ADJ ABL S F"
+  },
+  "sulmone": {
+    "lemma": "Sulmo, Sulmonis",
+    "en": "from Sulmo (Italian father whose four sons Aeneas takes)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "sulmonis": {
+    "lemma": "Sulmo, Sulmonis",
+    "en": "of Sulmo (Latin horseman under Volcens slain by Nisus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "suppostaque": {
+    "lemma": "suppono, supponere, supposui, suppositus",
+    "en": "and secretly mated beneath (syncopated supposita)",
+    "grammar": "VPAR PERF PASSIVE NOM S F (syncopated) + TACKON"
+  },
+  "sybarimque": {
+    "lemma": "Sybaris, Sybaris",
+    "en": "and Sybaris (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "sybilla": {
+    "lemma": "Sibylla, Sibyllae",
+    "en": "the Sibyl (Cumaean prophetess guiding Aeneas)",
+    "grammar": "N NOM S F (proper name; spelling variant)"
+  },
+  "symaethia": {
+    "lemma": "Symaethius, Symaethia, Symaethium",
+    "en": "Symaethian (of the river Symaethus in Sicily)",
+    "grammar": "ADJ ACC P N (proper name)"
+  },
+  "taenis": {
+    "lemma": "taenia, taeniae",
+    "en": "with ribbons, with fillets (contracted taeniis)",
+    "grammar": "N ABL P F (contracted)"
+  },
+  "tago": {
+    "lemma": "Tagus, Tagi",
+    "en": "for Tagus (Latin trooper slain by Nisus' spear)",
+    "grammar": "N DAT S M (proper name)"
+  },
+  "talon": {
+    "lemma": "Talos, Tali",
+    "en": "Talos (Rutulian warrior slain by Aeneas)",
+    "grammar": "N ACC S M (proper name, Greek accusative)"
+  },
+  "tanaimque": {
+    "lemma": "Tanais, Tanais",
+    "en": "and Tanais (Rutulian warrior slain by Aeneas)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "tanton": {
+    "lemma": "tantus, tanta, tantum",
+    "en": "with so great a ...? (tantone, enclitic -ne)",
+    "grammar": "ADJ ABL S M/N + TACKON (-ne)"
+  },
+  "tarcho": {
+    "lemma": "Tarchon, Tarchonis",
+    "en": "Tarchon (Etruscan king and ally of Aeneas)",
+    "grammar": "N NOM S M (proper name; Latinised nom.)"
+  },
+  "tarchon": {
+    "lemma": "Tarchon, Tarchonis",
+    "en": "Tarchon (Etruscan king and ally of Aeneas)",
+    "grammar": "N NOM/VOC S M (proper name)"
+  },
+  "tarchonem": {
+    "lemma": "Tarchon, Tarchonis",
+    "en": "Tarchon (Etruscan king and ally of Aeneas)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "tarenti": {
+    "lemma": "Tarentum, Tarenti",
+    "en": "of Tarentum (Greek coastal city in southern Italy)",
+    "grammar": "N GEN S N (proper name; city)"
+  },
+  "tarpeia": {
+    "lemma": "Tarpeia, Tarpeiae",
+    "en": "Tarpeia (Italian warrior-maiden, companion of Camilla)",
+    "grammar": "N NOM S F (proper name)"
+  },
+  "tarpeiae": {
+    "lemma": "Tarpeius, Tarpeia, Tarpeium",
+    "en": "Tarpeian (of the Capitoline citadel at Rome)",
+    "grammar": "ADJ GEN S F (proper name)"
+  },
+  "tarpeiam": {
+    "lemma": "Tarpeius, Tarpeia, Tarpeium",
+    "en": "Tarpeian (of the Capitoline rock at Rome)",
+    "grammar": "ADJ ACC S F (proper name)"
+  },
+  "tarquitus": {
+    "lemma": "Tarquitus, Tarquiti",
+    "en": "Tarquitus (son of Faunus and Dryope, slain by Aeneas)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "tatioque": {
+    "lemma": "Tatius, Tatii",
+    "en": "and Tatius (Sabine king of Cures)",
+    "grammar": "N DAT S M (proper name) + TACKON"
+  },
+  "tegeaeae": {
+    "lemma": "Tegeaeus, Tegeaea, Tegeaeum",
+    "en": "Tegean; of Tegea (in Arcadia)",
+    "grammar": "ADJ GEN S F"
+  },
+  "tegeaeum": {
+    "lemma": "Tegeaeus, Tegeaea, Tegeaeum",
+    "en": "Tegean; Arcadian (of Tegea)",
+    "grammar": "ADJ ACC S M"
+  },
+  "teleboum": {
+    "lemma": "Teleboae, Teleboarum",
+    "en": "of the Teleboae (early settlers of Capri)",
+    "grammar": "N GEN P M (people; poetic -um)"
+  },
+  "telon": {
+    "lemma": "Telon, Telonis",
+    "en": "Telon (king of the Teleboae on Capri, father of Oebalus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "temptasti": {
+    "lemma": "tempto, temptare, temptavi, temptatus",
+    "en": "you tried; you attempted (syncopated temptavisti)",
+    "grammar": "V PERF ACTIVE IND 2 S (syncopated)"
+  },
+  "tenedos": {
+    "lemma": "Tenedos, Tenedi",
+    "en": "Tenedos (island off Troy where the Greeks hid)",
+    "grammar": "N NOM S F (proper name; island)"
+  },
+  "tercentum": {
+    "lemma": "tercentum",
+    "en": "three hundred",
+    "grammar": "NUM CARD INDECL"
+  },
+  "teucrus": {
+    "lemma": "Teucrus, Teucri",
+    "en": "Teucer (Cretan ancestor of the Trojans)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "teuthra": {
+    "lemma": "Teuthras, Teuthrantis",
+    "en": "Teuthras (warrior on Aeneas's side, brother of Tyres)",
+    "grammar": "N VOC S M (Greek proper name)"
+  },
+  "thaemon": {
+    "lemma": "Thaemon, Thaemonis",
+    "en": "Thaemon (Lycian warrior, brother of Sarpedon)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "thamyrumque": {
+    "lemma": "Thamyrus, Thamyri",
+    "en": "and Thamyrus (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "thapsumque": {
+    "lemma": "Thapsus, Thapsi",
+    "en": "and Thapsus (low-lying Sicilian peninsula)",
+    "grammar": "N ACC S F (proper name; place) + TACKON"
+  },
+  "thaumantias": {
+    "lemma": "Thaumantias, Thaumantiadis",
+    "en": "daughter of Thaumas (epithet of Iris)",
+    "grammar": "N NOM S F (Greek patronymic)"
+  },
+  "themillae": {
+    "lemma": "Themilla, Themillae",
+    "en": "of Themilla (Trojan warrior who grazed Privernus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "thermodontis": {
+    "lemma": "Thermodon, Thermodontis",
+    "en": "of the Thermodon (river of the Amazons)",
+    "grammar": "N GEN S M (proper name; river)"
+  },
+  "thersilochumque": {
+    "lemma": "Thersilochus, Thersilochi",
+    "en": "and Thersilochus (Trojan ally slain at Troy)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "thessandrus": {
+    "lemma": "Thessandrus, Thessandri",
+    "en": "Thessandrus (Greek leader inside the Wooden Horse)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "thoantis": {
+    "lemma": "Thoas, Thoantis",
+    "en": "of Thoas (Trojan-side warrior slain by Halaesus)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "thoasque": {
+    "lemma": "Thoas, Thoantis",
+    "en": "and Thoas (Greek warrior inside the Wooden Horse)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "thraca": {
+    "lemma": "Thraca, Thracae",
+    "en": "Thrace (poetic form of Thracia)",
+    "grammar": "N NOM S F (proper name; region)"
+  },
+  "threiciae": {
+    "lemma": "Threicius, Threicia, Threicium",
+    "en": "Thracian",
+    "grammar": "ADJ NOM P F"
+  },
+  "threiciamque": {
+    "lemma": "Threicius, Threicia, Threicium",
+    "en": "and Thracian",
+    "grammar": "ADJ ACC S F + TACKON"
+  },
+  "threicios": {
+    "lemma": "Threicius, Threicia, Threicium",
+    "en": "Thracian; Thracians",
+    "grammar": "ADJ ACC P M"
+  },
+  "threïcia": {
+    "lemma": "Threicius, Threicia, Threicium",
+    "en": "Thracian",
+    "grammar": "ADJ ABL S F"
+  },
+  "threïciis": {
+    "lemma": "Threicius, Threicia, Threicium",
+    "en": "Thracian",
+    "grammar": "ADJ ABL P F"
+  },
+  "threïcius": {
+    "lemma": "Threicius, Threicia, Threicium",
+    "en": "Thracian",
+    "grammar": "ADJ NOM S M"
+  },
+  "thybridis": {
+    "lemma": "Thybris, Thybridis",
+    "en": "of the Tiber (poetic name Thybris)",
+    "grammar": "N GEN S M (proper name; river)"
+  },
+  "thybrina": {
+    "lemma": "Thybrinus, Thybrina, Thybrinum",
+    "en": "of the Tiber",
+    "grammar": "ADJ NOM P N"
+  },
+  "thymbraee": {
+    "lemma": "Thymbraeus, Thymbraea, Thymbraeum",
+    "en": "Thymbraean (epithet of Apollo, from Thymbra near Troy)",
+    "grammar": "ADJ VOC S M (substantive epithet)"
+  },
+  "thymbraeus": {
+    "lemma": "Thymbraeus, Thymbraei",
+    "en": "Thymbraeus (Trojan warrior who slays Osiris)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "thymoeten": {
+    "lemma": "Thymoetes, Thymoetae",
+    "en": "Thymoetes (Trojan warrior slain by Turnus)",
+    "grammar": "N ACC S M (Greek proper name)"
+  },
+  "thymoetes": {
+    "lemma": "Thymoetes, Thymoetae",
+    "en": "Thymoetes (Trojan who urged bringing in the Wooden Horse)",
+    "grammar": "N NOM S M (Greek proper name)"
+  },
+  "tiburque": {
+    "lemma": "Tibur, Tiburis",
+    "en": "and Tibur (ancient Latin town, modern Tivoli)",
+    "grammar": "N NOM S N (proper name; town) + TACKON"
+  },
+  "tiburti": {
+    "lemma": "Tiburtus, Tiburti",
+    "en": "of Tiburtus (eponymous founder of Tibur)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "tiburtia": {
+    "lemma": "Tiburtius, Tiburtia, Tiburtium",
+    "en": "of Tibur; Tiburtine",
+    "grammar": "ADJ ACC P N"
+  },
+  "tiburtique": {
+    "lemma": "Tiburtus, Tiburti",
+    "en": "and of Tiburtus (contingent of Tibur)",
+    "grammar": "N GEN S M (proper name) + TACKON"
+  },
+  "tiburtum": {
+    "lemma": "Tiburs, Tiburtis",
+    "en": "of the Tiburtines (people of Tibur)",
+    "grammar": "N GEN P M (people)"
+  },
+  "tirynthius": {
+    "lemma": "Tirynthius, Tirynthia, Tirynthium",
+    "en": "the Tirynthian (epithet of Hercules)",
+    "grammar": "ADJ NOM S M (substantive epithet)"
+  },
+  "tisiphone": {
+    "lemma": "Tisiphone, Tisiphones",
+    "en": "Tisiphone (one of the Furies)",
+    "grammar": "N NOM S F (Greek proper name)"
+  },
+  "tisiphoneque": {
+    "lemma": "Tisiphone, Tisiphones",
+    "en": "and Tisiphone (one of the Furies)",
+    "grammar": "N NOM S F (Greek proper name) + TACKON"
+  },
+  "tmarii": {
+    "lemma": "Tmarius, Tmaria, Tmarium",
+    "en": "Tmarian; of Mount Tmarus (in Epirus)",
+    "grammar": "ADJ GEN S M"
+  },
+  "tmarus": {
+    "lemma": "Tmarus, Tmari",
+    "en": "Tmarus (Rutulian warrior)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "tolumnius": {
+    "lemma": "Tolumnius, Tolumnii",
+    "en": "Tolumnius (Latin augur and warrior)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "traxe": {
+    "lemma": "traho, trahere, traxi, tractus",
+    "en": "to have dragged (syncopated traxisse)",
+    "grammar": "V PERF ACTIVE INF (syncopated)"
+  },
+  "trinacriae": {
+    "lemma": "Trinacria, Trinacriae",
+    "en": "of Trinacria (Sicily)",
+    "grammar": "N GEN S F (proper name; island)"
+  },
+  "trinacrii": {
+    "lemma": "Trinacrius, Trinacria, Trinacrium",
+    "en": "Sicilian; Trinacrian",
+    "grammar": "ADJ GEN S M/N"
+  },
+  "tritonesque": {
+    "lemma": "Triton, Tritonis",
+    "en": "and the Tritons (sea-gods attending Neptune)",
+    "grammar": "N NOM P M (proper name) + TACKON"
+  },
+  "troades": {
+    "lemma": "Troas, Troadis",
+    "en": "Trojan women",
+    "grammar": "N NOM P F (Greek proper name)"
+  },
+  "troum": {
+    "lemma": "Tros, Trois",
+    "en": "of the Trojans",
+    "grammar": "N GEN P M (people)"
+  },
+  "troumque": {
+    "lemma": "Tros, Trois",
+    "en": "and of the Trojans",
+    "grammar": "N GEN P M (people) + TACKON"
+  },
+  "tullaque": {
+    "lemma": "Tulla, Tullae",
+    "en": "and Tulla (warrior companion of Camilla)",
+    "grammar": "N NOM S F (proper name) + TACKON"
+  },
+  "turbasti": {
+    "lemma": "turbo, turbare, turbavi, turbatus",
+    "en": "you disrupted; you threw into confusion (syncopated)",
+    "grammar": "V PERF ACTIVE IND 2 S (syncopated)"
+  },
+  "tuscis": {
+    "lemma": "Tuscus, Tusca, Tuscum",
+    "en": "Etruscan; Tuscan",
+    "grammar": "ADJ ABL P F"
+  },
+  "tusco": {
+    "lemma": "Tuscus, Tusca, Tuscum",
+    "en": "Etruscan; Tuscan",
+    "grammar": "ADJ ABL S M"
+  },
+  "tuscorumque": {
+    "lemma": "Tusci, Tuscorum",
+    "en": "and of the Etruscans",
+    "grammar": "N GEN P M (people) + TACKON"
+  },
+  "tydeus": {
+    "lemma": "Tydeus, Tydei",
+    "en": "Tydeus (one of the Seven against Thebes, father of Diomedes)",
+    "grammar": "N NOM S M (Greek proper name)"
+  },
+  "tyndarida": {
+    "lemma": "Tyndaris, Tyndaridis",
+    "en": "daughter of Tyndareus (Helen of Troy)",
+    "grammar": "N ACC S F (Greek patronymic)"
+  },
+  "tyndaridis": {
+    "lemma": "Tyndaris, Tyndaridis",
+    "en": "of the daughter of Tyndareus (Helen of Troy)",
+    "grammar": "N GEN S F (Greek patronymic)"
+  },
+  "typhoeo": {
+    "lemma": "Typhoeus, Typhoei",
+    "en": "on Typhoeus (fire-breathing giant crushed under Inarime)",
+    "grammar": "N DAT S M (Greek proper name)"
+  },
+  "typhoeus": {
+    "lemma": "Typhoeus, Typhoei",
+    "en": "Typhoeus (fire-breathing giant who battled the gods)",
+    "grammar": "N NOM S M (Greek proper name)"
+  },
+  "tyrrhena": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "Etruscan; Tyrrhenian",
+    "grammar": "ADJ ABL S F; NOM/ACC P N"
+  },
+  "tyrrhenae": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "Etruscan; Tyrrhenian",
+    "grammar": "ADJ NOM P F"
+  },
+  "tyrrhenamque": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "and Etruscan; and Tyrrhenian",
+    "grammar": "ADJ ACC S F + TACKON"
+  },
+  "tyrrhenaque": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "and Etruscan; and Tyrrhenian",
+    "grammar": "ADJ ACC P N + TACKON"
+  },
+  "tyrrhenas": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "Etruscan; Tyrrhenian",
+    "grammar": "ADJ ACC P F"
+  },
+  "tyrrhene": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "Etruscan (addressing an Etruscan warrior)",
+    "grammar": "ADJ VOC S M (substantive)"
+  },
+  "tyrrheni": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "Etruscan; of the Etruscan; Etruscans",
+    "grammar": "ADJ GEN S M; NOM/VOC P M"
+  },
+  "tyrrhenique": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "and the Etruscans",
+    "grammar": "ADJ NOM P M (substantive) + TACKON"
+  },
+  "tyrrhenis": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "Etruscan; Tyrrhenian",
+    "grammar": "ADJ DAT/ABL P M/F/N"
+  },
+  "tyrrhenoque": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "and Etruscan; and Tyrrhenian",
+    "grammar": "ADJ ABL S N + TACKON"
+  },
+  "tyrrhenos": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "Etruscan; Etruscans",
+    "grammar": "ADJ ACC P M"
+  },
+  "tyrrhenus": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "Etruscan; the Etruscan (Mezentius, or warrior Tyrrhenus)",
+    "grammar": "ADJ NOM S M (also substantive)"
+  },
+  "tyrrhenusque": {
+    "lemma": "Tyrrhenus, Tyrrhena, Tyrrhenum",
+    "en": "and Etruscan; and Tyrrhenian",
+    "grammar": "ADJ NOM S M + TACKON"
+  },
+  "tyrrhi": {
+    "lemma": "Tyrrhus, Tyrrhi",
+    "en": "of Tyrrhus (King Latinus's chief herdsman)",
+    "grammar": "N GEN S M (proper name)"
+  },
+  "tyrrhidae": {
+    "lemma": "Tyrrhides, Tyrrhidae",
+    "en": "sons of Tyrrhus (King Latinus's herdsman)",
+    "grammar": "N NOM P M (patronymic)"
+  },
+  "tyrrhus": {
+    "lemma": "Tyrrhus, Tyrrhi",
+    "en": "Tyrrhus (King Latinus's chief herdsman)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "tyrrhusque": {
+    "lemma": "Tyrrhus, Tyrrhi",
+    "en": "and Tyrrhus (King Latinus's chief herdsman)",
+    "grammar": "N NOM S M (proper name) + TACKON"
+  },
+  "ucalegon": {
+    "lemma": "Ucalegon, Ucalegontis",
+    "en": "Ucalegon (Trojan elder, Aeneas's neighbour)",
+    "grammar": "N NOM S M (Greek proper name)"
+  },
+  "ufens": {
+    "lemma": "Ufens, Ufentis",
+    "en": "Ufens (Aequian leader under Turnus; also a Latian river)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "ufentemque": {
+    "lemma": "Ufens, Ufentis",
+    "en": "and Ufens (Aequian leader slain by Gyas)",
+    "grammar": "N ACC S M (proper name) + TACKON"
+  },
+  "valerus": {
+    "lemma": "Valerus, Valeri",
+    "en": "Valerus (Italian warrior who slays Lycian Agis)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "ventumst": {
+    "lemma": "venio, venire, veni, ventus",
+    "en": "it came; they have come (ventum est)",
+    "grammar": "V PERF PASSIVE IND 3 S (impersonal; prodelided)"
+  },
+  "vesulus": {
+    "lemma": "Vesulus, Vesuli",
+    "en": "Mount Vesulus (Monte Viso in the Alps)",
+    "grammar": "N NOM S M (proper name; mountain)"
+  },
+  "victoribvs": {
+    "lemma": "victor, victoris",
+    "en": "victorious (epigraphic spelling of victoribus)",
+    "grammar": "N ABL P M (apposition; epigraphic V for U)"
+  },
+  "virbius": {
+    "lemma": "Virbius, Virbii",
+    "en": "Virbius (son of Hippolytus; also Hippolytus reborn)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "vixet": {
+    "lemma": "vivo, vivere, vixi, victus",
+    "en": "he would have lived (syncopated vixisset)",
+    "grammar": "V PLUP ACTIVE SUB 3 S (syncopated)"
+  },
+  "volcaniaque": {
+    "lemma": "Volcanius, Volcania, Volcanium",
+    "en": "and of Vulcan; and forged by Vulcan",
+    "grammar": "ADJ ACC P N + TACKON"
+  },
+  "volcens": {
+    "lemma": "Volcens, Volcentis",
+    "en": "Volcens (Latin cavalry commander who kills Euryalus)",
+    "grammar": "N NOM S M (proper name)"
+  },
+  "volcente": {
+    "lemma": "Volcens, Volcentis",
+    "en": "Volcens (Latin cavalry commander)",
+    "grammar": "N ABL S M (proper name)"
+  },
+  "volcentem": {
+    "lemma": "Volcens, Volcentis",
+    "en": "Volcens (Latin cavalry commander)",
+    "grammar": "N ACC S M (proper name)"
+  },
+  "volscorum": {
+    "lemma": "Volsci, Volscorum",
+    "en": "of the Volscians (Italic people led by Camilla)",
+    "grammar": "N GEN P M (people)"
+  },
+  "volturni": {
+    "lemma": "Volturnus, Volturni",
+    "en": "of the Volturnus (Campanian river)",
+    "grammar": "N GEN S M (proper name; river)"
+  },
+  "voluse": {
+    "lemma": "Volusus, Volusi",
+    "en": "Volusus (officer under Turnus)",
+    "grammar": "N VOC S M (proper name)"
+  },
+  "zacynthos": {
+    "lemma": "Zacynthos, Zacynthi",
+    "en": "Zacynthus (wooded Ionian island)",
+    "grammar": "N NOM S F (proper name; island)"
+  }
+}

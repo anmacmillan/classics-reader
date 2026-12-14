@@ -1,0 +1,49 @@
+{
+  "id": "vergil-aeneis-11",
+  "title": "Vergilius — Aeneis XI",
+  "shortTitle": "Rouw, krijgsraad en Camilla",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Uitvaart van Pallas en Evanders rouwklacht (XI.1–181)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "Wapenstilstand en Diomedes' antwoord (XI.182–295)",
+      "startLine": 182,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "De Latijnse krijgsraad: Drances tegen Turnus (XI.296–444)",
+      "startLine": 296,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "De veldslag begint en Diana over Camilla (XI.445–596)",
+      "startLine": 445,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Camilla's aristeia (XI.597–724)",
+      "startLine": 597,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "De dood van Camilla en de vlucht naar Laurentum (XI.725–915)",
+      "startLine": 725,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    }
+  ]
+}

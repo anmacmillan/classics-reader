@@ -10,6 +10,7 @@ const IMPORTS_DIR = path.join(ROOT, "imports");
 const BASE_DICTIONARY = path.join(ROOT, "dictionary.js");
 const OUTPUT = path.join(ROOT, "generated", "imported-latin-dictionary.js");
 const CATULLUS_OVERRIDES = path.join(ROOT, "imports", "catullus", "latin-overrides.json");
+const AENEID_OVERRIDES = path.join(ROOT, "scripts", "aeneid-latin-overrides.json");
 // Wrong-word corrections from the September 2026 line-by-line audit of the
 // curriculum texts (Whitaker's first candidate word checked against usage).
 const AUDIT_OVERRIDES = path.join(ROOT, "scripts", "latin-audit-overrides.json");
@@ -1771,6 +1772,11 @@ const OVERRIDES = {
 // the general Whitaker pipeline remains strict for every other text.
 if (fs.existsSync(CATULLUS_OVERRIDES)) {
   Object.assign(OVERRIDES, JSON.parse(fs.readFileSync(CATULLUS_OVERRIDES, "utf8")));
+}
+if (fs.existsSync(AENEID_OVERRIDES)) {
+  for (const [form, entry] of Object.entries(JSON.parse(fs.readFileSync(AENEID_OVERRIDES, "utf8")))) {
+    if (!(form in OVERRIDES)) OVERRIDES[form] = entry;
+  }
 }
 
 // Audit corrections never replace a hand-reviewed entry above.

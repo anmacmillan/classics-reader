@@ -1,0 +1,43 @@
+{
+  "id": "vergil-aeneis-9",
+  "title": "Vergilius — Aeneis IX",
+  "shortTitle": "Het beleg van het Trojaanse kamp",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Turnus valt aan — de schepen worden zeenimfen (IX.1–167)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "Nisus en Euryalus: het nachtelijke plan (IX.168–313)",
+      "startLine": 168,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "De nachtelijke slachting en de dood van Nisus en Euryalus (IX.314–459)",
+      "startLine": 314,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "De bestorming van de muren en Ascanius' eerste schot (IX.460–671)",
+      "startLine": 460,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Pandarus, Bitias en Turnus binnen de muren (IX.672–818)",
+      "startLine": 672,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    }
+  ]
+}

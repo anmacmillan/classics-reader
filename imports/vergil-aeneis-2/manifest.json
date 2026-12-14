@@ -1,0 +1,49 @@
+{
+  "id": "vergil-aeneis-2",
+  "title": "Vergilius — Aeneis II",
+  "shortTitle": "De val van Troje",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Het houten paard en Sinon (II.1–144)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "Laocoön en het paard binnen de muren (II.145–253)",
+      "startLine": 145,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "De nachtelijke aanval en Hectors schim (II.254–401)",
+      "startLine": 254,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "Strijd om Priamus' paleis (II.402–558)",
+      "startLine": 402,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Venus' openbaring en Anchises' teken (II.559–704)",
+      "startLine": 559,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "Vlucht uit Troje en Creüsa's schim (II.705–804)",
+      "startLine": 705,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    }
+  ]
+}

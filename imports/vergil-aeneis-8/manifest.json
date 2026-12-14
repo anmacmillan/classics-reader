@@ -1,0 +1,43 @@
+{
+  "id": "vergil-aeneis-8",
+  "title": "Vergilius — Aeneis VIII",
+  "shortTitle": "Aeneas bij Evander en het schild",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Tiberinus' droom en de tocht naar Pallanteum (VIII.1–183)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "Hercules en Cacus — rondleiding over het toekomstige Rome (VIII.184–368)",
+      "startLine": 184,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "Venus vraagt Vulcanus om wapens (VIII.369–453)",
+      "startLine": 369,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "Evanders verbond en afscheid van Pallas (VIII.454–625)",
+      "startLine": 454,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Het schild van Aeneas (VIII.626–731)",
+      "startLine": 626,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    }
+  ]
+}

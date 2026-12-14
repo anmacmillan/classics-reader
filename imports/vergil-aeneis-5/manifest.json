@@ -1,0 +1,49 @@
+{
+  "id": "vergil-aeneis-5",
+  "title": "Vergilius — Aeneis V",
+  "shortTitle": "De lijkspelen op Sicilië",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Terugkeer naar Sicilië en het offer voor Anchises (V.1–103)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "De scheepswedstrijd (V.104–285)",
+      "startLine": 104,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "Hardloopwedstrijd en bokswedstrijd (V.286–484)",
+      "startLine": 286,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "Boogschieten en de Trojaanse ruiterspelen (V.485–603)",
+      "startLine": 485,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "De Trojaanse vrouwen steken de vloot in brand (V.604–745)",
+      "startLine": 604,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "Afscheid van Sicilië en Palinurus' dood (V.746–871)",
+      "startLine": 746,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    }
+  ]
+}

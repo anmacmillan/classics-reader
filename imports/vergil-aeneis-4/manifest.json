@@ -1,0 +1,49 @@
+{
+  "id": "vergil-aeneis-4",
+  "title": "Vergilius — Aeneis IV",
+  "shortTitle": "Dido en Aeneas",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Dido's liefde en het jachtfeest (IV.1–172)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "Fama, Iarbas en Mercurius' boodschap (IV.173–278)",
+      "startLine": 173,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "Dido ontdekt het vertrek en Aeneas antwoordt (IV.279–392)",
+      "startLine": 279,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "Dido's wanhoop en de brandstapel (IV.393–553)",
+      "startLine": 393,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Aeneas' vertrek en Dido's vloek (IV.554–629)",
+      "startLine": 554,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "Dido's dood (IV.630–705)",
+      "startLine": 630,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    }
+  ]
+}

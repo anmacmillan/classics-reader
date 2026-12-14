@@ -1,0 +1,49 @@
+{
+  "id": "vergil-aeneis-7",
+  "title": "Vergilius — Aeneis VII",
+  "shortTitle": "Aankomst in Latium en het begin van de oorlog",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "De monding van de Tiber en koning Latinus (VII.1–147)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "Het Trojaanse gezantschap aan Latinus' hof (VII.148–285)",
+      "startLine": 148,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "Juno roept Allecto op — Amata's razernij (VII.286–405)",
+      "startLine": 286,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "Allecto hitst Turnus op en het hert van Silvia (VII.406–539)",
+      "startLine": 406,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "De poorten van de oorlog worden geopend (VII.540–640)",
+      "startLine": 540,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "De catalogus van de Italiaanse bondgenoten (VII.641–817)",
+      "startLine": 641,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    }
+  ]
+}

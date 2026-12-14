@@ -1,0 +1,55 @@
+{
+  "id": "vergil-aeneis-6",
+  "title": "Vergilius — Aeneis VI",
+  "shortTitle": "De afdaling in de onderwereld",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Cumae en de profetie van de Sibylle (VI.1–155)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "De gouden tak en Misenus' uitvaart (VI.156–263)",
+      "startLine": 156,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "De drempel van de Orcus en Charon (VI.264–383)",
+      "startLine": 264,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "De overtocht, Dido en Deiphobus (VI.384–547)",
+      "startLine": 384,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Tartarus en de weg naar het Elysium (VI.548–678)",
+      "startLine": 548,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "Anchises, de Lethe en de wereldziel (VI.679–751)",
+      "startLine": 679,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    },
+    {
+      "title": "De stoet van Romeinse helden en Marcellus (VI.752–901)",
+      "startLine": 752,
+      "original": "latin-07.txt",
+      "english": "english-07.txt"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ const LatinScansion = (() => {
   const LIQUIDS = new Set(["l", "r"]);
   const VOCALIC_INITIAL_I = /^(i[uū]l|i[oō]n|i[aā]p|i[aā]s|i[oō]l|i[oō]$|i[aā]mb|i[aā]sp|ili)/i;
   const COMPOUND_J_PREFIXES = /^(ab|ad|con|de|dis|e|ex|in|inter|ob|per|prae|pro|re|sub|super|trans)(i)[aeiouyāēīōūȳ]/i;
-  const SYNIZESIS_STEMS = /(lavin|connub|conub|semian|dehinc|deerat|deer|deest|dees|aure|ferre|caerul|alveo|aenea|orphe|typhoe|eodem|eorum|eadem|fluv|ariet|abiet|pariet|genu|tenu|omn)/i;
+  const SYNIZESIS_STEMS = /(lavin|connub|conub|semian|semihom|dehinc|deerat|deer|deest|dees|aure|ferre|caerul|alveo|aenea|aerei|orphe|typhoe|eodem|eorum|eadem|fluv|ariet|abiet|pariet|genu|tenu|omn|precant|menesthe|balte|anteir)/i;
 
   const LEXICAL_WEIGHTS = {
     "a": 8, "e": 8, "de": 8, "pro": 8, "me": 8, "te": 8, "se": 8, "tu": 8,
@@ -78,7 +78,9 @@ const LatinScansion = (() => {
   function bookMeter(book) {
     if (!book || book.lang !== "latin") return null;
     if (book.meter) return book.meter;
-    return METER_BY_BOOK_ID[book.id] || null;
+    if (METER_BY_BOOK_ID[book.id]) return METER_BY_BOOK_ID[book.id];
+    if (/^vergil-aeneis-\d+$/.test(String(book.id || ""))) return "hexameter";
+    return null;
   }
 
   function lineMeter(book, chapter, lineIndex) {
@@ -139,9 +141,11 @@ const LatinScansion = (() => {
         const next = i + 1 < n ? lower[i + 1] : "";
         if (prev === "q" && IS_VOWEL_CHAR(next)) {
           isCons[i] = true;
-        } else if (prev === "g" && i >= 2 && lower[i - 2] === "n" && IS_VOWEL_CHAR(next)) {
+        } else if (prev === "g" && i >= 2 && (lower[i - 2] === "n" || lower[i - 2] === "r") && IS_VOWEL_CHAR(next)) {
+          isCons[i] = true; // ngu + vowel (sanguis, angues) and rgu + vowel (urguet, suburguet)
+        } else if (prev === "s" && IS_VOWEL_CHAR(next) && /^(suad|suas|suav|suet|suesc|mansuet)/i.test(wordBase.slice(Math.max(0, i - 1)))) {
           isCons[i] = true;
-        } else if (prev === "s" && IS_VOWEL_CHAR(next) && /^(suad|suav|suet|suesc|mansuet)/i.test(wordBase.slice(Math.max(0, i - 1)))) {
+        } else if (synizesis && i > 0 && isCons[i - 1] && i + 1 < n && IS_VOWEL_CHAR(chars[i + 1]) && /^(genu|tenu)/i.test(wordBase)) {
           isCons[i] = true;
         }
       } else if (ch === "i") {
@@ -152,21 +156,21 @@ const LatinScansion = (() => {
         } else if (nextIsV) {
           const m = wordBase.match(COMPOUND_J_PREFIXES);
           if (m && m[1].length === i) isCons[i] = true;
+          else if (/^(bi|quadri|tri)iug/i.test(wordBase) && lower.slice(i, i + 3).join("") === "iug") isCons[i] = true;
+          else if (/^traiect/i.test(wordBase) && i === 3) isCons[i] = true;
         }
         if (!isCons[i] && prevIsV && nextIsV && chars[i] !== "ï") {
-          if (/^(mai|troi|cui|eiu|hui|aio|pei|iei|grai|thyi)/i.test(wordBase)) {
+          if (/^(mai|troi|cui|eiu|hui|aio|pei|iei|grai|thyi|aiax|aiac|harpyi|catei|tarpei)/i.test(wordBase)) {
             isCons[i] = true;
           }
         }
         if (synizesis && !isCons[i] && nextIsV && i > 0 && isCons[i - 1]) {
-          if (/^(lavin|connub|conub|fluv|ariet|abiet|pariet|omn|genu|tenu)/i.test(wordBase) && i >= n - 5) {
+          if (/^(lavin|connub|conub|fluv|ariet|abiet|omn|genu|tenu|precant)/i.test(wordBase) && i >= n - 5) {
             isCons[i] = true;
-          } else if (/^semian/i.test(wordBase) && i === 3) {
+          } else if (/^(semian|pariet)/i.test(wordBase) && i === 3) {
             isCons[i] = true;
           }
         }
-      } else if (synizesis && ch === "u" && i > 0 && isCons[i - 1] && i + 1 < n && IS_VOWEL_CHAR(chars[i + 1])) {
-        if (/^(genu|tenu)/i.test(wordBase)) isCons[i] = true;
       }
     }
 
@@ -187,23 +191,25 @@ const LatinScansion = (() => {
       if (!hasDiaeresis && !hasMacron1 && !hasMacron2 && c2) {
         if (pair === "ae" || pair === "au" || pair === "oe") {
           const isDiaereticAe =
-            (i === 0 && /^(aer$|aeris$|aerem$|aerio|aerii|aeneu)/i.test(wordBase)) ||
-            (i === 0 && diaereticAer && /^aera$/i.test(wordBase)) ||
+            (i === 0 && /^(aer$|aerem$|aerio|aerii|aeneu)/i.test(wordBase)) ||
+            (i === 0 && diaereticAer && /^(aera|aeris)$/i.test(wordBase)) ||
             /^(laert|danae|phaeth)/i.test(wordBase);
           if (!isDiaereticAe) isDiph = true;
         } else if (pair === "eu") {
-          if (/^(heus?|ceu|seu|neu)$/i.test(wordBase) || /^(eur|teuc|orph|eub|eup|euh|neuc|tydeu|ulix|achill|atreu|pentheu|nereu|proteu|tereu|orpheu|pel|theseu|ilioneu)/i.test(wordBase)) {
+          if (/^(heus?|ceu|seu|neu)$/i.test(wordBase) ||
+              /^(eu|teuc|teut|leuc|orph|neuc|tydeu|ulix|achill|atreu|pentheu|nereu|proteu|tereu|orpheu|pel|theseu|ilioneu|mnestheu|cisseu|briareu|caeneu|rhoeteu|caphareu|aconteu|antheu|cretheu|menestheu)/i.test(wordBase)) {
             isDiph = true;
           }
-          if (i + 2 === n && /^(orph|atr|penth|ner|prot|ter|thes|tyd|ulix|achill|prometh|per|iph|mnesth|ilioneu|capaneu)/i.test(wordBase)) {
+          if ((i + 2 === n || wordBase.slice(i) === "eus" || wordBase.slice(i) === "eusque") &&
+              /^(orph|atr|penth|ner|prot|ter|thes|tyd|ulix|achill|prometh|per|iph|mnesth|menesth|ilioneu|capaneu|ciss|briar|caen|rhoet|caphar|acont|anth|creth)/i.test(wordBase)) {
             isDiph = true;
           }
-        } else if (pair === "ei" && (/^(hei|dein|deind|oilei|proin)/i.test(wordBase) || (synizesis && /^(dein|reic|eius|aurei|ferrei)/i.test(wordBase)))) {
+        } else if (pair === "ei" && (/^(ei$|hei|dein|deind|oilei|proin|ilionei|illionei|idomenei|nerei|mnesthei|anteir)/i.test(wordBase) || (synizesis && /^(dein|reic|eius|aurei|ferrei|aerei|baltei)/i.test(wordBase)))) {
           isDiph = true;
         } else if (pair === "ui" && (/^(cui|huic)$/i.test(wordBase) || /^cui(que|dam|libet|vis|quam|us)/i.test(wordBase))) {
           isDiph = true;
-        } else if (synizesis && (pair === "ee" || pair === "ea" || pair === "eo" || pair === "ia" || pair === "io" || pair === "iu" || pair === "oa" || pair === "ua" || pair === "ue" || pair === "uo")) {
-          if (/^(deerat|deer|deest|dees|aure|ferre|caerul|alveo|aenea|orphea|typhoea|semian|eodem|eorum|eadem|eo$|alio|anteamb|proin)/i.test(wordBase)) {
+        } else if (synizesis && (pair === "ee" || pair === "ea" || pair === "eo" || pair === "ia" || pair === "io" || pair === "iu" || pair === "oa" || pair === "oi" || pair === "ua" || pair === "ue" || pair === "uo")) {
+          if (/^(deerat|deer|deest|dees|aure|ferre|caerul|alveo|aenea|orphea|typhoea|semian|eodem|eorum|eadem|eo$|alio|anteamb|proin|menesthe)/i.test(wordBase)) {
             isDiph = true;
           }
         }
@@ -213,8 +219,14 @@ const LatinScansion = (() => {
         i += 3;
         continue;
       }
+      if (synizesis && /^semihom/i.test(wordBase) && c1 === "i" && lower[i + 1] === "h" && lower[i + 2] === "o") {
+        nuclei.push({ start: i, end: i + 2, base: "io", isDiph: false, hasMacron: false });
+        i += 3;
+        continue;
+      }
       if (isDiph) {
-        nuclei.push({ start: i, end: i + 1, base: pair, isDiph: true, hasMacron: false });
+        const isPreVocalicPrae = pair === "ae" && i === 2 && /^prae[aeiouy]/i.test(wordBase);
+        nuclei.push({ start: i, end: i + 1, base: pair, isDiph: true, correptable: isPreVocalicPrae, hasMacron: false });
         i += 2;
       } else {
         nuclei.push({ start: i, end: i, base: c1, isDiph: false, hasMacron: hasMacron1 });
@@ -287,7 +299,8 @@ const LatinScansion = (() => {
           consTokens.push({ ch: ch + "h", word: w });
           k++;
         } else if (ch === "i") {
-          if (k === 0 || (k > 0 && w.isCons[k - 1])) {
+          const isSingleCompoundJ = /^(bi|quadri|tri)iug/i.test(w.wordBase);
+          if (k === 0 || isSingleCompoundJ || (k > 0 && w.isCons[k - 1])) {
             consTokens.push({ ch: "j", word: w });
           } else {
             consTokens.push({ ch: "j1", word: w });
@@ -310,6 +323,10 @@ const LatinScansion = (() => {
     const c2 = consTokens[1].ch;
     if (MUTE_STOPS.has(c1[0]) && LIQUIDS.has(c2) && consTokens[0].word === consTokens[1].word) {
       return "anceps";
+    }
+    // Initial z- (Zacynthos) or s+stop (Spes, smaragdus) at start of next word can leave preceding open vowel light
+    if (!sameWord && consTokens[0].word === wordB && consTokens[1].word === wordB) {
+      if (c1 === "z1" || (c1 === "s" && MUTE_STOPS.has(c2[0]))) return "anceps";
     }
     return "heavy";
   }
@@ -401,11 +418,11 @@ const LatinScansion = (() => {
           posWeight = countConsonantsBetween(w, nuc.end + 1, null, 0, false);
         }
         let allowedWeights = new Set(["L", "S"]);
-        if (nuc.isDiph || nuc.hasMacron || posWeight === "heavy") {
+        if ((nuc.isDiph && !nuc.correptable) || nuc.hasMacron || posWeight === "heavy") {
           allowedWeights = new Set(["L"]);
         }
         const prior = computeSyllablePrior(w, ni, posWeight);
-        const isHypermetric = (wi === words.length - 1 && isLastNuc && /que$/i.test(w.wordBase));
+        const isHypermetric = (wi === words.length - 1 && isLastNuc && /(que|um|em|am|e|a|o)$/i.test(w.wordBase));
         syls.push({
           wi,
           ni,
@@ -634,7 +651,9 @@ const LatinScansion = (() => {
         [{ synizesis: true, diaereticAer: false }, { allowSpondaic5: true }, 0],
         [{ synizesis: false, diaereticAer: false }, { allowHypermetric: true }, 0],
         [{ synizesis: false, diaereticAer: false }, { allowHiatus: true }, 0],
+        [{ synizesis: false, diaereticAer: false }, { allowHiatus: true, allowSpondaic5: true }, 0],
         [{ synizesis: true, diaereticAer: false }, { allowHiatus: true }, 0],
+        [{ synizesis: true, diaereticAer: false }, { allowHiatus: true, allowSpondaic5: true }, 0],
         [{ synizesis: false, diaereticAer: false }, { allowHalfLine: true }, 0],
       ];
       for (const [buildOpts, solveOpts, penalty] of fallbacks) {

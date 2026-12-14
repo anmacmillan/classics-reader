@@ -97,7 +97,7 @@ test("LatinScansion scans 100% of Vergil and Ovid verse lines and preserves exac
       });
     });
   }
-  assert.ok(total >= 1700, `Expected at least 1700 verse lines, scanned ${total}`);
+  assert.ok(total >= 10900, `Expected at least 10900 verse lines across Aeneid I-XII + Ovid, scanned ${total}`);
 });
 
 test("LatinScansion handles famous Virgilian prosody: elision, caesura, half-lines, hypermetric -que, and elegiac pentameter", () => {

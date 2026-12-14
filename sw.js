@@ -1,4 +1,4 @@
-const CACHE = "classics-reader-v57";
+const CACHE = "classics-reader-v58";
 const CORE = [
   "./", "index.html", "styles.css", "pagination.js", "scansion.js", "app.js", "data.js", "dictionary.js",
   "generated/imported-books.js", "generated/imported-latin-dictionary.js",

@@ -3,7 +3,7 @@ const EXAMPLE_FILES = {
   "danish": "generated/examples/danish.json?v=43ae2d8af3",
   "dutch": "generated/examples/dutch.json?v=a0edf5cd48",
   "greek": "generated/examples/greek.json?v=28c8a119c4",
-  "latin": "generated/examples/latin.json?v=aa1c6915d3",
+  "latin": "generated/examples/latin.json?v=f65723326c",
   "middle_dutch": "generated/examples/middle_dutch.json?v=24c954a7d8",
   "old_english": "generated/examples/old_english.json?v=cbbb00b5eb"
 };

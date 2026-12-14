@@ -1,0 +1,49 @@
+{
+  "id": "vergil-aeneis-3",
+  "title": "Vergilius — Aeneis III",
+  "shortTitle": "De zwerftochten van Aeneas",
+  "author": "Vergilius",
+  "year": -19,
+  "lang": "latin",
+  "chapters": [
+    {
+      "title": "Polydorus en het orakel van Delos (III.1–120)",
+      "startLine": 1,
+      "original": "latin-01.txt",
+      "english": "english-01.txt",
+      "translationCredit": "Latijn: Perseus Digital Library, J. B. Greenough (1881, CC BY-SA 4.0) · EN: A. S. Kline (2002), via ToposText (CC BY-NC 4.0)",
+      "translationCreditLanguage": "Bronnen",
+      "translationUrl": "https://topostext.org/work/245"
+    },
+    {
+      "title": "Kreta en de visioenen van de Penaten (III.121–208)",
+      "startLine": 121,
+      "original": "latin-02.txt",
+      "english": "english-02.txt"
+    },
+    {
+      "title": "De Harpijen en Actium (III.209–293)",
+      "startLine": 209,
+      "original": "latin-03.txt",
+      "english": "english-03.txt"
+    },
+    {
+      "title": "Andromache en Helenus' profetie (III.294–462)",
+      "startLine": 294,
+      "original": "latin-04.txt",
+      "english": "english-04.txt"
+    },
+    {
+      "title": "Aankomst in Italië en Scylla (III.463–587)",
+      "startLine": 463,
+      "original": "latin-05.txt",
+      "english": "english-05.txt"
+    },
+    {
+      "title": "Achaemenides, Polyphemus en Anchises' dood (III.588–718)",
+      "startLine": 588,
+      "original": "latin-06.txt",
+      "english": "english-06.txt"
+    }
+  ]
+}
