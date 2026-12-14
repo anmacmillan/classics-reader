@@ -251,8 +251,8 @@ const LatinScansion = (() => {
           splitAt = gapEnd - 2;
         } else if (/^(ch|ph|th|rh)$/.test(lastTwo)) {
           splitAt = gapEnd - 2;
-        } else if (MUTE_STOPS.has(lower[gapEnd - 2]) && LIQUIDS.has(lower[gapEnd - 1]) && gapLen === 2) {
-          splitAt = gapStart; // muta cum liquida stays together in onset
+        } else if (MUTE_STOPS.has(lower[gapEnd - 2]) && LIQUIDS.has(lower[gapEnd - 1])) {
+          splitAt = gapEnd - 2; // muta cum liquida stays together in onset (im-pro-vi-da, con-cla-mant)
         } else {
           splitAt = gapEnd - 1;
         }
@@ -654,6 +654,12 @@ const LatinScansion = (() => {
     const { built, sol } = candidates[0];
     const caesuraSyl = pickPrincipalCaesura(built.syls, sol.feet, meter);
     const footEnds = new Set(sol.feet.map((foot) => foot.syls[foot.syls.length - 1]));
+    const footMetaBySyl = new Map();
+    sol.feet.forEach((foot, fi) => {
+      foot.syls.forEach((sylIdx, posInFoot) => {
+        footMetaBySyl.set(sylIdx, { footIndex: fi, posInFoot, footType: foot.type });
+      });
+    });
 
     // Map global syllable index to word + syllable-in-word
     const sylIndexByWord = new Map();
@@ -666,18 +672,38 @@ const LatinScansion = (() => {
       const indices = sylIndexByWord.get(wi) || [];
       const syllables = w.sylSlices.map((slice, ni) => {
         if (!slice.hasNucleus || ni >= indices.length) {
-          return { text: slice.text, weight: "X", elided: false, hiatus: false, footEnd: false, caesura: false, hypermetric: false };
+          return {
+            text: slice.text,
+            weight: "X",
+            morae: 0,
+            ictus: false,
+            footIndex: -1,
+            posInFoot: -1,
+            elided: false,
+            hiatus: false,
+            footEnd: false,
+            caesura: false,
+            hypermetric: false,
+          };
         }
         const globalIdx = indices[ni];
         const sObj = built.syls[globalIdx];
         const elided = sol.elided.has(globalIdx);
+        const weight = elided ? "E" : (sol.weights[globalIdx] || "X");
+        const meta = footMetaBySyl.get(globalIdx);
+        const ictus = !elided && Boolean(meta && meta.posInFoot === 0);
+        const morae = elided ? 0 : (weight === "S" ? 1 : 2);
         const hiatus = !elided && sObj.elidable;
         const footEnd = !elided && footEnds.has(globalIdx) && !(sObj.isLastInLine && !sol.halfLine);
         const caesura = !elided && globalIdx === caesuraSyl;
         const hypermetric = elided && sObj.isHypermetric;
         return {
           text: slice.text,
-          weight: elided ? "E" : (sol.weights[globalIdx] || "X"),
+          weight,
+          morae,
+          ictus,
+          footIndex: meta ? meta.footIndex : -1,
+          posInFoot: meta ? meta.posInFoot : -1,
           elided,
           hiatus,
           footEnd,
@@ -688,15 +714,25 @@ const LatinScansion = (() => {
       return { before: w.before, word: w.word, after: w.after, syllables };
     });
 
+    const rhythmFeel = describeRhythmFeel(sol.feet, meter, Boolean(sol.halfLine));
+    const beatBar = sol.feet.map((f) => {
+      if (f.type === "D") return "\u2013\u25E1\u25E1";
+      if (f.type === "S") return "\u2013\u2013";
+      if (f.type === "6") return "\u2013\u00D7";
+      if (f.type === "C1") return "\u2013 \u2016";
+      if (f.type === "C2") return "\u00D7";
+      return "\u2013";
+    }).join(" | ").replace(" \u2016 | ", " \u2016 ");
+
     let patternLabel = "";
     if (meter === "pentameter") {
       const firstHalf = sol.feet.slice(0, 2).map((f) => f.type).join("");
-      patternLabel = `${firstHalf} ‖ DD · pent`;
+      patternLabel = `${firstHalf} \u2016 DD \u00B7 pent`;
     } else if (sol.halfLine) {
-      patternLabel = `${sol.feet.map((f) => f.type).join("")} · half-line`;
+      patternLabel = `${sol.feet.map((f) => f.type).join("")} \u00B7 half-line`;
     } else {
       const firstFour = sol.feet.slice(0, 4).map((f) => f.type).join("");
-      const fifth = sol.feet[4]?.type === "S" ? " · spondaic 5th" : "";
+      const fifth = sol.feet[4]?.type === "S" ? " \u00B7 spondaic 5th" : "";
       patternLabel = `${firstFour}${fifth}`;
     }
     const extras = [];
@@ -704,17 +740,35 @@ const LatinScansion = (() => {
     if (built.syls.some((s, idx) => s.isHypermetric && sol.elided.has(idx))) {
       extras.push("hypermetric");
     }
-    if (extras.length) patternLabel += ` · ${extras.join(", ")}`;
+    if (extras.length) patternLabel += ` \u00B7 ${extras.join(", ")}`;
 
     return {
       meter,
       halfLine: Boolean(sol.halfLine),
       feetPattern: sol.feet.map((f) => f.type).join(""),
       patternLabel,
+      rhythmFeel,
+      beatBar,
       elisionCount: sol.elided.size,
       hiatusCount: sol.hiatuses,
       words,
     };
+  }
+
+  function describeRhythmFeel(feet, meter, halfLine) {
+    if (halfLine) return "unfinished half-line";
+    if (meter === "pentameter") return "elegiac couplet close";
+    const firstFour = feet.slice(0, 4).map((f) => f.type);
+    const dCount = firstFour.filter((t) => t === "D").length;
+    const pat = firstFour.join("");
+    if (feet[4]?.type === "S") return "rare heavy 5th-foot cadence";
+    if (dCount === 0) return "slow, monumental (all spondees)";
+    if (dCount === 4) return "rapid, galloping (all dactyls)";
+    if (dCount === 1) return "heavy, solemn";
+    if (dCount === 3) return "brisk, flowing";
+    if (pat === "DDSS") return "flowing opening \u2192 steady weight";
+    if (pat === "SSDD") return "heavy start \u2192 gathering speed";
+    return "balanced dactyl\u2013spondee sway";
   }
 
   return Object.freeze({

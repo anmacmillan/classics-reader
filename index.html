@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261212-1">
+  <link rel="stylesheet" href="styles.css?v=20261214-1">
 </head>
 <body>
   <header class="app-header">
@@ -43,6 +43,14 @@
       <div class="reader-pane">
         <div id="reader-content" class="reader-content"></div>
       </div>
+    </div>
+    <!-- Scansion Poetry Controls (shown only when Scansion view is active) -->
+    <div id="scansion-bar" class="scansion-bar" hidden>
+      <button id="scansion-play-btn" class="btn scansion-bar-btn" type="button" aria-pressed="false" title="Play quantitative rhythm (2:1 long/short beats)">▶ Hear beat</button>
+      <button id="scansion-tempo-btn" class="btn scansion-bar-btn" type="button" title="Cycle reading tempo">Normal</button>
+      <button id="scansion-sound-btn" class="btn scansion-bar-btn" type="button" aria-pressed="true" title="Toggle lyre tone vs silent visual sweep">🔊 Lyre</button>
+      <button id="scansion-poetry-btn" class="btn scansion-bar-btn" type="button" aria-pressed="false" title="Hide translations between lines so verses flow as poetry">Verse only</button>
+      <span class="scansion-legend" aria-hidden="true">– 2 beats · ◡ 1 beat · | foot · ‖ breath · ‿ elision</span>
     </div>
     <!-- Chapter Selector -->
     <div class="chapter-bar">
@@ -91,16 +99,24 @@
   <script src="generated/imported-danish-dictionary.js?v=20260928-1"></script>
   <script src="generated/core-vocabulary.js?v=20260923-1"></script>
   <script src="pagination.js?v=20260802-2"></script>
-  <script src="scansion.js?v=20261212-1"></script>
+  <script src="scansion.js?v=20261214-1"></script>
   <script src="generated/examples/manifest.js?v=20260928-2"></script>
-  <script src="app.js?v=20261212-1"></script>
+  <script src="app.js?v=20261214-1"></script>
   <script>
     const offlineStatus = document.getElementById("offline-status");
     function updateOfflineStatus(ready) {
       offlineStatus.textContent = navigator.onLine ? (ready ? "Offline ready" : "Preparing offline…") : "Offline mode";
     }
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("sw.js").then(registration => {
+      const hadController = Boolean(navigator.serviceWorker.controller);
+      let reloading = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (hadController && !reloading) {
+          reloading = true;
+          window.location.reload();
+        }
+      });
+      navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(registration => {
         const worker = registration.installing || registration.waiting || registration.active;
         updateOfflineStatus(worker && worker.state === "activated");
         if (worker) worker.addEventListener("statechange", () => updateOfflineStatus(worker.state === "activated"));

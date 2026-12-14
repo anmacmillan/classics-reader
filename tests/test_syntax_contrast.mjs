@@ -78,11 +78,11 @@ test("deployment versions refresh the changed assets", () => {
   const coreAssets = serviceWorker.match(/const CORE = \[([\s\S]*?)\];/)?.[1] || "";
 
   assert.match(indexHtml, /<link rel="icon" href="icon\.png">/);
-  assert.match(indexHtml, /styles\.css\?v=20261212-1/);
+  assert.match(indexHtml, /styles\.css\?v=20261214-1/);
   assert.match(indexHtml, /pagination\.js\?v=20260802-2/);
-  assert.match(indexHtml, /scansion\.js\?v=20261212-1/);
-  assert.match(indexHtml, /app\.js\?v=20261212-1/);
-  assert.match(serviceWorker, /const CACHE = "classics-reader-v56"/);
+  assert.match(indexHtml, /scansion\.js\?v=20261214-1/);
+  assert.match(indexHtml, /app\.js\?v=20261214-1/);
+  assert.match(serviceWorker, /const CACHE = "classics-reader-v57"/);
   assert.match(coreAssets, /"styles\.css"/);
   assert.match(coreAssets, /"pagination\.js"/);
   assert.match(coreAssets, /"scansion\.js"/);

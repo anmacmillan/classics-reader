@@ -38,6 +38,9 @@ const state = {
   ownTextFormOpen: false,
   tryFirst: false,
   scansion: false,
+  scansionPoetry: false,
+  scansionTempo: "normal",
+  scansionSound: true,
 };
 
 const GIST_FILE = "slovo_progress.json";
@@ -74,6 +77,8 @@ const STORAGE_KEYS = {
   OWN_LATIN_CACHE: "classics_own_latin_cache_v1",
   TRY_FIRST: "classics_try_first",
   SCANSION: "classics_scansion",
+  SCANSION_POETRY: "classics_scansion_poetry",
+  SCANSION_TEMPO: "classics_scansion_tempo",
   SCHOOL_ROUTE: "classics_school_route"
 };
 
@@ -1105,7 +1110,6 @@ function selectBook(idx, chapterIndex, lineIndex = 0, { syncAfterPlacement = tru
   updateHeaderContext();
   updateScansionControl(book);
   showFocusHeader();
-  const scansionEnabled = Boolean(state.scansion && typeof LatinScansion !== "undefined" && LatinScansion.bookMeter(book));
   if (isOwnBook(book)) {
     setOwnTextStatus(book, "");
     completeOwnLatinText(idx);
@@ -1134,6 +1138,7 @@ function loadBookSyntax(book) {
 function renderChapter({ syncAfterPlacement = false } = {}) {
   const renderGeneration = ++readerRenderGeneration;
   clearTimeout(resizeTimer);
+  stopScansionPlayback();
   const book = state.books[state.currentBookIndex];
   const ch = book.chapters[state.currentChapterIndex];
   const bookIndex = state.currentBookIndex;
@@ -1255,6 +1260,35 @@ function renderChapter({ syncAfterPlacement = false } = {}) {
     // Original line with interactive word wrapping
     const lineMeter = scansionEnabled ? LatinScansion.lineMeter(book, ch, lineIdx) : null;
     const scansion = lineMeter ? LatinScansion.scanLine(line, lineMeter) : null;
+    if (scansion) {
+      row.dataset.meter = scansion.meter;
+      const playBtn = document.createElement("button");
+      playBtn.type = "button";
+      playBtn.className = "line-play-btn";
+      playBtn.textContent = "▶";
+      playBtn.title = "Hear this verse's 2:1 quantitative rhythm";
+      playBtn.setAttribute("aria-label", `Play rhythm for line ${currentLineNumber}`);
+      playBtn.addEventListener("click", (event) => {
+        event.stopPropagation();
+        toggleLineScansionPlayback(row);
+      });
+      row.appendChild(playBtn);
+
+      if (usableTranslationTracks.length) {
+        const senseBtn = document.createElement("button");
+        senseBtn.type = "button";
+        senseBtn.className = "line-sense-btn";
+        senseBtn.textContent = "sense";
+        senseBtn.title = "Peek at this line's translation";
+        senseBtn.setAttribute("aria-expanded", "false");
+        senseBtn.addEventListener("click", (event) => {
+          event.stopPropagation();
+          const open = row.classList.toggle("peek-translation");
+          senseBtn.setAttribute("aria-expanded", String(open));
+        });
+        row.appendChild(senseBtn);
+      }
+    }
     const origEl = document.createElement("div");
     origEl.className = "original-line";
     origEl.innerHTML = renderInteractiveLine(line, book.lang, ch.syntax?.[lineIdx], scansion);
@@ -1263,7 +1297,19 @@ function renderChapter({ syncAfterPlacement = false } = {}) {
     if (scansion?.patternLabel) {
       const patternEl = document.createElement("div");
       patternEl.className = "scansion-pattern";
-      patternEl.textContent = scansion.patternLabel;
+      const beatSpan = document.createElement("span");
+      beatSpan.className = "scansion-beats";
+      beatSpan.textContent = scansion.beatBar || scansion.patternLabel;
+      patternEl.appendChild(beatSpan);
+      if (scansion.rhythmFeel) {
+        const feelSpan = document.createElement("span");
+        feelSpan.className = "scansion-feel";
+        const notes = [];
+        if (scansion.hiatusCount > 0) notes.push("hiatus");
+        if (scansion.patternLabel.includes("hypermetric")) notes.push("hypermetric");
+        feelSpan.textContent = notes.length ? `${scansion.rhythmFeel} · ${notes.join(", ")}` : scansion.rhythmFeel;
+        patternEl.appendChild(feelSpan);
+      }
       row.appendChild(patternEl);
     }
 
@@ -2079,10 +2125,18 @@ function renderSyllablesHtml(scanWord) {
     else if (syl.weight === "L") classes.push("syl-long");
     else if (syl.weight === "S") classes.push("syl-short");
     else classes.push("syl-anceps");
+    if (syl.ictus) classes.push("syl-ictus");
     if (syl.footEnd) classes.push("syl-foot-end");
     if (syl.caesura) classes.push("syl-caesura");
     if (syl.hiatus) classes.push("syl-hiatus");
-    return `<span class="${classes.join(" ")}">${htmlEscape(syl.text)}</span>`;
+    const attrs = [
+      `class="${classes.join(" ")}"`,
+      `data-morae="${Number.isInteger(syl.morae) ? syl.morae : 0}"`,
+      `data-foot="${Number.isInteger(syl.footIndex) ? syl.footIndex : -1}"`,
+      `data-pos="${Number.isInteger(syl.posInFoot) ? syl.posInFoot : -1}"`,
+    ];
+    if (syl.caesura) attrs.push('data-caesura="1"');
+    return `<span ${attrs.join(" ")}>${htmlEscape(syl.text)}</span>`;
   }).join("");
 }
 
@@ -2354,6 +2408,222 @@ function setupTryFirst() {
   });
 }
 
+const SCANSION_TEMPOS = {
+  slow: { label: "Slow", moraMs: 285 },
+  normal: { label: "Normal", moraMs: 210 },
+  brisk: { label: "Brisk", moraMs: 158 },
+};
+const SCANSION_TEMPO_ORDER = ["slow", "normal", "brisk"];
+let scansionAudioCtx = null;
+let scansionPlayState = { active: false, timers: [], row: null, continuous: false };
+
+function ensureScansionAudio() {
+  const Ctx = window.AudioContext || window.webkitAudioContext;
+  if (!Ctx) return null;
+  if (!scansionAudioCtx) scansionAudioCtx = new Ctx();
+  if (scansionAudioCtx.state === "suspended") scansionAudioCtx.resume().catch(() => {});
+  return scansionAudioCtx;
+}
+
+function pluckScansionNote(freq, durationSec, volume = 0.2) {
+  if (!state.scansionSound) return;
+  const ctx = ensureScansionAudio();
+  if (!ctx) return;
+  const now = ctx.currentTime;
+  const osc1 = ctx.createOscillator();
+  const osc2 = ctx.createOscillator();
+  const filter = ctx.createBiquadFilter();
+  const gain = ctx.createGain();
+  const overtoneGain = ctx.createGain();
+
+  osc1.type = "triangle";
+  osc1.frequency.setValueAtTime(freq, now);
+  osc2.type = "sine";
+  osc2.frequency.setValueAtTime(freq * 2, now);
+  overtoneGain.gain.setValueAtTime(0.16, now);
+
+  filter.type = "lowpass";
+  filter.frequency.setValueAtTime(1500, now);
+  filter.frequency.exponentialRampToValueAtTime(360, now + Math.max(0.12, durationSec));
+
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(volume, now + 0.009);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(0.14, durationSec * 1.15));
+
+  osc1.connect(filter);
+  osc2.connect(overtoneGain);
+  overtoneGain.connect(filter);
+  filter.connect(gain);
+  gain.connect(ctx.destination);
+
+  osc1.start(now);
+  osc2.start(now);
+  const stopAt = now + Math.max(0.18, durationSec * 1.25);
+  osc1.stop(stopAt);
+  osc2.stop(stopAt);
+}
+
+// D Dorian modal contour: warm downbeat pulse on feet 1-4, melodic lift on foot 5,
+// resolving home cadence on foot 6 (and suspended central diaeresis in pentameter).
+function scansionSyllableTone(foot, pos, morae, meter) {
+  if (meter === "pentameter") {
+    if (foot === 2) return { freq: 440.0, vol: 0.22 }; // A4 suspended at central diaeresis
+    if (foot === 3) return pos === 0 ? { freq: 392.0, vol: 0.21 } : pos === 1 ? { freq: 349.23, vol: 0.13 } : { freq: 329.63, vol: 0.11 };
+    if (foot === 4) return pos === 0 ? { freq: 349.23, vol: 0.2 } : pos === 1 ? { freq: 329.63, vol: 0.13 } : { freq: 293.66, vol: 0.12 };
+    if (foot === 5) return { freq: 293.66, vol: 0.23 }; // D4 home
+  } else {
+    if (foot === 4) {
+      if (pos === 0) return { freq: 440.0, vol: 0.22 }; // A4 cadence lift
+      if (pos === 1) return { freq: 392.0, vol: 0.14 }; // G4
+      return { freq: 349.23, vol: 0.12 };               // F4
+    }
+    if (foot === 5) {
+      return pos === 0 ? { freq: 329.63, vol: 0.21 } : { freq: 293.66, vol: 0.24 }; // E4 -> D4 home
+    }
+  }
+  if (pos === 0) return { freq: 293.66, vol: 0.23 };    // D4 warm foot pulse (ictus)
+  if (morae >= 2) return { freq: 220.0, vol: 0.16 };    // A3 solemn spondee second beat
+  return pos === 1 ? { freq: 349.23, vol: 0.13 } : { freq: 329.63, vol: 0.11 }; // F4 -> E4 dancing dactyl
+}
+
+function clearScansionActiveMarks() {
+  document.querySelectorAll(".syl.syl-active").forEach((el) => el.classList.remove("syl-active"));
+  document.querySelectorAll(".chunk-row.scansion-playing").forEach((el) => el.classList.remove("scansion-playing"));
+  document.querySelectorAll(".line-play-btn.playing").forEach((btn) => {
+    btn.classList.remove("playing");
+    btn.textContent = "▶";
+  });
+}
+
+function updateScansionPlayButtons() {
+  const playBtn = document.getElementById("scansion-play-btn");
+  if (playBtn) {
+    playBtn.textContent = scansionPlayState.active ? "■ Stop" : "▶ Hear beat";
+    playBtn.setAttribute("aria-pressed", String(scansionPlayState.active));
+  }
+}
+
+function stopScansionPlayback() {
+  scansionPlayState.timers.forEach((id) => clearTimeout(id));
+  scansionPlayState = { active: false, timers: [], row: null, continuous: false };
+  clearScansionActiveMarks();
+  updateScansionPlayButtons();
+}
+
+function playScansionRow(row, { continuous = false } = {}) {
+  if (!row) return;
+  stopScansionPlayback();
+  const syls = Array.from(row.querySelectorAll(".syl[data-morae]")).filter((el) => Number(el.dataset.morae) > 0);
+  if (!syls.length) return;
+
+  if (state.scansionSound) ensureScansionAudio();
+  scansionPlayState = { active: true, timers: [], row, continuous };
+  row.classList.add("scansion-playing");
+  const lineBtn = row.querySelector(".line-play-btn");
+  if (lineBtn) {
+    lineBtn.classList.add("playing");
+    lineBtn.textContent = "■";
+  }
+  updateScansionPlayButtons();
+
+  // Keep active verse comfortably visible in continuous scroll mode
+  if (state.readingMode !== "paged" && typeof row.scrollIntoView === "function") {
+    row.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  const meter = row.dataset.meter || "hexameter";
+  const moraMs = (SCANSION_TEMPOS[state.scansionTempo] || SCANSION_TEMPOS.normal).moraMs;
+  let offsetMs = 20;
+
+  syls.forEach((sylEl) => {
+    const morae = Number(sylEl.dataset.morae) || 1;
+    const foot = Number(sylEl.dataset.foot);
+    const pos = Number(sylEl.dataset.pos);
+    const isCaesura = sylEl.dataset.caesura === "1";
+    const durMs = morae * moraMs;
+    const startMs = offsetMs;
+    const endMs = startMs + Math.max(60, durMs - 24);
+
+    scansionPlayState.timers.push(setTimeout(() => {
+      if (!scansionPlayState.active) return;
+      document.querySelectorAll(".syl.syl-active").forEach((el) => el.classList.remove("syl-active"));
+      sylEl.classList.add("syl-active");
+      const { freq, vol } = scansionSyllableTone(foot, pos, morae, meter);
+      pluckScansionNote(freq, durMs / 1000, vol);
+    }, startMs));
+
+    scansionPlayState.timers.push(setTimeout(() => {
+      sylEl.classList.remove("syl-active");
+    }, endMs));
+
+    offsetMs += durMs + (isCaesura ? Math.round(moraMs * 0.48) : 0);
+  });
+
+  // Finish this line (or continue to the next verse in continuous mode)
+  scansionPlayState.timers.push(setTimeout(() => {
+    if (!scansionPlayState.active) return;
+    if (continuous) {
+      const allRows = Array.from(document.querySelectorAll("#chunks-inner .chunk-row[data-line-index]"));
+      const idx = allRows.indexOf(row);
+      const nextRow = idx >= 0 ? allRows[idx + 1] : null;
+      if (nextRow) {
+        if (state.readingMode === "paged") {
+          const nextPageEl = nextRow.closest(".reader-page");
+          if (nextPageEl && nextPageEl.hidden) {
+            const pageIdx = Number(nextPageEl.dataset.pageIndex);
+            if (Number.isInteger(pageIdx)) showPagedPage(pageIdx);
+          }
+        }
+        playScansionRow(nextRow, { continuous: true });
+        return;
+      }
+    }
+    stopScansionPlayback();
+  }, offsetMs + (continuous ? Math.round(moraMs * 1.6) : 160)));
+}
+
+function toggleLineScansionPlayback(row) {
+  if (scansionPlayState.active && scansionPlayState.row === row && !scansionPlayState.continuous) {
+    stopScansionPlayback();
+  } else {
+    playScansionRow(row, { continuous: false });
+  }
+}
+
+function findFirstVisibleVerseRow() {
+  if (state.readingMode === "paged") {
+    const visiblePage = Array.from(document.querySelectorAll("#chunks-inner > .reader-page"))
+      .find((page) => !page.hidden);
+    return visiblePage?.querySelector(".chunk-row[data-line-index]") || null;
+  }
+  const anchor = captureReadingAnchor();
+  if (Number.isInteger(anchor)) {
+    const exact = document.querySelector(`#chunks-inner .chunk-row[data-line-index="${anchor}"]`);
+    if (exact) return exact;
+  }
+  return document.querySelector("#chunks-inner .chunk-row[data-line-index]");
+}
+
+function updateScansionBarUI(active) {
+  const bar = document.getElementById("scansion-bar");
+  if (bar) bar.hidden = !active;
+  const tempoBtn = document.getElementById("scansion-tempo-btn");
+  if (tempoBtn) tempoBtn.textContent = (SCANSION_TEMPOS[state.scansionTempo] || SCANSION_TEMPOS.normal).label;
+  const soundBtn = document.getElementById("scansion-sound-btn");
+  if (soundBtn) {
+    soundBtn.textContent = state.scansionSound ? "🔊 Lyre" : "🔇 Visual";
+    soundBtn.setAttribute("aria-pressed", String(state.scansionSound));
+  }
+  const poetryBtn = document.getElementById("scansion-poetry-btn");
+  if (poetryBtn) {
+    poetryBtn.textContent = state.scansionPoetry ? "Verse only: on" : "Verse only";
+    poetryBtn.setAttribute("aria-pressed", String(state.scansionPoetry));
+  }
+  if (active && state.scansionPoetry) document.body.classList.add("scansion-poetry");
+  else document.body.classList.remove("scansion-poetry");
+  updateScansionPlayButtons();
+}
+
 function updateScansionControl(book) {
   const button = document.getElementById("scansion-btn");
   const supported = Boolean(
@@ -2362,13 +2632,18 @@ function updateScansionControl(book) {
     typeof LatinScansion !== "undefined" &&
     LatinScansion.bookMeter(book)
   );
+  const active = Boolean(state.scansion && supported);
   if (button) {
     button.hidden = !supported;
-    button.setAttribute("aria-pressed", String(Boolean(state.scansion && supported)));
+    button.setAttribute("aria-pressed", String(active));
     button.textContent = state.scansion ? "Scansion: on" : "Scansion";
   }
-  if (state.scansion && supported) document.body.classList.add("scansion-mode");
-  else document.body.classList.remove("scansion-mode");
+  if (active) document.body.classList.add("scansion-mode");
+  else {
+    document.body.classList.remove("scansion-mode");
+    stopScansionPlayback();
+  }
+  updateScansionBarUI(active);
 }
 
 function applyScansion(on) {
@@ -2382,14 +2657,31 @@ function applyScansion(on) {
   }
 }
 
+function applyScansionPoetry(on) {
+  state.scansionPoetry = Boolean(on);
+  const book = isReaderOpen() ? state.books[state.currentBookIndex] : null;
+  updateScansionControl(book);
+  if (isReaderOpen()) {
+    const anchor = captureReadingAnchor();
+    recalcPages({ anchorLineIndex: anchor });
+  }
+}
+
 function setupScansion() {
   let saved = false;
+  let savedPoetry = false;
+  let savedTempo = "normal";
   try {
     saved = localStorage.getItem(STORAGE_KEYS.SCANSION) === "1";
+    savedPoetry = localStorage.getItem(STORAGE_KEYS.SCANSION_POETRY) === "1";
+    const t = localStorage.getItem(STORAGE_KEYS.SCANSION_TEMPO);
+    if (t && SCANSION_TEMPOS[t]) savedTempo = t;
   } catch {
-    // Private browsing: the mode simply starts off.
+    // Private browsing: modes start at defaults.
   }
   state.scansion = saved;
+  state.scansionPoetry = savedPoetry;
+  state.scansionTempo = savedTempo;
   updateScansionControl(null);
   document.getElementById("scansion-btn")?.addEventListener("click", () => {
     applyScansion(!state.scansion);
@@ -2398,6 +2690,32 @@ function setupScansion() {
     } catch {
       // Not remembered, still applied.
     }
+  });
+  document.getElementById("scansion-play-btn")?.addEventListener("click", () => {
+    if (scansionPlayState.active) {
+      stopScansionPlayback();
+      return;
+    }
+    const row = findFirstVisibleVerseRow();
+    if (row) playScansionRow(row, { continuous: true });
+  });
+  document.getElementById("scansion-tempo-btn")?.addEventListener("click", () => {
+    const idx = SCANSION_TEMPO_ORDER.indexOf(state.scansionTempo);
+    state.scansionTempo = SCANSION_TEMPO_ORDER[(idx + 1) % SCANSION_TEMPO_ORDER.length];
+    try {
+      localStorage.setItem(STORAGE_KEYS.SCANSION_TEMPO, state.scansionTempo);
+    } catch {}
+    updateScansionBarUI(document.body.classList.contains("scansion-mode"));
+  });
+  document.getElementById("scansion-sound-btn")?.addEventListener("click", () => {
+    state.scansionSound = !state.scansionSound;
+    updateScansionBarUI(document.body.classList.contains("scansion-mode"));
+  });
+  document.getElementById("scansion-poetry-btn")?.addEventListener("click", () => {
+    applyScansionPoetry(!state.scansionPoetry);
+    try {
+      localStorage.setItem(STORAGE_KEYS.SCANSION_POETRY, state.scansionPoetry ? "1" : "0");
+    } catch {}
   });
 }
 

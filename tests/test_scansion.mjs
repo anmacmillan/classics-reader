@@ -103,18 +103,24 @@ test("LatinScansion scans 100% of Vergil and Ovid verse lines and preserves exac
 test("LatinScansion handles famous Virgilian prosody: elision, caesura, half-lines, hypermetric -que, and elegiac pentameter", () => {
   const LatinScansion = loadScansion();
 
-  // Aeneid 1.1: penthemimeral caesura after cano
+  // Aeneid 1.1: penthemimeral caesura after cano, 6 downbeats, 24 morae
   const aen1 = LatinScansion.scanLine("Arma virumque canō, Trōiae quī prīmus ab ōrīs", "hexameter");
   assert.equal(aen1.feetPattern, "DDSSD6");
   assert.equal(aen1.elisionCount, 0);
+  assert.equal(aen1.rhythmFeel, "flowing opening → steady weight");
+  const aen1Syls = aen1.words.flatMap((w) => w.syllables);
+  assert.equal(aen1Syls.filter((s) => s.ictus).length, 6, "Complete hexameter must have 6 foot downbeats");
+  assert.equal(aen1Syls.reduce((sum, s) => sum + s.morae, 0), 24, "Complete hexameter must equal 24 morae (4 per foot)");
   const cano = aen1.words.find((w) => w.word === "canō");
   assert.ok(cano.syllables[1].caesura, "Aeneid 1.1 should mark penthemimeral caesura after canō");
 
-  // Aeneid 1.3: multiple elisions (multum ille et)
+  // Aeneid 1.3: multiple elisions (multum ille et) carry 0 morae
   const aen3 = LatinScansion.scanLine("lītora, multum ille et terrīs iactātus et altō", "hexameter");
   assert.equal(aen3.elisionCount, 2);
   assert.equal(aen3.words[1].syllables[1].elided, true);
+  assert.equal(aen3.words[1].syllables[1].morae, 0);
   assert.equal(aen3.words[2].syllables[1].elided, true);
+  assert.equal(aen3.words[2].syllables[1].morae, 0);
 
   // Aeneid 1.332: hypermetric -que
   const aen332 = LatinScansion.scanLine("iactemur, doceas. Ignari hominumque locorumque", "hexameter");
@@ -165,11 +171,11 @@ test("renderInteractiveLine preserves word interaction and syntax attributes in 
   assert.equal(bodyClasses.has("scansion-mode"), true);
   assert.equal(scansionBtn.getAttribute("aria-pressed"), "true");
 
-  // Interactive line keeps dict-word + syntax + syllable spans
+  // Interactive line keeps dict-word + syntax + syllable spans with ictus and morae
   context.line = "Arma virumque canō";
   context.tokens = [{ word: "Arma", role: "obj", head: "cano", morph: "Case=Acc" }];
   context.scan = LatinScansion.scanLine("Arma virumque canō", "hexameter");
   const html = vm.runInContext('renderInteractiveLine(line, "latin", tokens, scan)', context);
   assert.match(html, /class="dict-word"[^>]*data-word="Arma"[^>]*data-syntax-role="obj"/);
-  assert.match(html, /<span class="syl syl-long">Ar<\/span><span class="syl syl-short">ma<\/span>/);
+  assert.match(html, /<span class="syl syl-long syl-ictus" data-morae="2" data-foot="0" data-pos="0">Ar<\/span><span class="syl syl-short" data-morae="1" data-foot="0" data-pos="1">ma<\/span>/);
 });
